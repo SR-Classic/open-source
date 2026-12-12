@@ -1,0 +1,305 @@
+/*
+===========================================================================
+
+alchemy.ts - worker-side CIFAlchemyReinforce / CIFEquipAlchemy state owner
+
+CIFAlchemyReinforce owns presentation state; inventory owns all item mutations.
+
+===========================================================================
+*/
+
+import type { InventoryItem } from "@/engine/contracts/gameplay";
+import type { AlchemyMode, AlchemyOutcome, AlchemyState } from "@/engine/contracts/item-process";
+import { isAlchemyEquipment } from "@/engine/foundation/ui/alchemy-selection";
+import type { UiSoundHandle } from "@/engine/foundation/ui/sound-catalog";
+
+/*
+================
+stoneDesignatedAttribute
+
+The attribute a stone designates, from its codename: an attribute stone
+(ITEM_ETC_ARCHEMY_ATTRSTONE_<stat>_<degree>) designates the white
+attribute NATTR_<stat>, a magic stone the option MATTR_<stat> (the five
+disease stones name their MATTR_RESIST_* option). 625980 stages this
+name at request time (CC3E54, from the stone's record) and names the
+designated attribute's change apart from an assimilated one; anything
+else designates nothing the presenter knows. Eight magic-stone stems
+(ABYSS, DEVIL, GUARD, HEAT, IRONWALL, SHARP, STRONGMIND, STUPOR) name
+no MATTR option among the nineteen kinds, so their derived name
+matches nothing and no blue arm designates them, as natively.
+================
+*/
+export function stoneDesignatedAttribute( mode: AlchemyMode, codename: string | undefined ): string | undefined {
+	if ( !codename ) return undefined;
+	const attribute = /^ITEM_ETC_ARCHEMY_ATTRSTONE_(.+)_\d+$/.exec( codename )?.[1];
+	if ( attribute !== undefined ) return mode === "attribute" ? "NATTR_" + attribute : undefined;
+	const magic = /^ITEM_ETC_ARCHEMY_MAGICSTONE_(.+)_\d+$/.exec( codename )?.[1];
+	if ( magic === undefined || mode !== "magic" ) return undefined;
+	return [ "FROSTBITE", "ESHOCK", "BURN", "POISON", "ZOMBIE" ].includes( magic ) ?
+		"MATTR_RESIST_" + magic :
+		"MATTR_" + magic;
+}
+
+/*
+================
+createAlchemy
+================
+*/
+export function createAlchemy() {
+	let state: AlchemyState = { visible: false, pending: false, mode: "reinforce", flags: 0, error: null, slot: null };
+	let outcomes = 0;
+	// Port-only, not native (the shard's SRO_ALCHEMY_FUSE_TIME): how long the
+	// held fuse may be called off, and when that time ends on the worker's
+	// clock (null until the first step after the announcement).
+	let cancelSpan = 0, cancelUntil: number | null = null;
+	// Whether the answered fuse was held: its use cue played when it began.
+	let held = false;
+	// Port-only (SRO_SR_CLASSIC_AUTO_ALCHEMY): a fuse of the player's Auto
+	// Alchemy list waits; its use cue played when it began.
+	let auto = false;
+	const released = { preparing: false, cancellable: false };
+	return {
+		/*
+		================
+		open
+		================
+		*/
+		open() {
+			state = { ...state, visible: true };
+		},
+		/*
+		================
+		close
+		================
+		*/
+		close() {
+			state = { ...state, visible: false };
+		},
+		/*
+		================
+		start
+		================
+		*/
+		start(
+			mode: AlchemyMode,
+			selected: readonly number[],
+			items: ReadonlyMap<number, InventoryItem>,
+			now = 0,
+			quantity = 1,
+			designated?: string
+		) {
+			const process = [ "compound", "advanced", "dissolve" ].includes( mode );
+			if (
+				!state.visible || state.pending ||
+				![ "reinforce", "attribute", "magic", "compound", "advanced", "dissolve" ].includes( mode ) ||
+				now < (state.lockUntil ?? 0) ||
+				selected.length < ([ "compound", "dissolve" ].includes( mode ) ? 1 : 2) ||
+				selected.length > (mode === "compound" ? 9 : mode === "dissolve" ? 2 : 5) ||
+				new Set( selected ).size !== selected.length
+			) {
+				throw Error( "Alchemy operation unavailable" );
+			}
+			for ( const slot of selected ) {
+				if ( !Number.isInteger( slot ) || slot < 13 || slot > 255 || !items.has( slot ) ) {
+					throw Error( "Alchemy slot unavailable" );
+				}
+			}
+			if (
+				(!process && !isAlchemyEquipment( items.get( selected[0]! )!.typeFlags )) ||
+				(mode === "dissolve" && !selected.some( slot => isAlchemyEquipment( items.get( slot )!.typeFlags ) ))
+			) {
+				throw Error( "Alchemy target must be equipment" );
+			}
+			if ( process ) {
+				if ( mode === "dissolve" && quantity !== 1 ) throw Error( "Dissolve has no quantity field" );
+				if ( mode === "advanced" && quantity !== 1 ) throw Error( "Tablet manufacture requires quantity one" );
+				const available = mode === "compound" ?
+					selected.reduce(
+						( sum, slot ) =>
+							sum +
+							((items.get( slot )!.typeFlags & 0xfffe) === 0x35ec ? 0 : items.get( slot )!.quantity),
+						0
+					) :
+					items.get( selected[0]! )!.quantity;
+				if (
+					!Number.isSafeInteger( quantity ) || quantity < 1 || quantity > 0xffffffff || quantity > available
+				) {
+					throw Error( "Invalid compound quantity" );
+				}
+				let opcode: number, payload: Uint8Array;
+				if ( mode === "dissolve" ) {
+					opcode = 0x7549;
+					payload = Uint8Array.of( selected.length, selected[0]!, selected[1] ?? 12 );
+				} else {
+					opcode = 0x716f;
+					const slots = mode === "advanced" ?
+						Array.from( { length: 5 }, ( _, i ) => selected[i] ?? 12 ) :
+						selected;
+					payload = new Uint8Array( 7 + slots.length );
+					payload[0] = 2;
+					payload[1] = mode === "compound" ? 1 : 2;
+					new DataView( payload.buffer ).setUint32( 2, quantity, true );
+					payload[6] = selected.length;
+					payload.set( slots, 7 );
+				}
+				state = {
+					visible: true,
+					pending: true,
+					mode,
+					flags: 0,
+					error: null,
+					slot: selected[0]!,
+					designated,
+					remaining: quantity,
+					total: quantity,
+					lockUntil: now + 2000,
+					locked: true,
+					cancelled: false
+				};
+				return { opcode, payload };
+			}
+			const opcode = mode === "reinforce" ? 0x7373 : 0x7651,
+				payload = Uint8Array.from( [
+					...(mode === "reinforce" ? [] : [ mode === "attribute" ? 2 : 3 ]),
+					selected.length,
+					...selected
+				] );
+			state = { visible: true, pending: true, mode, flags: 0, error: null, slot: selected[0]!, designated };
+			return { opcode, payload };
+		},
+		/*
+		================
+		result
+		================
+		*/
+		result(
+			slot: number,
+			flags: number,
+			error: number | null = null,
+			detail?: Omit<AlchemyOutcome, "sequence" | "flags">
+		): readonly UiSoundHandle[] {
+			const useCuePlayed = held || auto, listed = auto;
+			held = false;
+			auto = false;
+			state = {
+				...state,
+				...released,
+				pending: false,
+				slot,
+				flags,
+				error,
+				...(detail && flags ?
+					{ outcome: { ...detail, flags, sequence: ++outcomes, ...(listed ? { auto: true } : {}) } } :
+					{})
+			};
+			// A fuse of the Auto Alchemy list is heard with the window closed too.
+			if ( (!state.visible && !listed) || !flags ) return [];
+			const cue = flags & 0x10 ? "SND_ELIXIR_SUCCESS" : "SND_ELIXIR_FAILURE";
+			// A held fuse played its use cue while it charged.
+			if ( useCuePlayed ) return [ cue ];
+			// 62B0B0: use always precedes the result cue; destroyed/cancelled reuse failure.
+			return [ "SND_ELIXIR_USE", cue ];
+		},
+		/*
+		================
+		charging
+
+		Port-only, not native (the shard's SRO_ALCHEMY_FUSE_TIME): the server
+		took the fuse and holds it for holdMs before it rolls; for the first
+		cancelMs it may be called off. The use cue plays now, the result cue
+		with the answer.
+		================
+		*/
+		charging( holdMs: number, cancelMs: number ): readonly UiSoundHandle[] {
+			if ( !state.pending || [ "compound", "advanced", "dissolve" ].includes( state.mode ) ) return [];
+			held = true;
+			cancelSpan = cancelMs;
+			cancelUntil = null;
+			state = { ...state, preparing: true, cancellable: cancelMs > 0, chargeMs: holdMs };
+			return state.visible ? [ "SND_ELIXIR_USE" ] : [];
+		},
+		/*
+		================
+		autoFuse
+
+		Port-only, not native (SRO_SR_CLASSIC_AUTO_ALCHEMY): the server began a
+		fuse of the player's list on the item at slot, with a stone that
+		designates designated, or (slot null) the fuse is over. Its answer
+		comes as a fuse by hand's and is seen and heard as one: the use cue
+		plays now, the result cue with the answer.
+		================
+		*/
+		autoFuse( slot: number | null, designated?: string ): readonly UiSoundHandle[] {
+			if ( slot === null || state.pending ) {
+				auto = false;
+				return [];
+			}
+			auto = true;
+			state = { ...state, slot, designated };
+			return [ "SND_ELIXIR_USE" ];
+		},
+		/*
+		================
+		cancel
+		================
+		*/
+		cancel() {
+			if ( state.preparing ) {
+				// One zero byte calls a held fuse off (the port's own request);
+				// the server's bare failure answer frees the window.
+				if ( !state.cancellable ) return null;
+				state = { ...state, cancellable: false };
+				return { opcode: state.mode === "reinforce" ? 0x7373 : 0x7651, payload: Uint8Array.of( 0 ) };
+			}
+			if ( !state.pending || ![ "compound", "advanced", "dissolve" ].includes( state.mode ) ) return null;
+			state = { ...state, pending: false, cancelled: true, remaining: 0 };
+			return { opcode: 0x716f, payload: Uint8Array.of( 1 ) };
+		},
+		/*
+		================
+		compound
+		================
+		*/
+		compound( success: boolean, completed?: number, error: number | null = null ): readonly UiSoundHandle[] {
+			if ( state.cancelled ) return [];
+			const count = Math.max( 0, (state.remaining ?? 0) - (completed ?? 0) );
+			state = { ...state, pending: success && state.mode === "compound" && count > 0, remaining: count, error };
+			return state.visible && success ? [ "SND_ELIXIR_USE" ] : [];
+		},
+		/*
+		================
+		step
+		================
+		*/
+		step( now: number ) {
+			if ( state.cancellable ) {
+				cancelUntil ??= now + cancelSpan;
+				if ( now >= cancelUntil ) {
+					state = { ...state, cancellable: false };
+					return true;
+				}
+			}
+			if ( state.locked && now >= (state.lockUntil ?? 0) ) {
+				state = { ...state, locked: false };
+				return true;
+			}
+			return false;
+		},
+		/*
+		================
+		state
+		================
+		*/
+		state: () => state,
+		/*
+		================
+		reset
+		================
+		*/
+		reset() {
+			held = false;
+			auto = false;
+			state = { visible: false, pending: false, mode: "reinforce", flags: 0, error: null, slot: null };
+		}
+	};
+}

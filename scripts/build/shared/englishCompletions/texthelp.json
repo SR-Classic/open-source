@@ -1,0 +1,737 @@
+{
+ "SRO_GGW_AL_CHANGE": {
+  "english": "<sml2>\n<strong>Changing Basic Attributes</strong><br>\nYou can change the basic attributes of equipment items using alchemy.<br>\nTo change a basic attribute, you need an item called an Attribute Stone.<br>\n<br>\n<strong>How to change an attribute</strong><br>\n* Open the alchemy window with the alchemy icon in the action window.<br>  (You can also press the Y shortcut key.)<br>\n* Press the Att.Enhance tab button in the alchemy window to open the Att.Enhance window.<br>\n* Place the equipment item in the left slot of the Att.Enhance window.<br>\n* Place an Attribute Stone that changes the basic attribute you want on the right side of the Att.Enhance window.<br>\n* Press the Fuse button to complete the attribute change.<br>\n<br>\n<strong>Good to know</strong><br>\n* An attribute change can fail. If it fails, only the Attribute Stone disappears.<br>\n* Besides the attribute the stone is meant to change, one magic attribute or basic attribute may change along with it. This is called Attribute Assimilation, and its probability differs for each Attribute Stone.\n</sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2>\n<strong>\uAE30\uBCF8\uC18D\uC131 \uBCC0\uACBD</strong><br>\n\uC5F0\uAE08\uC220\uC744 \uC774\uC6A9\uD558\uC5EC \uC7A5\uBE44\uC544\uC774\uD15C\uC758 \uAE30\uBCF8\uC18D\uC131\uC744 \uBCC0\uACBD\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n\uAE30\uBCF8\uC18D\uC131\uC744 \uBCC0\uACBD\uD558\uAE30 \uC704\uD574\uC11C\uB294 \uC18D\uC131\uC11D\uC774\uB77C\uB294 \uC544\uC774\uD15C\uC774 \uD544\uC694\uD569\uB2C8\uB2E4.<br>\n<br>\n<strong>\uC18D\uC131\uBCC0\uACBD \uBC29\uBC95</strong><br>\n* \uC561\uC158\uCC3D\uC758 \uC5F0\uAE08\uC220 \uC544\uC774\uCF58\uC744 \uC0AC\uC6A9\uD558\uC5EC \uC5F0\uAE08\uC220 \uCC3D\uC744 \uC5FD\uB2C8\uB2E4.<br>  (\uB2E8\uCD95\uD0A4 Y\uB97C \uB20C\uC5B4\uB3C4 \uB429\uB2C8\uB2E4.)<br>\n* \uC5F0\uAE08\uC220 \uCC3D\uC758 \uC18D\uC131\uAC15\uD654 \uD0ED \uBC84\uD2BC\uC744 \uB20C\uB7EC \uC18D\uC131\uAC15\uD654 \uCC3D\uC744 \uC5FD\uB2C8\uB2E4.<br>\n* \uC18D\uC131\uAC15\uD654 \uCC3D\uC758 \uC67C\uCABD \uC2AC\uB86F\uC5D0 \uC7A5\uBE44\uC544\uC774\uD15C\uC744 \uC62C\uB824 \uB193\uC2B5\uB2C8\uB2E4.<br>\n* \uC18D\uC131\uAC15\uD654 \uCC3D\uC758 \uC624\uB978\uCABD\uC5D0\uB294 \uC6D0\uD558\uB294 \uAE30\uBCF8\uC18D\uC131\uC744 \uBCC0\uACBD\uD560 \uC218 \uC788\uB294 \uC18D\uC131\uC11D\uC744 \uC62C\uB824 \uB193\uC2B5\uB2C8\uB2E4.<br>\n* \uC870\uD569\uD558\uAE30 \uBC84\uD2BC\uC744 \uB204\uB974\uBA74 \uC18D\uC131\uBCC0\uACBD\uC774 \uC644\uB8CC\uB429\uB2C8\uB2E4.<br>\n<br>\n<strong>\uC54C\uC544\uB450\uC138\uC694</strong><br>\n* \uC18D\uC131\uBCC0\uACBD\uC740 \uC2E4\uD328\uD560 \uC218\uB3C4 \uC788\uC73C\uBA70 \uC2E4\uD328\uD560 \uACBD\uC6B0 \uC18D\uC131\uC11D\uB9CC \uC0AC\uB77C\uC9D1\uB2C8\uB2E4.<br>\n* \uC18D\uC131\uC11D\uC5D0\uC11C \uBCC0\uACBD\uD558\uACE0\uC790 \uD558\uB294 \uC18D\uC131 \uC678\uC5D0 \uB9C8\uBC95\uC18D\uC131\uC774\uB098 \uAE30\uBCF8\uC18D\uC131 \uC911 \uD558\uB098\uAC00 \uD568\uAED8 \uBCC0\uACBD\uB420 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uC774\uB7F0 \uAC83\uC744 \uC18D\uC131\uB3D9\uD654\uB77C\uACE0 \uD558\uBA70, \uC18D\uC131\uB3D9\uD654\uD655\uB960\uC740 \uC18D\uC131\uC11D\uB9C8\uB2E4 \uB2E4\uB985\uB2C8\uB2E4.\n</sml2>"
+ },
+ "SRO_GGW_AL_DESTROY": {
+  "english": "<sml2>\n<strong>Breaking Down Equipment Items</strong><br>\nBreaking down equipment items gives more Alchemic Elements at once than breaking down Alchemy materials.<br>\nSometimes an Alchemy Stone or Attribute Stone comes out directly instead of Elements.<br>\nThese items can have a higher or lower Attribute Assimilation probability than ones you make yourself.<br>\n<br>\n<strong>How to break down equipment items</strong><br>\n* Open the alchemy window with the alchemy icon in the action window.<br>  (You can also press the Y shortcut key.)<br>\n* Press the Material processing tab button in the alchemy window to open the Material processing window.<br>\n* Place a <strong>Rondo of Destruction</strong> in the left slot of the Material processing window.<br>\n* Place the equipment item on the right side of the Material processing window.<br>\n* Press the Fuse button to get Alchemic Elements.<br>\n<br>\n<strong>Good to know</strong><br>\n* The Rondo of Destruction can be bought at the General shop.<br>\n* Several Rondos of Destruction may be used up at once.<br>\n* High-degree items break down into large amounts, so make sure you have enough inventory space.<br>\n* If you do not have enough Rondos of Ruin, the breakdown will not take place.\n</sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2>\n<strong>\uC7A5\uBE44\uC544\uC774\uD15C \uBD84\uD574</strong><br>\n\uC5F0\uAE08\uC7AC\uB8CC\uC5D0 \uBE44\uD574 \uC7A5\uBE44\uC544\uC774\uD15C\uC744 \uBD84\uD574\uD558\uBA74 \uD55C\uBC88\uC5D0 \uB354 \uB9CE\uC740 \uC5F0\uAE08\uC6D0\uC18C\uB97C \uC5BB\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n\uAC00\uB054 \uC6D0\uC18C \uC774\uC678\uC5D0 \uC5F0\uAE08\uC11D\uC774\uB098 \uC18D\uC131\uC11D\uC774 \uC9C1\uC811 \uB098\uC624\uAE30\uB3C4 \uD569\uB2C8\uB2E4.<br>\n\uC774 \uC544\uC774\uD15C\uB4E4\uC740 \uC9C1\uC811 \uC81C\uC791\uB41C \uAC83\uBCF4\uB2E4 \uC18D\uC131\uB3D9\uD654 \uD655\uB960\uC774 \uB354 \uB192\uAC70\uB098 \uB354 \uB0AE\uC740 \uAC83\uC774 \uB098\uC62C \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n<br>\n<strong>\uC7A5\uBE44\uC544\uC774\uD15C \uBD84\uD574\uBC29\uBC95</strong><br>\n* \uC561\uC158\uCC3D\uC758 \uC5F0\uAE08\uC220 \uC544\uC774\uCF58\uC744 \uC0AC\uC6A9\uD558\uC5EC \uC5F0\uAE08\uC220 \uCC3D\uC744 \uC5FD\uB2C8\uB2E4.<br>  (\uB2E8\uCD95\uD0A4 Y\uB97C \uB20C\uC5B4\uB3C4 \uB429\uB2C8\uB2E4.)<br>\n* \uC5F0\uAE08\uC220 \uCC3D\uC758 \uC7AC\uB8CC\uAC00\uACF5 \uD0ED \uBC84\uD2BC\uC744 \uB20C\uB7EC \uC7AC\uB8CC\uAC00\uACF5 \uCC3D\uC744 \uC5FD\uB2C8\uB2E4.<br>\n* \uC7AC\uB8CC\uAC00\uACF5 \uCC3D\uC758 \uC67C\uCABD \uC2AC\uB86F\uC5D0 <strong>\uD30C\uAD34\uC758 \uB860\uB3C4</strong>\uB97C \uC62C\uB824 \uB193\uC2B5\uB2C8\uB2E4.<br>\n* \uC7AC\uB8CC\uAC00\uACF5 \uCC3D\uC758 \uC624\uB978\uCABD\uC5D0\uB294 \uC7A5\uBE44\uC544\uC774\uD15C\uC744 \uC62C\uB824 \uB193\uC2B5\uB2C8\uB2E4.<br>\n* \uC870\uD569\uD558\uAE30 \uBC84\uD2BC\uC744 \uB204\uB974\uBA74 \uC5F0\uAE08\uC6D0\uC18C\uB97C \uC5BB\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n<br>\n<strong>\uC54C\uC544\uB450\uC138\uC694</strong><br>\n* \uD30C\uAD34\uC758 \uB860\uB3C4\uB294 \uC7A1\uD654\uC810\uC5D0\uC11C \uAD6C\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n* \uD30C\uAD34\uC758 \uB860\uB3C4\uB294 \uD55C\uBC88\uC5D0 \uC5EC\uB7EC \uAC1C\uAC00 \uC18C\uBAA8\uB420 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n* \uB192\uC740 \uCC28\uC218\uC758 \uC544\uC774\uD15C\uC740 \uB9CE\uC740 \uC591\uC774 \uBD84\uD574\uB418\uBBC0\uB85C \uC778\uBCA4\uD1A0\uB9AC \uACF5\uAC04\uC744 \uCDA9\uBD84\uD788 \uD655\uBCF4\uD574 \uB450\uB294 \uAC83\uC774 \uC88B\uC2B5\uB2C8\uB2E4.<br>\n* \uD30C\uBA78\uC758 \uB860\uB3C4\uAC00 \uBD80\uC871\uD560 \uACBD\uC6B0, \uBD84\uD574\uAC00 \uC774\uB8E8\uC5B4 \uC9C0\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4.\n</sml2>"
+ },
+ "SRO_GGW_AL_PRODUCT": {
+  "english": "<sml2>\n<strong>Making Alchemy Stones and Attribute Stones</strong><br>\nAlchemy Stones, which grant magic attributes, and Attribute Stones, which change basic attributes, can all be made yourself with alchemy.<br>\nBoth are made by combining an Alchemy tablet with Alchemic Elements.<br>\n<br>\n<strong>How to make Alchemy Stones and Attribute Stones</strong><br>\n* Open the alchemy window with the alchemy icon in the action window.<br>  (You can also press the Y shortcut key.)<br>\n* Press the Material processing tab button in the alchemy window to open the Material processing window.<br>\n* Place an Alchemy tablet in the left slot of the Material processing window.<br>\n* Place the Alchemic Elements the tablet requires on the right side of the Material processing window.<br>\n* Press the Fuse button to get the Alchemy Stone (or Attribute Stone) named on the tablet.<br>\n<br>\n<strong>Good to know</strong><br>\n* Alchemy tablets can be obtained by hunting monsters.<br>\n* Alchemic Elements are obtained by breaking down monster by-products (Alchemy materials) obtained by hunting monsters.<br>\n* Making Alchemy Stones and Attribute Stones from an Alchemy tablet never fails.\n</sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2>\n<strong>\uC5F0\uAE08\uC11D, \uC18D\uC131\uC11D \uC81C\uC791</strong><br>\n\uB9C8\uBC95\uC18D\uC131\uC744 \uBD80\uC5EC\uD560 \uC218 \uC788\uB294 \uC5F0\uAE08\uC11D\uC774\uB098 \uAE30\uBCF8\uC18D\uC131\uC744 \uBCC0\uACBD\uD560 \uC218 \uC788\uB294 \uC18D\uC131\uC11D\uB4F1\uC740 \uBAA8\uB450 \uC5F0\uAE08\uC220\uB85C \uC9C1\uC811 \uC81C\uC791\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n\uC5F0\uAE08\uC11D\uC774\uB098 \uC18D\uC131\uC11D\uC740 \uBAA8\uB450 \uC5F0\uAE08\uC11C\uD310\uACFC \uC5F0\uAE08\uC6D0\uC18C\uB97C \uC870\uD569\uD558\uC5EC \uB9CC\uB4E4 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n<br>\n<strong>\uC5F0\uAE08\uC11D, \uC18D\uC131\uC11D \uC81C\uC791\uBC29\uBC95</strong><br>\n* \uC561\uC158\uCC3D\uC758 \uC5F0\uAE08\uC220 \uC544\uC774\uCF58\uC744 \uC0AC\uC6A9\uD558\uC5EC \uC5F0\uAE08\uC220 \uCC3D\uC744 \uC5FD\uB2C8\uB2E4.<br>  (\uB2E8\uCD95\uD0A4 Y\uB97C \uB20C\uC5B4\uB3C4 \uB429\uB2C8\uB2E4.)<br>\n* \uC5F0\uAE08\uC220 \uCC3D\uC758 \uC7AC\uB8CC\uAC00\uACF5 \uD0ED \uBC84\uD2BC\uC744 \uB20C\uB7EC \uC7AC\uB8CC\uAC00\uACF5 \uCC3D\uC744 \uC5FD\uB2C8\uB2E4.<br>\n* \uC7AC\uB8CC\uAC00\uACF5 \uCC3D\uC758 \uC67C\uCABD \uC2AC\uB86F\uC5D0 \uC5F0\uAE08\uC11C\uD310\uC744 \uC62C\uB824 \uB193\uC2B5\uB2C8\uB2E4.<br>\n* \uC7AC\uB8CC\uAC00\uACF5 \uCC3D\uC758 \uC624\uB978\uCABD\uC5D0\uB294 \uC5F0\uAE08\uC11C\uD310\uC774 \uC694\uAD6C\uD558\uB294 \uC5F0\uAE08\uC6D0\uC18C\uB97C \uC62C\uB824 \uB193\uC2B5\uB2C8\uB2E4.<br>\n* \uC870\uD569\uD558\uAE30 \uBC84\uD2BC\uC744 \uB204\uB974\uBA74 \uC5F0\uAE08\uC11C\uD310\uC5D0 \uBA85\uC2DC\uB41C \uC5F0\uAE08\uC11D(\uD639\uC740 \uC18D\uC131\uC11D)\uC744 \uC5BB\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n<br>\n<strong>\uC54C\uC544\uB450\uC138\uC694</strong><br>\n* \uC5F0\uAE08\uC11C\uD310\uC740 \uBAAC\uC2A4\uD130\uB97C \uC0AC\uB0E5\uD558\uC5EC \uC5BB\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n* \uC5F0\uAE08\uC6D0\uC18C\uB294 \uBAAC\uC2A4\uD130\uB97C \uC0AC\uB0E5\uD558\uC5EC \uC5BB\uC740 \uBAAC\uC2A4\uD130\uBD80\uC0B0\uBB3C(\uC5F0\uAE08\uC7AC\uB8CC)\uB97C \uBD84\uD574\uD558\uC5EC \uC5BB\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n* \uC5F0\uAE08\uC11C\uD310\uC73C\uB85C \uC5F0\uAE08\uC11D, \uC18D\uC131\uC11D\uC744 \uB9CC\uB4E4 \uB54C\uC5D0\uB294 \uC2E4\uD328\uD558\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4.\n</sml2>"
+ },
+ "SRO_GGW_EVE_JOBCHOICE_EUROPE": {
+  "english": "<sml2><strong><font color=\"255,255,0,0\">[The thief job is a system available only on adult servers.]</font></strong><br><br>You have finally reached level 20. This is where the fun of Silkroad begins.<br>Why? Because <strong>at level 20 you can choose a job</strong>.<br>Silkroad has three jobs: trader, hunter and thief. Choose the job you want, join its job guild, create an alias and put on a job suit~! and you are ready.<br>Choosing a job once does not mean you must stick with it forever. You can change jobs whenever you like, so do not worry about choosing. Of course, leaving a job guild comes with penalties such as not being able to rejoin for 7 days and having your alias deleted, but that is fair enough, right?<br>You can easily find the job guild members of Constantinople by looking at the picture below. Visit the job guild you want, join it, buy a job suit and dive into the true world of Silkroad. Good luck!<br><img src=\"interface\\image\\eguide_jobchoice_eu.ddj\"></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong><font color=\"255,255,0,0\">[\uB3C4\uC801 \uC9C1\uC5C5\uC740 \uC131\uC778\uC11C\uBC84\uC5D0\uB9CC \uC801\uC6A9\uB418\uB294 \uC2DC\uC2A4\uD15C\uC785\uB2C8\uB2E4.]</font></strong><br><br>\uB4DC\uB514\uC5B4 \uB808\uBCA8 20\uC774 \uB418\uC168\uAD70\uC694. \uC2E4\uD06C\uB85C\uB4DC\uC758 \uC7AC\uBBF8\uB294 \uC774\uC81C\uBD80\uD130 \uC5D0\uC694.<br>\uC65C\uB0D0\uAD6C\uC694? <strong>\uB808\uBCA8 20\uC774 \uB418\uBA74 \uC9C1\uC5C5\uC744 \uC120\uD0DD</strong>\uD560 \uC218 \uC788\uAC70\uB4E0\uC694.<br>\uC2E4\uD06C\uB85C\uB4DC\uC5D0\uB294 \uC0C1\uC778, \uD5CC\uD130, \uB3C4\uC801\uC758 \uC138\uAC00\uC9C0 \uC9C1\uC5C5\uC774 \uC874\uC7AC\uD558\uB294\uB370 \uC720\uC800\uAC00 \uC6D0\uD558\uB294 \uC9C1\uC5C5\uC744 \uC120\uD0DD\uD558\uC5EC \uC9C1\uC5C5 \uC870\uD569\uC5D0 \uAC00\uC785\uD558\uACE0 \uAC00\uBA85\uC744 \uB9CC\uB4E0 \uD6C4\uC5D0 \uC9C1\uC5C5\uBCF5\uC744 \uCC29\uC6A9\uD558\uBA74~! \uC9C1\uC5C5 \uC900\uBE44\uAC00 \uC644\uB8CC \uB418\uC694.<br>\uD55C\uBC88 \uC9C1\uC5C5\uC744 \uC120\uD0DD\uD588\uB2E4\uACE0 \uACC4\uC18D \uADF8 \uC9C1\uC5C5\uB9CC \uD574\uC57C \uD558\uB294 \uAC83\uC740 \uC544\uB2C8\uAD6C\uC694. \uC5B8\uC81C\uB4E0\uC9C0 \uC6D0\uD560 \uB54C \uC9C1\uC5C5\uC744 \uBC14\uAFC0 \uC218 \uC788\uC73C\uB2C8 \uBD80\uB2F4 \uAC16\uC9C0 \uB9D0\uACE0 \uC9C1\uC5C5\uC744 \uC120\uD0DD\uD558\uC138\uC694. \uBB50 \uBB3C\uB860 \uC9C1\uC5C5 \uC870\uD569\uC744 \uD0C8\uD1F4\uD558\uBA74 7\uC77C \uB3D9\uC548 \uC9C1\uC5C5 \uC870\uD569\uC5D0 \uC7AC\uAC00\uC785\uC774 \uBD88\uAC00\uD558\uACE0 \uAC00\uBA85\uC774 \uC0AD\uC81C\uB418\uB294 \uB4F1\uC758 \uD398\uB110\uD2F0\uB294 \uC874\uC7AC\uD558\uC9C0\uB9CC \uADF8 \uC815\uB3C4\uB294 \uC774\uD574\uD574\uC8FC\uC2DC\uACA0\uC8E0?<br>\uCF58\uC2A4\uD0C4\uD2F0\uB178\uD50C\uC758 \uC9C1\uC5C5 \uC870\uD569\uC6D0\uB4E4\uC740 \uC544\uB798\uC758 \uADF8\uB9BC\uC744 \uCC38\uC870\uD558\uC2DC\uBA74 \uC5B4\uB835\uC9C0 \uC54A\uAC8C \uCC3E\uC73C\uC2E4 \uC218 \uC788\uC744 \uAC70\uC5D0\uC694. \uC6D0\uD558\uB294 \uC9C1\uC5C5\uC870\uD569\uC744 \uCC3E\uC544\uAC00 \uC870\uD569\uC5D0 \uAC00\uC785\uD558\uC2E0 \uD6C4 \uC9C1\uC5C5 \uBCF5\uC7A5\uC744 \uAD6C\uC785\uD558\uC154\uC11C \uC9C4\uC815\uD55C \uC2E4\uD06C\uB85C\uB4DC\uC758 \uC138\uACC4\uC5D0 \uBE60\uC838\uBCF4\uC138\uC694. \uD30C\uC774\uD305!<br><img src=\"interface\\image\\eguide_jobchoice_eu.ddj\"></sml2>"
+ },
+ "SRO_GGW_EVE_QUEST": {
+  "english": "<sml2>You have talked with an NPC waiting for your help.<br>You can receive rewards by completing the quests they give you.<br>After receiving a quest, you can check the list and details of the quests you are doing in the <strong>quest information window</strong> by pressing <strong>the [q] shortcut key</strong>.<br>Click the arrow to the left of a quest name in the quest information window to see the quest's objectives.<br>Click the open scroll on the left to see detailed information about the quest.<br>A red scroll means a quest above your level, yellow means your level and teal means below your level, so do the quests that suit you.<br><br><img src=\"interface\\image\\eguide_quest.ddj\"><br><br>\nIn the quest information window, normal quests that you can do alone whether or not you are in a party show a blue quest name box, and party quests that can only be done in an experience-sharing / auto-item-distribution party show a green quest name box.<br>\nClick a quest name in the quest information window to see the locations of the NPCs related to the quest on the minimap and world map.<br><img src=\"interface\\image\\eguide_quest_click.ddj\"><br><br>\nIf you want to know which quests you can do or have completed, use the <strong>quest dictionary</strong>. <strong>The quest dictionary shortcut key is [h]</strong>.<br>\nFor more details about quests, see the quest help. <strong>The quest help shortcut key is [h]</strong>.<br><img src=\"interface\\image\\eguide_quest_guide.ddj\"><br>\n<br>\nWe hope you get lost in the hidden stories of the Silk Road through its quests.<br><br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2>\uB2F9\uC2E0\uC758 \uB3C4\uC6C0\uC744 \uAE30\uB2E4\uB9AC\uB294 NPC\uC640 \uB300\uD654\uB97C \uD558\uC168\uAD70\uC694.<br>\uADF8\uB4E4\uC774 \uB2F9\uC2E0\uC5D0\uAC8C \uC900 \uD018\uC2A4\uD2B8\uB97C \uC218\uD589\uD558\uBA74 \uBCF4\uC0C1\uC744 \uBC1B\uC744 \uC218 \uC788\uC5B4\uC694.<br>\uD018\uC2A4\uD2B8\uB97C \uBC1B\uC740 \uD6C4 \uC790\uC2E0\uC774 \uC218\uD589\uD558\uACE0 \uC788\uB294 \uD018\uC2A4\uD2B8 \uBAA9\uB85D \uB610\uB294 \uC815\uBCF4\uB294 <strong>\uB2E8\uCD95\uD0A4 [q]</strong>\uB97C \uB20C\uB7EC <strong>\uD018\uC2A4\uD2B8 \uC815\uBCF4\uCC3D</strong> \uC5D0\uC11C \uD655\uC778\uD560 \uC218 \uC788\uC5B4\uC694.<br>\uD018\uC2A4\uD2B8 \uC815\uBCF4\uCC3D\uC5D0\uC11C \uD018\uC2A4\uD2B8 \uC774\uB984 \uC88C\uCE21\uC5D0 \uC788\uB294 \uD654\uC0B4\uD45C\uB97C \uD074\uB9AD\uD558\uBA74 \uC790\uC2E0\uC774 \uC218\uD589\uD574\uC57C \uD560 \uD018\uC2A4\uD2B8\uC758 \uBAA9\uD45C\uB97C \uD655\uC778\uD560 \uC218 \uC788\uC5B4\uC694.<br>\uADF8\uB9AC\uACE0 \uC88C\uCE21\uC758 \uD3BC\uCCD0\uC9C4 \uB450\uB8E8\uB9C8\uB9AC\uB97C \uD074\uB9AD\uD558\uBA74 \uD574\uB2F9 \uD018\uC2A4\uD2B8\uC5D0 \uB300\uD55C \uC790\uC138\uD55C \uC815\uBCF4\uB97C \uD655\uC778\uD560 \uC218 \uC788\uC5B4\uC694.<br>\uB450\uB8E8\uB9C8\uB9AC \uC0C9\uAE54\uC774 \uBD89\uC740 \uC0C9\uC774\uBA74 \uC790\uC2E0\uBCF4\uB2E4 \uB192\uC740 \uB808\uBCA8, \uB178\uB780 \uC0C9\uC774\uBA74 \uC790\uC2E0\uACFC \uB3D9\uC77C\uD55C \uB808\uBCA8, \uCCAD\uB85D\uC0C9\uC774\uBA74 \uC790\uC2E0\uBCF4\uB2E4 \uB0AE\uC740 \uB808\uBCA8\uC758 \uD018\uC2A4\uD2B8\uB97C \uB73B\uD558\uB2C8 \uC790\uC2E0\uC5D0\uAC8C \uB9DE\uB294 \uD018\uC2A4\uD2B8\uB97C \uC218\uD589\uD558\uC2DC\uBA74 \uB418\uC694.<br><br><img src=\"interface\\image\\eguide_quest.ddj\"><br><br>\n\uD018\uC2A4\uD2B8 \uC815\uBCF4\uCC3D\uC5D0\uC11C \uD30C\uD2F0 \uC5EC\uBD80\uC5D0 \uAD00\uACC4\uC5C6\uC774 \uD63C\uC790\uC11C \uC218\uD589\uD560 \uC218 \uC788\uB294 \uC77C\uBC18 \uD018\uC2A4\uD2B8\uB294 \uD018\uC2A4\uD2B8 \uC774\uB984 \uBC15\uC2A4\uAC00 \uD30C\uB780\uC0C9\uC73C\uB85C \uBCF4\uC5EC\uC9C0\uACE0 \uACBD\uD5D8\uCE58 \uACF5\uC720/ \uC544\uC774\uD15C \uC790\uB3D9\uBD84\uBC30 \uD30C\uD2F0\uB97C \uD588\uC744 \uB54C\uC5D0\uB9CC \uC218\uD589 \uAC00\uB2A5\uD55C \uD30C\uD2F0 \uD018\uC2A4\uD2B8\uB294 \uD018\uC2A4\uD2B8 \uC774\uB984 \uBC15\uC2A4\uAC00 \uCD08\uB85D\uC0C9\uC73C\uB85C \uBCF4\uC5EC\uC838\uC694.<br>\n\uC218\uD589\uC911\uC778 \uD018\uC2A4\uD2B8\uC5D0 \uAD00\uB828\uB41C NPC\uC758 \uC704\uCE58\uB294 \uD018\uC2A4\uD2B8 \uC815\uBCF4\uCC3D\uC5D0\uC11C \uD018\uC2A4\uD2B8 \uC774\uB984\uC744 \uD074\uB9AD\uD558\uC2DC\uBA74 \uBBF8\uB2C8\uB9F5\uACFC \uC6D4\uB4DC\uB9F5\uC5D0\uC11C \uD655\uC778\uD560 \uC218 \uC788\uC5B4\uC694.<br><img src=\"interface\\image\\eguide_quest_click.ddj\"><br><br>\n\uB9CC\uC57D \uC790\uC2E0\uC774 \uC218\uD589\uD560 \uC218 \uC788\uB294 \uD018\uC2A4\uD2B8 \uB610\uB294 \uC218\uD589 \uC644\uB8CC\uD55C \uD018\uC2A4\uD2B8\uB97C \uC54C\uACE0 \uC2F6\uB2E4\uBA74 <strong>\uD018\uC2A4\uD2B8 \uC0AC\uC804</strong>\uC744 \uC774\uC6A9\uD558\uC2DC\uBA74 \uB418\uC694. <strong>\uD018\uC2A4\uD2B8 \uC0AC\uC804\uC758 \uB2E8\uCD95\uD0A4\uB294 [h]</strong> \uC5D0\uC694.<br>\n\uADF8 \uBC16\uC5D0 \uD018\uC2A4\uD2B8\uC5D0 \uB300\uD55C \uC790\uC138\uD55C \uC815\uBCF4\uB294 \uD018\uC2A4\uD2B8 \uB3C4\uC6C0\uB9D0\uC744 \uCC38\uACE0\uD558\uC138\uC694. <strong>\uD018\uC2A4\uD2B8 \uB3C4\uC6C0\uB9D0\uC758 \uB2E8\uCD95\uD0A4\uB294 [h]</strong> \uC5D0\uC694.<br><img src=\"interface\\image\\eguide_quest_guide.ddj\"><br>\n<br>\n\uD018\uC2A4\uD2B8\uB97C \uD1B5\uD574 \uC2E4\uD06C\uB85C\uB4DC\uC758 \uC228\uACA8\uC9C4 \uC774\uC57C\uAE30\uB4E4\uC5D0 \uD478\uC6B1 \uBE60\uC838\uBCF4\uC2DC\uAE38 \uBC14\uB798\uC694.<br><br></sml2>"
+ },
+ "SRO_GGW_EVE_WEARARMOR_EUROPE": {
+  "english": "<sml2>Congratulations on getting equipment.<br>Equipment only takes effect once you wear it, so here is <strong>how to put on equipment</strong>.<br>The picture will make it clear right away.<br>First open the inventory window~ left-click the equipment you want to wear, move the mouse to the equipment slot and click again~!<br>It finds the right slot for you, so it is very easy.<br>The inventory shortcut key is [i].<br>Whenever you get weapons or armor from now on, wear them and become an even stronger Silkroad adventurer ^^<br>Oh! And one more thing! Whether you can wear armor depends on your mastery, so keep that in mind. <br><br><img src=\"interface\\image\\eguide_weararmor.ddj\"></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2>\uC7A5\uBE44\uB97C \uD68D\uB4DD\uD558\uC2E0\uAC78 \uCD95\uD558 \uB4DC\uB824\uC694.<br>\uD68D\uB4DD\uD55C \uC7A5\uBE44\uB294 \uCC29\uC6A9\uC744 \uD558\uC154\uC57C \uD6A8\uACFC\uB97C \uC5BB\uC744 \uC218 \uC788\uC73C\uB2C8 <strong>\uC7A5\uBE44\uB97C \uCC29\uC6A9\uD558\uB294 \uBC29\uBC95</strong>\uC744 \uC54C\uB824\uB4DC\uB9B4\uAC8C\uC694.<br>\uADF8\uB9BC\uC744 \uBCF4\uC2DC\uBA74 \uC774\uD574\uAC00 \uAE08\uBC29 \uB418\uC2E4 \uAC70\uC5D0\uC694.<br>\uC6B0\uC120 \uC18C\uC9C0\uD488 \uCC3D\uC744 \uC5EC\uC2E0 \uD6C4~ \uCC29\uC6A9\uD558\uC2E4 \uC7A5\uBE44\uB97C \uC67C\uCABD \uD074\uB9AD\uD55C \uD6C4 \uB9C8\uC6B0\uC2A4\uB97C \uC7A5\uBE44 \uCE78\uC73C\uB85C \uC6C0\uC9C1\uC778 \uD6C4 \uB2E4\uC2DC \uD074\uB9AD~!<br>\uB9DE\uB294 \uC704\uCE58\uB294 \uC54C\uC544\uC11C \uCC3E\uC544\uC8FC\uB2C8 \uC544\uC8FC \uC27D\uC8E0.<br>\uC18C\uC9C0\uD488\uCC3D\uC758 \uB2E8\uCD95\uD0A4\uB294 [i]\uC5D0\uC694.<br>\uC55E\uC73C\uB85C \uBB34\uAE30\uB098 \uBC29\uC5B4\uAD6C\uB97C \uD68D\uB4DD\uD558\uC2DC\uBA74 \uCC29\uC6A9\uD558\uC154\uC11C \uB354\uC6B1 \uAC15\uD55C \uC2E4\uD06C\uC778\uC774 \uB418\uC138\uC694 ^^<br>\uC544! \uADF8\uB9AC\uACE0 \uD558\uB098 \uB354! \uBC29\uC5B4\uAD6C\uB294 \uB9C8\uC2A4\uD130\uB9AC\uC5D0 \uB530\uB77C \uCC29\uC6A9\uAC00\uB2A5 \uC5EC\uBD80\uAC00 \uACB0\uC815\uB418\uB2C8 \uC774 \uC810 \uC720\uC758\uD558\uC138\uC694. <br><br><img src=\"interface\\image\\eguide_weararmor.ddj\"></sml2>"
+ },
+ "SRO_GGW_EVE_WELCOME_EUROPE": {
+  "english": "<sml2><strong><img src=\"interface\\guide\\gd_start.ddj\"><br>Welcome to the world of Silkroad.<br><br>The Silk Road is now open to you. Whether you strike it rich through trade, roam the vast lawless continent as a lone wolf, or become a guardian who keeps the peace of the Silk Road is all up to you.<br><br>Go and see <font color=\"255,255,0,0\">Guide Lipria at the north gate of Constantinople</font> or <font color=\"255,255,0,0\">Guide Raffy at the west gate of Constantinople</font>. With their advice, your first steps on the Silk Road will shine all the brighter.<br><br>May the glory of the Silk Road be with you.</strong></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong><img src=\"interface\\guide\\gd_start.ddj\"><br>\uC2E4\uD06C\uB85C\uB4DC\uC758 \uC138\uC0C1\uC5D0 \uC811\uC18D\uD558\uC2E0\uAC78 \uD658\uC601\uD569\uB2C8\uB2E4.<br><br>\uC774\uC81C \uC2E4\uD06C\uB85C\uB4DC\uC758 \uAE38\uC740 \uC5F4\uB838\uC2B5\uB2C8\uB2E4. \uC774 \uC138\uC0C1\uC5D0\uC11C \uBB34\uC5ED\uC5D0 \uC131\uACF5\uD574\uC11C \uD070 \uB3C8\uC744 \uBC8C \uAC83\uC778\uC9C0, \uAD11\uD65C\uD55C \uBB34\uBC95\uCC9C\uC9C0\uC758 \uB300\uB959\uC744 \uB204\uBE44\uB294 \uD55C \uB9C8\uB9AC \uB291\uB300\uAC00 \uB420 \uAC83\uC778\uC9C0, \uD639\uC740 \uC2E4\uD06C\uB85C\uB4DC\uC758 \uD3C9\uD654\uB97C \uC9C0\uD0A4\uB294 \uC218\uD638\uC790\uAC00 \uB420 \uAC83\uC778\uC9C0\uB294 \uBAA8\uB450 \uB2F9\uC2E0\uC758 \uC120\uD0DD\uC5D0 \uB2EC\uB824\uC788\uC2B5\uB2C8\uB2E4.<br><br><font color=\"255,255,0,0\">\uCF58\uC2A4\uD0C4\uD2F0\uB178\uD50C \uBD81\uBB38\uC5D0 \uC788\uB294 \uC548\uB0B4\uC778 \uB9AC\uD504\uB9AC\uC544</font> \uB610\uB294 <font color=\"255,255,0,0\">\uCF58\uC2A4\uD0C4\uD2F0\uB178\uD50C \uC11C\uBB38\uC5D0 \uC788\uB294 \uC548\uB0B4\uC778 \uB77C\uD53C</font> \uC5D0\uAC8C \uAC00\uBCF4\uC2ED\uC2DC\uC624. \uADF8\uB4E4\uC758 \uC870\uC5B8\uC744 \uD1B5\uD574 \uB2F9\uC2E0\uC774 \uC2E4\uD06C\uB85C\uB4DC\uC5D0 \uB0B4\uB51B\uB294 \uBC1C\uAC78\uC74C\uC740 \uB354\uC6B1 \uBE5B\uB098\uAC8C \uB420 \uAC83\uC785\uB2C8\uB2E4.<br><br>\uC2E4\uD06C\uB85C\uB4DC\uC758 \uC601\uAD11\uC774 \uB2F9\uC2E0\uACFC \uD568\uAED8 \uD558\uAE30\uB97C.</strong></sml2>"
+ },
+ "SRO_GGW_GDG_GROWTH1": {
+  "english": "<sml2>\n<strong>[Guild Growth]</strong><br><br>\nA guild can grow from level 1 to level 5 through various factors, and the more it grows, the more management benefits and power it gains.<br><br>\n- What a guild needs to grow<br>\n * Gold: the currency of the Silkroad world<br>\n * GP: guild experience, earned in the same amount as the SP (skill points) guild members gain by hunting<br><br>\n- Benefits of guild growth<br>\n[Level 1]<br>\n * More guild members: 15 in total including the master<br>\n * Guild notice<br>\n * Accept members<br>\n * Expel members<br>\n * Disband guild<br>\n * Guild war<br>\n * Grant authority<br>\n * Transfer mastership<br><br>\n[Level 2]<br>\n * More guild members: 20 in total including the master<br>\n * Union<br>\n * Union chat (up to 7 people)<br>\n * Guild storage<br><br>\n[Level 3]<br>\n * More guild members: 25 in total including the master<br>\n * Guild mail<br>\n * Guild storage expansion<br><br>\n[Level 4]<br>\n * More guild members: 35 in total including the master<br>\n * Guild storage expansion<br>\n[Level 5]<br>\n * More guild members: 50 in total including the master<br>\n</sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2>\n<strong>[\uAE38\uB4DC \uC131\uC7A5]</strong><br><br>\n\uAE38\uB4DC\uB294 \uB2E4\uC591\uD55C \uC694\uC18C\uB97C \uD1B5\uD574 \uB808\uBCA81\uBD80\uD130 \uB808\uBCA85\uAE4C\uC9C0 \uC131\uC7A5\uD560 \uC218 \uC788\uC73C\uBA70, \uAE38\uB4DC\uB294 \uC131\uC7A5\uD558\uAC8C \uB420\uC218\uB85D \uB9CE\uC740 \uC6B4\uC601\uD61C\uD0DD\uACFC \uD798\uC744 \uC5BB\uAC8C \uB429\uB2C8\uB2E4.<br><br>\n- \uAE38\uB4DC\uB97C \uC131\uC7A5\uC2DC\uD0A4\uAE30 \uC704\uD574 \uD544\uC694\uD55C \uC694\uC18C<br>\n * \uACE8\uB4DC : \uC2E4\uD06C\uB85C\uB4DC \uC138\uACC4\uC758 \uD654\uD3D0<br>\n * gp : \uAE38\uB4DC\uC6D0\uB4E4\uC774 \uC0AC\uB0E5\uC744 \uD1B5\uD574 \uC2B5\uB4DD\uD558\uB294 sp (\uC2A4\uD0AC \uD3EC\uC778\uD2B8)\uB9CC\uD07C \uC5BB\uC744 \uC218 \uC788\uB294 \uAE38\uB4DC \uACBD\uD5D8\uCE58<br><br>\n- \uAE38\uB4DC \uC131\uC7A5\uC774\uB4DD<br>\n[\uB808\uBCA81]<br>\n * \uAE38\uB4DC\uC6D0 \uC778\uC6D0\uC99D\uAC00 : \uB2E8\uC7A5 \uD3EC\uD568 \uCD1D 15 \uBA85<br>\n * \uAE38\uB4DC\uACF5\uC9C0 \uAE30\uB2A5<br>\n * \uC870\uC9C1\uC6D0 \uAC00\uC785\uAC00\uB2A5<br>\n * \uC870\uC9C1\uC6D0 \uC81C\uBA85\uAC00\uB2A5<br>\n * \uAE38\uB4DC \uD574\uCCB4 \uAC00\uB2A5<br>\n * \uAE38\uB4DC \uC804\uC7C1 \uAC00\uB2A5<br>\n * \uAD8C\uD55C \uBD80\uC5EC \uAC00\uB2A5<br>\n * \uB2E8\uC7A5 \uC774\uC784 \uAC00\uB2A5<br><br>\n[\uB808\uBCA82]<br>\n * \uAE38\uB4DC\uC6D0 \uC778\uC6D0\uC99D\uAC00 : \uB2E8\uC7A5 \uD3EC\uD568 \uCD1D 20\uBA85<br>\n * \uB3D9\uB9F9 \uAC00\uB2A5<br>\n * \uB3D9\uB9F9 \uCC44\uD305 \uAC00\uB2A5 (\uCD5C\uB300 7\uBA85)<br>\n * \uAE38\uB4DC \uCC3D\uACE0 \uC0AC\uC6A9\uAC00\uB2A5<br><br>\n[\uB808\uBCA83]<br>\n * \uAE38\uB4DC\uC6D0 \uC778\uC6D0\uC99D\uAC00 : \uB2E8\uC7A5 \uD3EC\uD568 \uCD1D 25\uBA85<br>\n * \uAE38\uB4DC\uBA54\uC77C \uC0AC\uC6A9\uAC00\uB2A5<br>\n * \uAE38\uB4DC \uCC3D\uACE0 \uC99D\uC124<br><br>\n[\uB808\uBCA84]<br>\n * \uAE38\uB4DC\uC6D0 \uC778\uC6D0\uC99D\uAC00 : \uB2E8\uC7A5 \uD3EC\uD568 \uCD1D 35\uBA85<br>\n * \uAE38\uB4DC \uCC3D\uACE0 \uC99D\uC124<br>\n[\uB808\uBCA85]<br>\n * \uAE38\uB4DC\uC6D0 \uC778\uC6D0\uC99D\uAC00 : \uB2E8\uC7A5 \uD3EC\uD568 \uCD1D 50\uBA85<br>\n</sml2>"
+ },
+ "SRO_GGW_MENU_AL_DECOMPOSITION": {
+  "english": "Breaking Down Alchemy Materials",
+  "basis": "translated-retail-korean",
+  "source": "\uC5F0\uAE08\uC7AC\uB8CC \uBD84\uD574"
+ },
+ "SRO_GGW_MENU_AL_DESTROY": {
+  "english": "Breaking Down Equipment Items",
+  "basis": "translated-retail-korean",
+  "source": "\uC7A5\uBE44\uC544\uC774\uD15C \uBD84\uD574"
+ },
+ "SRO_GGW_MENU_AL_PRODUCT": {
+  "english": "Making Alchemy/Attribute Stones",
+  "basis": "translated-retail-korean",
+  "source": "\uC5F0\uAE08/\uC18D\uC131\uC11D \uC81C\uC791"
+ },
+ "SRO_GGW_MENU_EVE_QUEST": {
+  "english": "Quests",
+  "basis": "translated-retail-korean",
+  "source": "\uD018\uC2A4\uD2B8"
+ },
+ "SRO_GGW_MENU_GDG_GROWTH1": {
+  "english": "Guild Growth",
+  "basis": "translated-retail-korean",
+  "source": "\uAE38\uB4DC \uC131\uC7A5"
+ },
+ "SRO_GGW_MENU_QCH_CHEF_1": {
+  "english": "Lost Child",
+  "basis": "translated-retail-korean",
+  "source": "\uC0AC\uB77C\uC9C4 \uC544\uC774"
+ },
+ "SRO_GGW_MENU_QCH_EA1_1": {
+  "english": "Battle with Weasel",
+  "basis": "translated-retail-korean",
+  "source": "\uAD50\uC871\uACFC\uC758 \uC2F8\uC6C0"
+ },
+ "SRO_GGW_MENU_QCH_SMITH_1": {
+  "english": "Delivering the Weapon List",
+  "basis": "translated-retail-korean",
+  "source": "\uBB34\uAE30\uB0B4\uC5ED\uC11C \uBC30\uB2EC"
+ },
+ "SRO_GGW_MENU_QCH_TUTORIAL": {
+  "english": "Tutorial",
+  "basis": "translated-retail-korean",
+  "source": "\uD29C\uD1A0\uB9AC\uC5BC"
+ },
+ "SRO_GGW_MENU_QKT_MANAGER_1": {
+  "english": "Bunwang's Highest-Quality Nephrite",
+  "basis": "translated-retail-korean",
+  "source": "\uBD84\uC655\uC758 \uCD5C\uC0C1\uAE09 \uC5F0\uC625"
+ },
+ "SRO_GGW_MENU_QKT_SO1_1": {
+  "english": "Duyun's Revenge",
+  "basis": "translated-retail-korean",
+  "source": "\uB3C4\uB95C\uC77C\uC758 \uBCF5\uC218"
+ },
+ "SRO_GGW_MENU_QKT_WAREHOUSE_1": {
+  "english": "Clearing Ultra Blood Devil",
+  "basis": "translated-retail-korean",
+  "source": "\uADC0\uC0DD\uD654 \uD1F4\uCE58"
+ },
+ "SRO_GGW_MENU_QQT_MSG": {
+  "english": "Ch'in Tomb",
+  "basis": "translated-retail-korean",
+  "source": "\uC9C4\uC2DC\uD669\uB989"
+ },
+ "SRO_GGW_MENU_QQT_STORY_MSG": {
+  "english": "Baekryeong",
+  "basis": "translated-retail-korean",
+  "source": "\uBC31\uB839"
+ },
+ "SRO_GGW_MENU_QRM_MSG": {
+  "english": "Mt. Roke",
+  "basis": "translated-retail-korean",
+  "source": "\uB85C\uD06C\uC0B0"
+ },
+ "SRO_GGW_MENU_QRM_ROC_MSG": {
+  "english": "Roc",
+  "basis": "translated-retail-korean",
+  "source": "\uAD34\uC870 \uB85C\uD06C"
+ },
+ "SRO_GGW_MENU_QUEST_COLLECTION": {
+  "english": "Gathering / Conversion Quests",
+  "basis": "translated-retail-korean",
+  "source": "\uCC44\uC9D1/\uBCC0\uD658 \uD018\uC2A4\uD2B8"
+ },
+ "SRO_GGW_MENU_QUEST_DICTIONARY": {
+  "english": "Quest Dictionary",
+  "basis": "translated-retail-korean",
+  "source": "\uD018\uC2A4\uD2B8 \uC0AC\uC804"
+ },
+ "SRO_GGW_MENU_QUEST_INS": {
+  "english": "Instant World Quests",
+  "basis": "translated-retail-korean",
+  "source": "\uC778\uC2A4\uD134\uD2B8 \uC6D4\uB4DC \uD018\uC2A4\uD2B8"
+ },
+ "SRO_GGW_MENU_QUEST_MOB_CATCH": {
+  "english": "Capture / Trap Capture Quests",
+  "basis": "translated-retail-korean",
+  "source": "\uD3EC\uD68D/\uB36B \uD3EC\uD68D \uD018\uC2A4\uD2B8"
+ },
+ "SRO_GGW_MENU_QUEST_MOB_DELIVERY": {
+  "english": "Delivery / Conversation Quests",
+  "basis": "translated-retail-korean",
+  "source": "\uBC30\uB2EC/ \uB300\uD654 \uD018\uC2A4\uD2B8"
+ },
+ "SRO_GGW_MENU_QUEST_MSG": {
+  "english": "Quests",
+  "basis": "translated-retail-korean",
+  "source": "\uD018\uC2A4\uD2B8"
+ },
+ "SRO_GGW_MENU_QUEST_PARTY": {
+  "english": "Normal / Party Quests",
+  "basis": "translated-retail-korean",
+  "source": "\uC77C\uBC18 /\uD30C\uD2F0 \uD018\uC2A4\uD2B8"
+ },
+ "SRO_GGW_MENU_QWC_HORSE_1": {
+  "english": "Demon Horse's Malice",
+  "basis": "translated-retail-korean",
+  "source": "\uADC0\uC0DD\uB9C8\uC758 \uC6D0\uD55C"
+ },
+ "SRO_GGW_MENU_QWC_POTION_1": {
+  "english": "Ghost Bug's Egg",
+  "basis": "translated-retail-korean",
+  "source": "\uADC0\uC871\uCDA9\uC758 \uC54C"
+ },
+ "SRO_GGW_MENU_QWC_PRIEST1_1": {
+  "english": "Hyungno's Spirit of Vengeance",
+  "basis": "translated-retail-korean",
+  "source": "\uD749\uB178\uC758 \uC6D0\uADC0"
+ },
+ "SRO_GGW_MENU_TC_GET_POINTANDITEM": {
+  "english": "Honor Points and Items",
+  "basis": "translated-retail-korean",
+  "source": "\uBA85\uC608 \uD3EC\uC778\uD2B8\uC640 \uC544\uC774\uD15C"
+ },
+ "SRO_GGW_MENU_TC_GRADE": {
+  "english": "Honor Grade and Rank",
+  "basis": "translated-retail-korean",
+  "source": "\uBA85\uC608 \uB4F1\uAE09\uACFC \uC21C\uC704"
+ },
+ "SRO_GGW_MENU_TC_GRADUATION": {
+  "english": "Academy Graduation",
+  "basis": "translated-retail-korean",
+  "source": "\uACAC\uC2B5\uC18C \uC878\uC5C5"
+ },
+ "SRO_GGW_MENU_TC_HELP_SYSTEM": {
+  "english": "Convenience Features",
+  "basis": "translated-retail-korean",
+  "source": "\uD3B8\uC758 \uC2DC\uC2A4\uD15C"
+ },
+ "SRO_GGW_MENU_TC_IN_AND_OUT": {
+  "english": "Joining and Leaving an Academy",
+  "basis": "translated-retail-korean",
+  "source": "\uACAC\uC2B5\uC18C \uAC00\uC785\uACFC \uD0C8\uD1F4"
+ },
+ "SRO_GGW_MENU_TC_MSG": {
+  "english": "Guardian System",
+  "basis": "translated-retail-korean",
+  "source": "\uD6C4\uACAC\uC778 \uC2DC\uC2A4\uD15C"
+ },
+ "SRO_GGW_MENU_TC_OPEN_AND_DISSOLUTION": {
+  "english": "Opening and Closing an Academy",
+  "basis": "translated-retail-korean",
+  "source": "\uACAC\uC2B5\uC18C \uAC1C\uC124\uACFC \uD574\uCCB4"
+ },
+ "SRO_GGW_MENU_TC_REWARD": {
+  "english": "Rewards",
+  "basis": "translated-retail-korean",
+  "source": "\uBCF4\uC0C1"
+ },
+ "SRO_GGW_MENU_TC_SYSTEM": {
+  "english": "System Overview",
+  "basis": "translated-retail-korean",
+  "source": "\uC2DC\uC2A4\uD15C \uC124\uBA85"
+ },
+ "SRO_GGW_MENU_TR2_ALIAS": {
+  "english": "Alias System",
+  "basis": "translated-retail-korean",
+  "source": "\uAC00\uBA85\uC2DC\uC2A4\uD15C"
+ },
+ "SRO_GGW_MENU_TR2_BANDIT": {
+  "english": "Thief",
+  "basis": "translated-retail-korean",
+  "source": "\uB3C4\uC801"
+ },
+ "SRO_GGW_MENU_TR2_HUNTER": {
+  "english": "Hunter",
+  "basis": "translated-retail-korean",
+  "source": "\uD5CC\uD130"
+ },
+ "SRO_GGW_MENU_TR2_JOBGUILD": {
+  "english": "Job Guilds",
+  "basis": "translated-retail-korean",
+  "source": "\uC9C1\uC5C5 \uC870\uD569"
+ },
+ "SRO_GGW_MENU_TR2_MSG": {
+  "english": "Caravan Trade System",
+  "basis": "translated-retail-korean",
+  "source": "\uB300\uC0C1\uBB34\uC5ED\uC2DC\uC2A4\uD15C"
+ },
+ "SRO_GGW_MENU_TR2_RANKING": {
+  "english": "Ranking System",
+  "basis": "translated-retail-korean",
+  "source": "\uB7AD\uD0B9\uC2DC\uC2A4\uD15C"
+ },
+ "SRO_GGW_MENU_TR2_STRUCTURE": {
+  "english": "Caravan Trade Structure",
+  "basis": "translated-retail-korean",
+  "source": "\uB300\uC0C1\uBB34\uC5ED\uAD6C\uC870"
+ },
+ "SRO_GGW_MENU_TR2_TRADER": {
+  "english": "Trader",
+  "basis": "translated-retail-korean",
+  "source": "\uC0C1\uC778"
+ },
+ "SRO_GGW_MENU_TR2_TRIANGLE": {
+  "english": "Three-Way Rivalry",
+  "basis": "translated-retail-korean",
+  "source": "\uC0BC\uAC01\uB300\uB9BD\uAD6C\uC870"
+ },
+ "SRO_GGW_QUEST_COLLECTION": {
+  "english": "<sml2><strong>Gathering Quests</strong><br>\n1. Quests in which you use an item in a designated area to obtain a new item.<br>\n2. Using the item brings up a casting bar. Until you cancel it or it disappears, you cannot use skills or move. (You can still drink potions.)<br><br>\n<strong>Item Conversion Quests</strong><br>\n1. Quests in which you click a quest item you picked up to convert it.<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong>\uCC44\uC9D1 \uD018\uC2A4\uD2B8</strong><br>\n1. \uC9C0\uC815\uB41C \uC9C0\uC5ED\uC5D0\uC11C \uC544\uC774\uD15C\uC744 \uC0AC\uC6A9\uD558\uC5EC \uC0C8\uB85C\uC6B4 \uC544\uC774\uD15C\uC744 \uC5BB\uB294 \uD018\uC2A4\uD2B8\uB97C \uB9D0\uD569\uB2C8\uB2E4.<br>\n2. \uD574\uB2F9 \uC544\uC774\uD15C\uC744 \uC0AC\uC6A9\uD558\uBA74 \uC2DC\uC804\uBC14\uAC00 \uC0DD\uAE30\uBA70 \uC2DC\uC804\uBC14\uB97C \uCDE8\uC18C\uD558\uAC70\uB098 \uC2DC\uC804\uBC14\uAC00 \uC0AC\uB77C\uC9C0\uAE30 \uC804\uAE4C\uC9C0 \uC2A4\uD0AC\uC0AC\uC6A9 \uBC0F \uC774\uB3D9\uBD88\uAC00 \uC0C1\uD0DC\uAC00 \uB429\uB2C8\uB2E4.(\uB2E8, \uBB3C\uC57D\uC740 \uBA39\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4.)<br><br>\n<strong>\uC544\uC774\uD15C \uBCC0\uD658 \uD018\uC2A4\uD2B8</strong><br>\n1. \uC2B5\uB4DD\uD55C \uD018\uC2A4\uD2B8 \uC544\uC774\uD15C\uC744 \uD074\uB9AD\uD558\uC5EC \uBCC0\uD658\uC2DC\uD0A4\uB294 \uD018\uC2A4\uD2B8\uB97C \uB9D0\uD569\uB2C8\uB2E4.<br></sml2>"
+ },
+ "SRO_GGW_QUEST_DICTIONARY": {
+  "english": "<sml2><strong>Quest Dictionary</strong><br>\n1. Shows the quests you can do and the quests you have completed.<br>\n2. Quest names are colored by your level and the quest's level: red for quests above your level, yellow for quests at your level, white for quests below your level and gray for completed quests.<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong>\uD018\uC2A4\uD2B8 \uC0AC\uC804</strong><br>\n1. \uC790\uC2E0\uC774 \uC218\uD589\uD560 \uC218 \uC788\uB294 \uD018\uC2A4\uD2B8\uC640 \uC218\uD589 \uC644\uB8CC\uD55C \uD018\uC2A4\uD2B8\uB97C \uD655\uC778\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n2. \uC790\uC2E0\uC758 \uB808\uBCA8\uACFC \uD018\uC2A4\uD2B8\uC758 \uB808\uBCA8\uC5D0 \uB530\uB77C \uD018\uC2A4\uD2B8 \uC774\uB984 \uC0C9\uC0C1\uC774 \uB2E4\uB974\uAC8C \uBCF4\uC5EC\uC9D1\uB2C8\uB2E4. \uC790\uC2E0\uC758 \uB808\uBCA8\uBCF4\uB2E4 \uB192\uC740 \uD018\uC2A4\uD2B8\uB294 \uBD89\uC740\uC0C9, \uC790\uC2E0\uC758 \uB808\uBCA8\uACFC \uB3D9\uC77C\uD55C \uD018\uC2A4\uD2B8\uB294 \uB178\uB780\uC0C9, \uC790\uC2E0\uC758 \uB808\uBCA8\uBCF4\uB2E4 \uB0AE\uC740 \uD018\uC2A4\uD2B8\uB294 \uD770\uC0C9, \uC218\uD589 \uC644\uB8CC\uD55C \uD018\uC2A4\uD2B8\uB294 \uD68C\uC0C9\uC73C\uB85C \uBCF4\uC5EC\uC9D1\uB2C8\uB2E4.<br></sml2>"
+ },
+ "SRO_GGW_QUEST_INS": {
+  "english": "<sml2><strong>Instant World Quests</strong><br>\n1. Quests carried out in a separate space rather than the ordinary field.<br>\n2. You cannot move to the space while a trade transport is summoned.<br>\n3. When a set time passes, or when no player doing the quest is left in the instant dungeon, the space is destroyed and you return to where you came from.<br>\n4. For party quests, only the party master doing the quest can authorize the move. When the party master accepts, the party members who meet the conditions move to the space together.<br>\n5. For party quests, the quest is completed even if the player doing it is dead.<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong>\uC778\uC2A4\uD134\uD2B8 \uC6D4\uB4DC \uD018\uC2A4\uD2B8</strong><br>\n1. \uC77C\uBC18 \uD544\uB4DC\uAC00 \uC544\uB2CC \uC0C8\uB85C\uC6B4 \uACF5\uAC04\uC5D0\uC11C \uC218\uD589\uD558\uB294 \uD018\uC2A4\uD2B8\uB97C \uB9D0\uD569\uB2C8\uB2E4.<br>\n2. \uBB34\uC5ED \uC6B4\uC1A1\uC218\uB2E8\uC744 \uC18C\uD658\uD588\uC744 \uB54C\uC5D0\uB294 \uACF5\uAC04\uC774\uB3D9\uC744 \uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.<br>\n3. \uC77C\uC815 \uC2DC\uAC04\uC774 \uACBD\uACFC\uD558\uAC70\uB098 \uD018\uC2A4\uD2B8\uB97C \uC218\uD589\uC911\uC778 \uD50C\uB808\uC774\uC5B4\uAC00 \uC778\uC2A4\uD134\uD2B8 \uB358\uC804\uB0B4\uC5D0 \uC874\uC7AC\uD558\uC9C0 \uC54A\uC73C\uBA74 \uACF5\uAC04\uC774 \uD30C\uAD34\uB418\uC5B4 \uBCF8\uB798 \uC654\uB358 \uACF3\uC73C\uB85C \uB418\uB3CC\uC544 \uAC11\uB2C8\uB2E4.<br>\n4. \uD30C\uD2F0 \uD018\uC2A4\uD2B8\uC77C \uACBD\uC6B0 \uD018\uC2A4\uD2B8\uB97C \uC218\uD589\uC911\uC778 \uD30C\uD2F0\uC7A5\uB9CC \uC774\uB3D9\uC758 \uAD8C\uD55C\uC744 \uAC00\uC9C0\uAC8C \uB418\uACE0 \uD30C\uD2F0\uC7A5\uC774 \uC774\uB3D9\uC744 \uC218\uB77D\uD558\uBA74 \uC870\uAC74\uC5D0 \uB9DE\uB294 \uD30C\uD2F0\uC6D0\uB4E4\uACFC \uD568\uAED8 \uACF5\uAC04\uC774\uB3D9\uC744 \uD558\uAC8C \uB429\uB2C8\uB2E4.<br>\n5. \uD30C\uD2F0 \uD018\uC2A4\uD2B8\uC77C \uACBD\uC6B0 \uD018\uC2A4\uD2B8\uB97C \uC218\uD589\uC911\uC778 \uD50C\uB808\uC774\uC5B4\uAC00 \uC8FD\uC740 \uC0C1\uD0DC\uC5D0\uC11C\uB3C4 \uD018\uC2A4\uD2B8\uAC00 \uC644\uB8CC\uB429\uB2C8\uB2E4.<br></sml2>"
+ },
+ "SRO_GGW_QUEST_MOB_CATCH": {
+  "english": "<sml2><strong>Capture / Trap Capture Quests</strong><br>\n1. Quests in which you capture monsters.<br>\n2. A monster captured with an ordinary capture item follows the player like a transport.<br>\n3. A monster captured with a trap is stored in the inventory like an item.<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong>\uC77C\uBC18 \uD3EC\uD68D/ \uB36B \uD3EC\uD68D \uD018\uC2A4\uD2B8</strong><br>\n1. \uBAAC\uC2A4\uD130\uB97C \uD3EC\uD68D\uD558\uB294 \uD018\uC2A4\uD2B8\uB97C \uB9D0\uD569\uB2C8\uB2E4.<br>\n2. \uC77C\uBC18 \uD3EC\uD68D \uC544\uC774\uD15C\uC744 \uC774\uC6A9\uD558\uC5EC \uD3EC\uD68D\uD55C \uBAAC\uC2A4\uD130\uB294 \uC6B4\uC1A1\uC218\uB2E8\uACFC \uAC19\uC774 \uD50C\uB808\uC774\uC5B4\uB97C \uB530\uB77C\uB2E4\uB2D9\uB2C8\uB2E4.<br>\n3. \uB36B\uC744 \uC774\uC6A9\uD558\uC5EC \uD3EC\uD68D\uD55C \uBAAC\uC2A4\uD130\uB294 \uC778\uBCA4\uD1A0\uB9AC\uC5D0 \uC544\uC774\uD15C\uCC98\uB7FC \uC800\uC7A5\uB429\uB2C8\uB2E4.<br></sml2>"
+ },
+ "SRO_GGW_QUEST_MOB_DELIVERY": {
+  "english": "<sml2><strong>Delivery / Conversation Quests</strong><br>\n1. Quests in which you deliver an item or pass news on to an NPC.<br>\n2. You cannot use return scrolls or portals while doing the quest.<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong>\uBC30\uB2EC/ \uB300\uD654 \uD018\uC2A4\uD2B8</strong><br>\n1. \uBB3C\uAC74\uC744 \uBC30\uB2EC\uD558\uAC70\uB098 \uD574\uB2F9 NPC\uC5D0\uAC8C \uC18C\uC2DD\uC744 \uC804\uD574\uC8FC\uB294 \uD018\uC2A4\uD2B8\uB97C \uB9D0\uD569\uB2C8\uB2E4.<br>\n2. \uD018\uC2A4\uD2B8 \uC218\uD589 \uC911\uC5D0 \uADC0\uD658\uC11C \uBC0F \uD3EC\uD0C8\uC744 \uC0AC\uC6A9\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.<br></sml2>"
+ },
+ "SRO_GGW_QUEST_PARTY": {
+  "english": "<sml2><strong>Normal Quests</strong><br>\n1. Quests you can do alone, whether or not you are in a party.<br>\n2. In an experience-sharing / auto-item-distribution party, quest items can drop and hunt counts can be earned even when a player who is not doing the quest does the hunting.<br>\n3. When several party members are doing the same quest, they receive quest items or hunt counts in turn.<br>\n4. Normal quests show a blue quest name box in the quest information window.<br><br>\n<strong>Party Quests</strong><br>\n1. Quests that can only be done in an experience-sharing / auto-item-distribution party.<br>\n2. All party members doing the quest gain hunt counts or items at the same time.<br>\n3. Hunt counts or item drops are earned even when a party member who is not doing the quest does the hunting.<br>\n4. Party quests show a green quest name box in the quest information window.<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong>\uC77C\uBC18 \uD018\uC2A4\uD2B8</strong><br>\n1. \uD30C\uD2F0 \uC5EC\uBD80\uC5D0 \uAD00\uACC4\uC5C6\uC774 \uD63C\uC790\uC11C \uC218\uD589\uD560 \uC218 \uC788\uB294 \uD018\uC2A4\uD2B8\uB97C \uB9D0\uD569\uB2C8\uB2E4.<br>\n2. \uACBD\uD5D8\uCE58 \uACF5\uC720/ \uC544\uC774\uD15C \uC790\uB3D9\uBD84\uBC30 \uD30C\uD2F0\uC77C \uB54C \uD018\uC2A4\uD2B8\uB97C \uC218\uD589\uD558\uACE0 \uC788\uC9C0 \uC54A\uC740 \uD50C\uB808\uC774\uC5B4\uAC00 \uC0AC\uB0E5\uC744 \uD558\uB354\uB77C\uB3C4 \uD018\uC2A4\uD2B8 \uC544\uC774\uD15C\uC774 \uB4DC\uB78D\uB418\uAC70\uB098 \uC0AC\uB0E5 \uCE74\uC6B4\uD2B8\uB97C \uD68D\uB4DD\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n3. \uB3D9\uC77C\uD55C \uD018\uC2A4\uD2B8\uB97C \uC218\uD589\uD558\uACE0 \uC788\uB294 \uD30C\uD2F0\uC6D0\uB4E4\uC774 \uC5EC\uB7FF \uC788\uC744 \uB54C \uD018\uC2A4\uD2B8 \uC544\uC774\uD15C\uC774\uB098 \uC0AC\uB0E5 \uCE74\uC6B4\uD2B8\uB97C \uC21C\uC11C\uB300\uB85C \uD68D\uB4DD\uD558\uAC8C \uB429\uB2C8\uB2E4.<br>\n4. \uC77C\uBC18 \uD018\uC2A4\uD2B8\uB294 \uD018\uC2A4\uD2B8 \uC815\uBCF4\uCC3D\uC5D0\uC11C \uD018\uC2A4\uD2B8 \uC774\uB984 \uBC15\uC2A4\uAC00 \uD30C\uB780\uC0C9\uC73C\uB85C \uBCF4\uC785\uB2C8\uB2E4.<br><br>\n<strong>\uD30C\uD2F0 \uD018\uC2A4\uD2B8</strong><br>\n1. \uACBD\uD5D8\uCE58 \uACF5\uC720/ \uC544\uC774\uD15C \uC790\uB3D9\uBD84\uBC30 \uD30C\uD2F0\uB97C \uD588\uC744 \uB54C\uC5D0\uB9CC \uC218\uD589 \uAC00\uB2A5\uD55C \uD018\uC2A4\uD2B8\uC785\uB2C8\uB2E4.<br>\n2. \uD018\uC2A4\uD2B8\uB97C \uC218\uD589\uD558\uACE0 \uC788\uB294 \uD30C\uD2F0\uC6D0 \uBAA8\uB450 \uB3D9\uC2DC\uC5D0 \uC0AC\uB0E5 \uCE74\uC6B4\uD2B8\uAC00 \uC62C\uB77C\uAC00\uAC70\uB098 \uB3D9\uC2DC\uC5D0 \uC544\uC774\uD15C \uD68D\uB4DD\uD569\uB2C8\uB2E4.<br>\n3. \uD018\uC2A4\uD2B8\uB97C \uC218\uD589\uD558\uACE0 \uC788\uC9C0 \uC54A\uC740 \uD30C\uD2F0\uC6D0\uC774 \uC0AC\uB0E5\uD558\uB354\uB77C\uB3C4 \uC0AC\uB0E5 \uCE74\uC6B4\uD2B8 \uD68D\uB4DD \uB610\uB294 \uC544\uC774\uD15C\uC744 \uB4DC\uB78D\uD569\uB2C8\uB2E4.<br>\n4. \uD30C\uD2F0 \uD018\uC2A4\uD2B8\uB294 \uD018\uC2A4\uD2B8 \uC815\uBCF4\uCC3D\uC5D0\uC11C \uD018\uC2A4\uD2B8 \uC774\uB984 \uBC15\uC2A4\uAC00 \uCD08\uB85D\uC0C9\uC73C\uB85C \uBCF4\uC785\uB2C8\uB2E4.<br></sml2>"
+ },
+ "SRO_GGW_TC_GET_POINTANDITEM": {
+  "english": "<sml2><strong>Honor Points and Honor Items</strong><br><br>- Honor points are accumulated as 40 minus the apprentice's level when first joining.<br>e.g.) If the apprentice joined the academy at level 5, 40 - 5 = 35, so you receive 35 honor points.<br>- Honor points are shown in the character window opened with [C].<br>- Accumulated honor points can be used to buy honor items.<br>- Honor items can be bought from the storage NPC of each town.<br>- Honor items cannot be destroyed, traded, dropped or exchanged.<br>- Honor items can only be repaired a set number of times; once the remaining repairs reach 0, the item can no longer be used.<br>- To increase the number of repairs, you must use a repair-count-increase Alchemy Stone.<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong>\uBA85\uC608 \uD3EC\uC778\uD2B8\uC640 \uBA85\uC608 \uC544\uC774\uD15C</strong><br><br>- \uBA85\uC608 \uD3EC\uC778\uD2B8\uB294 40 - \uACAC\uC2B5\uC0DD \uCD5C\uCD08 \uAC00\uC785\uB808\uBCA8\uB85C \uACC4\uC0B0\uD558\uC5EC \uD3EC\uC778\uD2B8\uB97C \uB204\uC801\uD569\uB2C8\uB2E4.<br>\uC608) 5Lv \uC5D0 \uACAC\uC2B5\uC18C\uC5D0 \uAC00\uC785\uD558\uC600\uB2E4\uBA74 40 - 5 = 35\uB85C \uBA85\uC608 \uD3EC\uC778\uD2B8\uB294 35\uAC00 \uB429\uB2C8\uB2E4.<br>- \uBA85\uC608 \uD3EC\uC778\uD2B8\uB294 [C] \uB97C \uB204\uB974\uBA74 \uB098\uC624\uB294 \uCE90\uB9AD\uD130 \uCC3D\uC5D0\uC11C \uBCFC \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>- \uB204\uC801\uB41C \uBA85\uC608 \uD3EC\uC778\uD2B8\uB85C \uBA85\uC608 \uC544\uC774\uD15C\uC744 \uAD6C\uC785\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>- \uBA85\uC608 \uC544\uC774\uD15C\uC740 \uAC01 \uB9C8\uC744 \uCC3D\uACE0 NPC\uC5D0\uAC8C \uAD6C\uC785\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>- \uBA85\uC608 \uC544\uC774\uD15C\uC740 \uD30C\uAD34, \uAC70\uB798, \uB4DC\uB86D, \uAD50\uD658\uC774 \uBD88\uAC00\uB2A5 \uD569\uB2C8\uB2E4.<br>- \uBA85\uC608 \uC544\uC774\uD15C\uC740 \uC218\uB9AC\uAC00\uB2A5 \uD69F\uC218\uAC00 \uC815\uD574\uC838 \uC788\uC5B4 \uC218\uB9AC\uAC00\uB2A5 \uD69F\uC218\uAC00 0\uC774 \uB418\uBA74 \uC544\uC774\uD15C\uC744 \uC0AC\uC6A9\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.<br>- \uBA85\uC608 \uC544\uC774\uD15C\uC758 \uC218\uB9AC\uAC00\uB2A5 \uD69F\uC218\uB97C \uB298\uB9AC\uAE30 \uC704\uD574\uC11C\uB294 \uC218\uB9AC\uD69F\uC218\uC99D\uAC00 \uC5F0\uAE08\uC11D\uC73C\uB85C \uC5F0\uAE08\uC744 \uD574\uC57C \uD569\uB2C8\uB2E4.<br></sml2>"
+ },
+ "SRO_GGW_TC_GRADE": {
+  "english": "<sml2><strong>Honor Grade and Honor Rank</strong><br><br>- The guardian receives evaluation points as a reward when an apprentice graduates.<br>- Evaluation points are totaled to rank the top 1st to 50th in the Honor Rank.<br>- The Honor Rank can be checked through the storage NPC.<br>- The Honor Rank is updated every day at 00:00.<br>- Extra stats are granted as rewards according to the Honor Rank.<br>- You must have 10 or more evaluation points to be registered in the Honor Rank.<br>- Extra reward stats are shown as a buff icon and stack with similar items and skills.<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong>\uBA85\uC608 \uB4F1\uAE09\uACFC \uBA85\uC608 \uC21C\uC704</strong><br><br>- \uACAC\uC2B5\uC0DD\uC758 \uC878\uC5C5\uC5D0 \uB530\uB978 \uBCF4\uC0C1\uC73C\uB85C \uD6C4\uACAC\uC778\uC740 \uD3C9\uAC00\uC810\uC218\uB97C \uC5BB\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>- \uD3C9\uAC00\uC810\uC218\uB97C \uD569\uC0B0\uD558\uC5EC \uC0C1\uC704 1\uC704~50\uC704\uAE4C\uC9C0 \uBA85\uC608\uC21C\uC704\uB97C \uB9E4\uAE30\uAC8C \uB429\uB2C8\uB2E4.<br>- \uBA85\uC608 \uC21C\uC704\uB294 \uCC3D\uACE0 NPC\uB97C \uD1B5\uD574 \uD655\uC778\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>- \uBA85\uC608 \uC21C\uC704\uB294 \uB9E4\uC77C 00:00\uC2DC\uC5D0 \uAC31\uC2E0\uB429\uB2C8\uB2E4.<br>- \uBA85\uC608\uC21C\uC704\uC5D0 \uB530\uB77C \uCD94\uAC00 \uB2A5\uB825\uCE58\uAC00 \uBCF4\uC0C1\uC73C\uB85C \uC9C0\uAE09\uB429\uB2C8\uB2E4.<br>- 10\uD3EC\uC778\uD2B8 \uC774\uC0C1\uC758 \uD3C9\uAC00\uC810\uC218\uB97C \uBC1B\uC544\uC57C \uD558\uBA70 \uBA85\uC608 \uC21C\uC704\uC5D0 \uB4F1\uB85D\uC774 \uAC00\uB2A5\uD569\uB2C8\uB2E4.<br>- \uCD94\uAC00 \uBCF4\uC0C1 \uB2A5\uB825\uCE58\uB294 \uBC84\uD504 \uC544\uC774\uCF58\uC73C\uB85C \uD45C\uC2DC\uB418\uBA70 \uC720\uC0AC \uC544\uC774\uD15C, \uC2A4\uD0AC\uACFC \uC911\uBCF5 \uC801\uC6A9\uB429\uB2C8\uB2E4.<br></sml2>"
+ },
+ "SRO_GGW_TC_GRADUATION": {
+  "english": "<sml2><strong>Academy Graduation</strong><br><br>- Apprentices can graduate at level 40 (assistant guardians at level 60).<br>- Press the Graduate button in the academy UI (shortcut key L) to graduate.<br>- During graduation, the guardian evaluation window opens.<br>- Completing the guardian evaluation gives you reward experience.<br>- The guardian receives evaluation points and honor points.<br>- Honor Grades are determined by evaluation points.<br>- Honor points can be used to buy special items.<br>(Assistant guardians separately receive 10% of the honor points the guardian receives.)<br>- Rewards are only given if the apprentice joined at level 30 or lower.<br>- If an apprentice reaches level 41 without graduating, the guardian can force the graduation through the UI.<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong>\uACAC\uC2B5\uC18C \uC878\uC5C5</strong><br><br>- \uACAC\uC2B5\uC0DD \uB808\uBCA8 40(\uBCF4\uC870 \uD6C4\uACAC\uC778 \uB808\uBCA8 60)\uC774 \uB418\uBA74 \uC878\uC5C5\uC774 \uAC00\uB2A5\uD574 \uC9D1\uB2C8\uB2E4.<br>- \uACAC\uC2B5\uC18C UI(\uB2E8\uCD95\uD0A4 L)\uC758 \uC878\uC5C5 \uBC84\uD2BC\uC744 \uB204\uB974\uBA74 \uC878\uC5C5\uC744 \uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>- \uC878\uC5C5 \uCC98\uB9AC\uACFC\uC815\uC774 \uC9C4\uD589\uB418\uBA74 \uD6C4\uACAC\uC778 \uD3C9\uAC00 \uCC3D\uC774 \uC5F4\uB9BD\uB2C8\uB2E4.<br>- \uD6C4\uACAC\uC778 \uD3C9\uAC00\uB97C \uC644\uB8CC\uD558\uBA74 \uBCF4\uC0C1 \uACBD\uD5D8\uCE58\uB97C \uC5BB\uAC8C \uB429\uB2C8\uB2E4.<br>- \uD6C4\uACAC\uC778\uC740 \uD3C9\uAC00\uC810\uC218\uC640 \uBA85\uC608 \uD3EC\uC778\uD2B8\uB97C \uC5BB\uAC8C \uB429\uB2C8\uB2E4.<br>- \uD3C9\uAC00 \uC810\uC218\uB85C \uBA85\uC608\uB4F1\uAE09\uC774 \uB098\uB204\uC5B4\uC9C0\uAC8C \uB429\uB2C8\uB2E4.<br>- \uBA85\uC608 \uD3EC\uC778\uD2B8\uB85C\uB294 \uD2B9\uC218 \uC544\uC774\uD15C\uC744 \uAD6C\uC785\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>(\uBCF4\uC870 \uD6C4\uACAC\uC778\uC740 \uD6C4\uACAC\uC778\uC774 \uBC1B\uB294 \uBA85\uC608 \uD3EC\uC778\uD2B8\uC758 10%\uB97C \uBCC4\uAC1C\uB85C \uC9C0\uAE09\uBC1B\uC2B5\uB2C8\uB2E4.)<br>- \uACAC\uC2B5\uC0DD \uAC00\uC785\uB808\uBCA8\uC774 30Lv \uC774\uD558\uC77C \uACBD\uC6B0\uC5D0\uB9CC \uBCF4\uC0C1\uC774 \uC8FC\uC5B4\uC9D1\uB2C8\uB2E4.<br>- \uACAC\uC2B5\uC0DD\uC774 \uC878\uC5C5\uD558\uC9C0 \uC54A\uACE0 41Lv\uC774 \uB418\uBA74, \uD6C4\uACAC\uC778\uC774 UI\uB97C \uD1B5\uD574 \uAC15\uC81C\uB85C \uC878\uC5C5\uC744 \uC2DC\uD0AC \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br></sml2>"
+ },
+ "SRO_GGW_TC_HELP_SYSTEM": {
+  "english": "<sml2><strong>Convenience Features</strong><br>1. Messenger<br>- When you join an academy, a transparent chat window appears.<br>- It is a convenient chat window for academy members, and only members can talk in it.<br><br>2. Guardian matching system<br>- When a new player connects to the game, the matching window opens automatically.<br>- Guardians can take in apprentices by registering for matching.<br>- The guardian matching window shows the guardian's level, race and Honor Grade, and the academy's graduates and current number of apprentices.<br>- If you do not join, a (!) mark appears on the right of the screen.<br>- Pressing the mark opens the matching window, and you can join an academy at any time.<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong>\uD3B8\uC758 \uC2DC\uC2A4\uD15C</strong><br>1. \uBA54\uC2E0\uC800<br>- \uACAC\uC2B5\uC18C\uC5D0 \uAC00\uC785\uD558\uBA74 \uD22C\uBA85\uD55C \uCC44\uD305 \uCC3D\uC774 \uB098\uD0C0\uB0A9\uB2C8\uB2E4.<br>- \uACAC\uC2B5\uC18C \uAC00\uC785\uC790\uB4E4\uB07C\uB9AC \uD3B8\uB9AC\uD558\uAC8C \uC0AC\uC6A9\uD558\uB294 \uCC44\uD305 \uCC3D\uC73C\uB85C \uAC00\uC785\uC790\uB07C\uB9AC\uB9CC \uB300\uD654\uAC00 \uAC00\uB2A5\uD569\uB2C8\uB2E4.<br><br>2. \uD6C4\uACAC\uC778 \uB9E4\uCE6D \uC2DC\uC2A4\uD15C<br>- \uC2E0\uADDC \uC720\uC800\uAC00 \uAC8C\uC784\uC744 \uC811\uC18D\uD558\uAC8C \uB418\uBA74 \uC790\uB3D9\uC73C\uB85C \uB9E4\uCE6D \uCC3D\uC774 \uC624\uD508 \uB429\uB2C8\uB2E4.<br>- \uD6C4\uACAC\uC778\uC740 \uB9E4\uCE6D \uB4F1\uB85D\uC744 \uD1B5\uD574 \uACAC\uC2B5\uC0DD\uC744 \uBC1B\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>- \uD6C4\uACAC\uC778 \uB9E4\uCE6D \uCC3D\uC5D0\uB294 \uD6C4\uACAC\uC778\uC758 \uB808\uBCA8, \uC885\uC871, \uBA85\uC608\uB4F1\uAE09\uACFC \uD574\uB2F9 \uACAC\uC2B5\uC18C\uC758 \uC878\uC5C5\uC0DD, \uD604\uC7AC \uACAC\uC2B5\uC0DD \uC778\uC6D0\uC774 \uD45C\uC2DC\uB429\uB2C8\uB2E4.<br>- \uAC00\uC785\uD558\uC9C0 \uC54A\uC744 \uACBD\uC6B0 \uD654\uBA74 \uC6B0\uCE21\uC5D0 (!) \uB9C8\uD06C\uAC00 \uD45C\uC2DC\uB429\uB2C8\uB2E4.<br>- \uC774 \uB9C8\uD06C\uB97C \uB204\uB974\uBA74 \uB9E4\uCE6D \uCC3D\uC774 \uC5F4\uB9AC\uAC8C \uB418\uACE0 \uC5B8\uC81C\uB77C\uB3C4 \uACAC\uC2B5\uC18C\uC5D0 \uAC00\uC785\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br></sml2>"
+ },
+ "SRO_GGW_TC_IN_AND_OUT": {
+  "english": "<sml2><strong>Joining and Leaving an Academy</strong><br>1. Joining an academy<br>- You can join through the academy UI (shortcut key L) or the academy matching system.<br>- When you join an academy, you are registered in the academy UI.<br>- The locations of all academy members are shown as red dots on the world map.<br><br>2. Leaving an academy<br>-  Only apprentices and assistant guardians can leave, starting 24 hours after joining.<br>- After leaving, an apprentice cannot join another academy for 24 hours.<br>- After leaving, an assistant guardian cannot join another academy for 3 days and loses 10 honor points.<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong>\uACAC\uC2B5\uC18C \uAC00\uC785\uACFC \uD0C8\uD1F4</strong><br>1. \uACAC\uC2B5\uC18C \uAC00\uC785<br>- \uACAC\uC2B5\uC18C UI(\uB2E8\uCD95\uD0A4 L)\uB098 \uACAC\uC2B5\uC18C \uB9E4\uCE6D \uC2DC\uC2A4\uD15C\uC744 \uD1B5\uD574 \uAC00\uC785\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>- \uACAC\uC2B5\uC18C\uC5D0 \uAC00\uC785\uD558\uAC8C \uB418\uBA74 \uACAC\uC2B5\uC18C UI\uC5D0 \uB4F1\uB85D\uB429\uB2C8\uB2E4.<br>- \uC804\uCCB4 \uACAC\uC2B5\uC18C \uAC00\uC785 \uC6D0\uB4E4\uC758 \uC704\uCE58\uB294 \uC6D4\uB4DC\uB9F5\uC5D0 \uBE68\uAC04\uC0C9 \uC810\uC73C\uB85C \uD45C\uC2DC\uB429\uB2C8\uB2E4.<br><br>2. \uACAC\uC2B5\uC18C \uD0C8\uD1F4<br>-  \uACAC\uC2B5\uC0DD\uACFC \uBCF4\uC870 \uD6C4\uACAC\uC778\uB9CC \uD0C8\uD1F4\uAC00 \uAC00\uB2A5\uD558\uBA70, \uACAC\uC2B5\uC18C \uAC00\uC785 \uD6C4 24\uC2DC\uAC04 \uC774\uD6C4\uBD80\uD130 \uAC00\uB2A5\uD569\uB2C8\uB2E4.<br>- \uACAC\uC2B5\uC0DD\uC740 \uACAC\uC2B5\uC18C \uD0C8\uD1F4 \uD6C4 24\uC2DC\uAC04 \uB3D9\uC548 \uB2E4\uB978 \uACAC\uC2B5\uC18C \uAC00\uC785\uC774 \uBD88\uAC00\uB2A5\uD558\uAC8C \uB429\uB2C8\uB2E4.<br>- \uBCF4\uC870 \uD6C4\uACAC\uC778\uC740 \uACAC\uC2B5\uC18C \uD0C8\uD1F4 \uD6C4 3\uC77C\uAC04 \uB2E4\uB978 \uACAC\uC2B5\uC18C \uAC00\uC785\uC774 \uBD88\uAC00\uB2A5 \uD558\uBA70 \uBA85\uC608 \uD3EC\uC778\uD2B8\uAC00 10\uC810 \uAC10\uC18C\uD569\uB2C8\uB2E4.<br></sml2>"
+ },
+ "SRO_GGW_TC_OPEN_AND_DISSOLUTION": {
+  "english": "<sml2><strong>Opening and Closing an Academy</strong><br>1. Opening an academy<br>- You can open an academy through the storage NPC of each town.<br>- Only players of level 60 or higher can open one, and it costs 100,000 gold.<br>- A guardian can open only one academy, and each academy can take five apprentices (level 39 or lower) and two assistant guardians (level 40 ~ 59).<br><br>2. Closing an academy<br>- Only possible 7 days after the academy was opened.<br>- Registered apprentices (assistant guardians) are withdrawn automatically. (No withdrawal penalty)<br>- On withdrawal, all benefits from the Cumulated Buff, Accumulated Buff, messenger and Honor Grade are lost.<br>- You cannot reopen an academy for 7 days, and your Honor Grade and honor points are reset.<br><br>3. Banishing apprentices<br>- Only the guardian can banish, starting 24 hours after taking in the apprentice.<br>- After banishing an apprentice, you cannot take in any apprentice for 24 hours.<br>(However, banishing an assistant guardian does not incur this penalty.)<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong>\uACAC\uC2B5\uC18C \uAC1C\uC124\uACFC \uD574\uCCB4</strong><br>1. \uACAC\uC2B5\uC18C \uAC1C\uC124<br>- \uACAC\uC2B5\uC18C \uAC1C\uC124\uC740 \uAC01 \uB9C8\uC744 \uCC3D\uACE0 NPC\uB97C \uD1B5\uD574 \uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>- 60Lv \uC774\uC0C1\uC758 \uC720\uC800\uB9CC \uAC1C\uC124\uC774 \uAC00\uB2A5\uD558\uBA70 \uAC1C\uC124\uBE44\uC6A9\uC73C\uB85C 10\uB9CC \uACE8\uB4DC\uAC00 \uD544\uC694\uD569\uB2C8\uB2E4.<br>- \uD6C4\uACAC\uC778\uC740 \uD55C \uAC1C\uC758 \uACAC\uC2B5\uC18C\uB9CC \uAC1C\uC124\uC774 \uAC00\uB2A5\uD558\uBA70, \uD55C \uAC1C\uC758 \uACAC\uC2B5\uC18C\uC5D0 \uACAC\uC2B5\uC0DD(\uB808\uBCA8 39 \uC774\uD558) \uB2E4\uC12F \uBA85\uACFC \uBCF4\uC870 \uD6C4\uACAC\uC778(\uB808\uBCA8 40 ~ 59) \uB450 \uBA85\uC744 \uBC1B\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br><br>2. \uACAC\uC2B5\uC18C \uD574\uCCB4<br>- \uACAC\uC2B5\uC18C \uAC1C\uC124 \uD6C4 7\uC77C \uC774\uD6C4\uC5D0\uB9CC \uAC00\uB2A5\uD569\uB2C8\uB2E4.<br>- \uAC00\uC785\uB41C \uACAC\uC2B5\uC0DD(\uBCF4\uC870 \uD6C4\uACAC\uC778)\uC740 \uC790\uB3D9\uC73C\uB85C \uD0C8\uD1F4 \uCC98\uB9AC \uB429\uB2C8\uB2E4. (\uD0C8\uD1F4 \uD328\uB110\uD2F0 \uC5C6\uC74C)<br>- \uD0C8\uD1F4\uB418\uBA74 \uB204\uC801\uBC84\uD504, \uC801\uB9BD\uBC84\uD504, \uBA54\uC2E0\uC800, \uBA85\uC608\uB4F1\uAE09\uC5D0 \uB530\uB978 \uBAA8\uB4E0 \uD61C\uD0DD\uC774 \uC0AC\uB77C\uC9D1\uB2C8\uB2E4.<br>- 7\uC77C \uC774\uB0B4\uC5D0 \uACAC\uC2B5\uC18C\uB97C \uC7AC \uAC1C\uC124\uD560 \uC218 \uC5C6\uACE0 \uBA85\uC608 \uB4F1\uAE09\uACFC \uBA85\uC608 \uD3EC\uC778\uD2B8\uAC00 \uCD08\uAE30\uD654 \uB429\uB2C8\uB2E4.<br><br>3. \uACAC\uC2B5\uC0DD \uCD94\uBC29<br>- \uCD94\uBC29\uC740 \uD6C4\uACAC\uC778\uB9CC \uAC00\uB2A5\uD558\uBA70 \uACAC\uC2B5\uC0DD\uC744 \uBC1B\uC740 \uD6C4 24\uC2DC\uAC04 \uC774\uD6C4\uBD80\uD130 \uAC00\uB2A5\uD569\uB2C8\uB2E4.<br>- \uACAC\uC2B5\uC0DD\uC744 \uCD94\uBC29\uD558\uAC8C \uB418\uBA74 \uACAC\uC2B5\uC0DD \uCD94\uBC29 \uD6C4 24\uC2DC\uAC04 \uB3D9\uC548 \uBAA8\uB4E0 \uACAC\uC2B5\uC0DD\uC744 \uBC1B\uC744 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.<br>(\uB2E8, \uBCF4\uC870 \uD6C4\uACAC\uC778\uC744 \uCD94\uBC29 \uC2DC\uCF30\uC744 \uACBD\uC6B0\uC5D0\uB294 \uACAC\uC2B5\uC0DD \uAC00\uC785\uBD88\uAC00 \uD328\uB110\uD2F0\uB97C \uBC1B\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4.)<br></sml2>"
+ },
+ "SRO_GGW_TC_REWARD": {
+  "english": "<sml2><strong>Rewards</strong><br><br>Apprentices bound to a guardian build up an extra experience rate by hunting and share it in the form of buffs. Through these buffs, the guardian and apprentices gain extra experience when hunting.<br><br>1. Cumulated Buff<br>- When apprentices hunt, a buff appears on the left of the screen.<br>- This buff builds up for 24 hours only.<br>- The Cumulated Buff stores the experience rate as points.<br><br>2. Accumulated Buff <br>- One hour after the Cumulated Buff appears, you can hand it over.<br>- Click the Cumulated Buff icon to pass the built-up experience to the guardian.<br>- After handing it over, the guardian and you receive Accumulated Buffs of 20% and 80% respectively.<br>- The Accumulated Buff grants 10% extra experience per monster hunted while using up 10 points each.<br>- When all Accumulated Buff points are used up, the buff disappears.<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong>\uBCF4\uC0C1</strong><br><br>\uD6C4\uACAC\uC778\uC744 \uB9FA\uC740 \uACAC\uC2B5\uC0DD\uB4E4\uC740 \uC0AC\uB0E5\uC744 \uD1B5\uD574 \uCD94\uAC00\uC801\uC778 \uACBD\uD5D8\uCE58 \uBE44\uC728\uC744 \uB204\uC801\uD558\uC5EC \uBC84\uD504 \uD615\uD0DC\uB85C \uB098\uB204\uC5B4 \uAC16\uAC8C \uB429\uB2C8\uB2E4. \uC774 \uBC84\uD504\uB97C \uD1B5\uD574 \uD6C4\uACAC\uC778\uACFC \uACAC\uC2B5\uC0DD\uB4E4\uC740 \uC0AC\uB0E5 \uC2DC \uCD94\uAC00\uC801\uC778 \uACBD\uD5D8\uCE58\uB97C \uD68D\uB4DD\uD560 \uC218 \uC788\uAC8C \uB429\uB2C8\uB2E4.<br><br>1. \uB204\uC801 \uBC84\uD504<br>- \uACAC\uC2B5\uC0DD\uB4E4\uC774 \uC0AC\uB0E5\uC744 \uD558\uBA74 \uD654\uBA74 \uC67C\uCABD\uC5D0 \uBC84\uD504\uAC00 \uC0DD\uC131\uB429\uB2C8\uB2E4.<br>- \uC774 \uBC84\uD504\uB294 24\uC2DC\uAC04 \uB3D9\uC548\uB9CC \uB204\uC801\uB429\uB2C8\uB2E4.<br>- \uB204\uC801\uBC84\uD504\uB294 \uACBD\uD5D8\uCE58 \uBE44\uC728\uC774 \uD3EC\uC778\uD2B8\uB85C \uB204\uC801\uB429\uB2C8\uB2E4.<br><br>2. \uC801\uB9BD \uBC84\uD504 <br>- \uB204\uC801 \uBC84\uD504\uAC00 \uC0DD\uC131\uB41C \uB4A4 \uD55C\uC2DC\uAC04 \uD6C4\uBD80\uD130 \uB204\uC801\uBC84\uD504\uB97C \uC804\uB2EC\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>- \uB204\uC801\uBC84\uD504 \uC544\uC774\uCF58\uC744 \uD074\uB9AD\uD558\uC5EC \uD6C4\uACAC\uC778\uC5D0\uAC8C \uB204\uC801\uB41C \uACBD\uD5D8\uCE58\uB97C \uC804\uB2EC\uD569\uB2C8\uB2E4.<br>- \uC804\uB2EC \uD6C4 \uD6C4\uACAC\uC778\uACFC \uBCF8\uC778\uC5D0\uAC8C \uAC01\uAC01 20%, 80%\uC529 \uC801\uB9BD\uBC84\uD504\uB97C \uBC1B\uAC8C \uB429\uB2C8\uB2E4.<br>- \uC801\uB9BD\uBC84\uD504\uB294 \uBAAC\uC2A4\uD130 \uC0AC\uB0E5 \uC2DC \uB9C8\uB9AC\uB2F9 10\uD3EC\uC778\uD2B8\uAC00 \uCC28\uAC10\uB418\uBA74\uC11C 10%\uC758 \uACBD\uD5D8\uCE58\uB97C \uCD94\uAC00\uB85C \uBC1B\uC2B5\uB2C8\uB2E4.<br>- \uC801\uB9BD\uBC84\uD504\uC758 \uD3EC\uC778\uD2B8\uB97C \uBAA8\uB450 \uC18C\uBAA8\uD558\uBA74 \uC801\uB9BD\uBC84\uD504\uB294 \uC0AC\uB77C\uC9D1\uB2C8\uB2E4.<br></sml2>"
+ },
+ "SRO_GGW_TC_SYSTEM": {
+  "english": "<sml2><strong>Guardian System</strong><br>The guardian system lets a high-level (existing) player recruit new players, pass on information and know-how about the game, and earn honor and rewards in return, while helping new players adapt to the game quickly with what they have learned.<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong>\uD6C4\uACAC\uC778 \uC2DC\uC2A4\uD15C</strong><br>\uD6C4\uACAC\uC778 \uC2DC\uC2A4\uD15C\uC774\uB780 \uACE0 \uB808\uBCA8\uC758 \uC720\uC800(\uAE30\uC874\uC720\uC800)\uAC00 \uC2E0\uADDC \uC720\uC800\uB97C \uBAA8\uC9D1 \uD558\uC5EC, \uAC8C\uC784\uC5D0 \uB300\uD55C \uC815\uBCF4\uC640 \uBC29\uBC95\uC744 \uC804\uC218\uD574\uC8FC\uACE0 \uADF8\uC5D0 \uB530\uB978 \uBA85\uC608\uC640 \uBCF4\uC0C1\uC744 \uC5BB\uACE0, \uC2E0\uADDC \uC720\uC800\uB294 \uC804\uC218\uBC1B\uC740 \uB0B4\uC6A9\uC744 \uBC14\uD0D5\uC73C\uB85C \uAC8C\uC784\uC5D0 \uBE60\uB974\uAC8C \uC801\uC751\uD558\uB3C4\uB85D \uC9C0\uC6D0\uD558\uB294 \uC2DC\uC2A4\uD15C\uC785\uB2C8\uB2E4.<br></sml2>"
+ },
+ "SRO_GGW_TR2_ALIAS": {
+  "english": "<sml2>\n<strong><font color=\"255,255,0,0\">[The thief job is a system available only on adult servers.]</font></strong><br><br>\n<strong>Alias System</strong><br>\nIn Silkroad Online, once your character reaches level 20 you can activate a job with job equipment. The alias system was created to keep you anonymous while a job is active.<br><br>\nYou can create an alias through a job guild NPC, and it is only shown during job activity (trader, thief, hunter). To create an alias you must meet the following conditions.<br>\n- Your character must be level 20 or higher.<br>\n- Changing your alias costs 50,000 gold per level.<br><br>\nLike character names, an alias can be 1-6 Korean characters or 2-12 English characters long.<br>\nThe alias is shown in game in the form *alias, everywhere an ID is displayed, including the target window.<br>\nLike a character name, an alias is unique and cannot duplicate another player's name.<br>\n</sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2>\n<strong><font color=\"255,255,0,0\">[\uB3C4\uC801 \uC9C1\uC5C5\uC740 \uC131\uC778\uC11C\uBC84\uC5D0\uB9CC \uC801\uC6A9\uB418\uB294 \uC2DC\uC2A4\uD15C\uC785\uB2C8\uB2E4.]</font></strong><br><br>\n<strong>\uAC00\uBA85 \uC2DC\uC2A4\uD15C</strong><br>\n\uC2E4\uD06C\uB85C\uB4DC \uC628\uB77C\uC778\uC5D0\uC11C\uB294 \uCE90\uB9AD\uD130 \uB808\uBCA8 20\uC774 \uB418\uBA74, \uC9C1\uC5C5 \uC7A5\uBE44\uB97C \uD1B5\uD574 \uC9C1\uC5C5\uC744 \uD65C\uC131\uD654 \uC2DC\uD0AC \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uC9C1\uC5C5\uC774 \uD65C\uC131\uD654 \uB420 \uB54C \uC775\uBA85\uC131 \uBCF4\uC7A5\uC744 \uC704\uD574 \uC0DD\uACA8\uB09C \uC2DC\uC2A4\uD15C\uC774 \uAC00\uBA85 \uC2DC\uC2A4\uD15C\uC785\uB2C8\uB2E4.<br><br>\n\uAC00\uBA85\uC740 \uC9C1\uC5C5\uC870\uD569 NPC\uB97C \uD1B5\uD574 \uC9C0\uC744 \uC218 \uC788\uC73C\uBA70, \uC9C0\uC5B4\uC9C4 \uAC00\uBA85\uC740 \uC9C1\uC5C5\uD65C\uB3D9(\uC0C1\uC778, \uB3C4\uC801, \uD5CC\uD130)\uC744 \uD560 \uB54C\uB9CC \uD45C\uC2DC\uB429\uB2C8\uB2E4. \uAC00\uBA85\uC744 \uC9D3\uAE30 \uC704\uD574\uC11C\uB294 \uB2E4\uC74C \uC870\uAC74\uC744 \uB9CC\uC871\uD574\uC57C \uD569\uB2C8\uB2E4.<br>\n- \uCE90\uB9AD\uD130\uC758 \uB808\uBCA8\uC774 20\uC774\uC0C1\uC774\uC5B4\uC57C \uD55C\uB2E4.<br>\n- \uAC00\uBA85\uC744 \uC218\uC815\uD560 \uB54C \uB808\uBCA8\uB2F9 5\uB9CC \uACE8\uB4DC\uAC00 \uD544\uC694\uD558\uB2E4.<br><br>\n\uAC00\uBA85\uC740 \uCE90\uB9AD\uD130\uBA85\uACFC \uAC19\uC774 \uD55C\uAE00 1~6\uAE00\uC790, \uC601\uBB38 2~12\uAE00\uC790 \uB0B4\uC5D0\uC11C \uC9C0\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n\uC0DD\uC131\uB41C \uAC00\uBA85\uC740 *\uAC00\uBA85 \uD615\uD0DC\uB85C \uAC8C\uC784 \uB0B4\uC5D0\uC11C \uD45C\uC2DC\uB418\uBA70, \uD0C0\uAC9F\uCC3D\uC744 \uD3EC\uD568\uD55C \uC544\uC774\uB514\uAC00 \uD45C\uC2DC\uB418\uB294 \uBAA8\uB4E0 \uBD80\uBD84\uC5D0\uC11C \uD45C\uC2DC\uB429\uB2C8\uB2E4.<br>\n\uAC00\uBA85\uC740 \uCE90\uB9AD\uD130\uC758 \uC774\uB984\uACFC \uAC19\uC774 \uACE0\uC720\uD558\uBA70, \uD0C0 \uC720\uC800\uC640 \uC911\uBCF5\uB41C \uC774\uB984\uC73C\uB85C \uC0DD\uC131\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.<br>\n</sml2>"
+ },
+ "SRO_GGW_TR2_BANDIT": {
+  "english": "<sml2>\n<strong><font color=\"255,255,0,0\">[The thief job is a system available only on adult servers.]</font></strong><br><br>\n<strong>Thief</strong><br>\nThe outcasts of their age who do evil without a thought for others. Thieves raid traders on trade runs and steal their goods to make money, but they always lead a weary life with their lives threatened by hunters.<br><br>\n<strong>Requirements to become a thief</strong><br>\n- Your character must be level 20 or higher.<br>\n- You must join the Thief Guild.<br>\n- You must create an alias after joining the guild.<br>\n- Equipping the thief-only job item activates thief status.<br>\n* Thief items can be bought at the Thief Guild.<br><br>\n<strong>Role of the thief</strong><br>\n1) Removing traders/hunters/transports<br>\n- You can kill players in trader or hunter status and their transports without a PK penalty.<br><br>\n2) Stealing goods<br>\n- You can raid a trader's transport and steal the goods. Stolen goods are sold as loot in Thief Town, and you need a transport to do so.<br><br>\n3) Returning to Thief Town<br>\n- Thieves can return to Thief Town with a Thief Town return scroll, or through Yumi, the courtesan NPC on the tavern street in Jangan.<br><br>\n<strong>Thief growth</strong><br>\n- On the Silk Road, thieves raise their thief grade with the experience earned from killing traders/transports/hunters or from selling stolen goods.<br>\n</sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2>\n<strong><font color=\"255,255,0,0\">[\uB3C4\uC801 \uC9C1\uC5C5\uC740 \uC131\uC778\uC11C\uBC84\uC5D0\uB9CC \uC801\uC6A9\uB418\uB294 \uC2DC\uC2A4\uD15C\uC785\uB2C8\uB2E4.]</font></strong><br><br>\n<strong>\uB3C4\uC801</strong><br>\n\uB0A8\uC744 \uC758\uC2DD\uD558\uC9C0 \uC54A\uACE0 \uC545\uD589\uC744 \uC77C\uC0BC\uB294 \uC2DC\uB300\uC758 \uD328\uB95C\uC544\uB85C\uC11C \uBB34\uC5ED\uC911\uC778 \uC0C1\uC778\uC744 \uC2B5\uACA9\uD558\uACE0 \uBB3C\uD488\uC744 \uAC15\uD0C8\uD558\uC5EC \uB3C8\uC744 \uBC8C\uC5B4\uB4E4\uC774\uC9C0\uB9CC, \uD5CC\uD130\uB85C\uBD80\uD130 \uC5B8\uC81C\uB098 \uC0DD\uBA85\uC744 \uC704\uD611\uB2F9\uD558\uB294 \uB4F1 \uB298 \uD53C\uACE4\uD55C \uC0DD\uD65C\uC744 \uD574\uC57C \uD558\uB294 \uC9C1\uC5C5\uC785\uB2C8\uB2E4.<br><br>\n<strong>\uB3C4\uC801\uC774 \uB418\uAE30 \uC704\uD55C \uC870\uAC74</strong><br>\n- \uCE90\uB9AD\uD130 \uB808\uBCA8\uC774 20\uC774\uC0C1\uC774\uC5B4\uC57C \uD569\uB2C8\uB2E4.<br>\n- \uB3C4\uC801 \uC870\uD569\uC5D0 \uAC00\uC785\uD574\uC57C \uD569\uB2C8\uB2E4.<br>\n- \uC870\uD569 \uAC00\uC785 \uD6C4 \uAC00\uBA85\uC744 \uC0DD\uC131\uD574\uC57C \uD569\uB2C8\uB2E4.<br>\n- \uB3C4\uC801 \uC804\uC6A9 \uC9C1\uC5C5 \uC544\uC774\uD15C\uC744 \uC7A5\uCC29\uD558\uBA74 \uB3C4\uC801\uC0C1\uD0DC\uAC00 \uD65C\uC131\uD654\uB429\uB2C8\uB2E4.<br>\n* \uB3C4\uC801 \uC544\uC774\uD15C\uC740 \uB3C4\uC801 \uC870\uD569\uC5D0\uC11C \uAD6C\uC785\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br><br>\n<strong>\uB3C4\uC801\uC758 \uC5ED\uD560</strong><br>\n1) \uC0C1\uC778/\uD5CC\uD130/\uC6B4\uC1A1\uC218\uB2E8\uC758 \uC81C\uAC70<br>\n- \uC0C1\uC778, \uD5CC\uD130 \uC0C1\uD0DC\uC778 \uC720\uC800\uC640 \uC6B4\uC1A1\uC218\uB2E8\uC744 PK\uD398\uB110\uD2F0\uC5D0 \uC801\uC6A9 \uBC1B\uC9C0 \uC54A\uACE0 \uC8FD\uC77C \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br><br>\n2) \uD2B9\uC0B0\uD488\uC758 \uAC15\uD0C8<br>\n- \uC0C1\uC778\uC758 \uC6B4\uC1A1\uC218\uB2E8\uC744 \uC2B5\uACA9\uD558\uC5EC \uD2B9\uC0B0\uD488\uC744 \uAC15\uD0C8\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uAC15\uD0C8\uD55C \uD2B9\uC0B0\uD488\uC740 \uB3C4\uC801\uB9C8\uC744\uC5D0\uC11C \uC7A5\uBB3C\uB85C \uD310\uB9E4\uD558\uAC8C \uB418\uBA70, \uADF8\uB7EC\uAE30 \uC704\uD574\uC11C\uB294 \uC6B4\uC1A1\uC218\uB2E8\uC774 \uD544\uC694\uD569\uB2C8\uB2E4.<br><br>\n3) \uB3C4\uC801\uB9C8\uC744\uB85C\uC758 \uADC0\uD658<br>\n- \uB3C4\uC801\uC740 \uB3C4\uC801\uB9C8\uC744\uB85C \uADC0\uD658\uD560 \uC218 \uC788\uB294 \uB3C4\uC801\uB9C8\uC744 \uADC0\uD658\uC11C \uC2A4\uD06C\uB864\uC744 \uC0AC\uC6A9\uD558\uC5EC \uADC0\uD658\uD560 \uC218 \uC788\uACE0 \uC7A5\uC548\uC758 \uC8FC\uC810\uAC70\uB9AC\uC5D0 \uC788\uB294 \uC720\uBBF8\uB77C\uB294 \uAE30\uB140 NPC\uB97C \uD1B5\uD574\uC11C\uB3C4 \uB3C4\uC801\uB9C8\uC744\uB85C \uADC0\uD658\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br><br>\n<strong>\uB3C4\uC801\uC758 \uC131\uC7A5</strong><br>\n- \uC2E4\uD06C\uB85C\uB4DC\uC5D0\uC11C \uB3C4\uC801\uC740 \uC0C1\uC778/\uC6B4\uC1A1\uC218\uB2E8/\uD5CC\uD130\uB97C \uC8FD\uC5EC\uC11C \uC5BB\uC740 \uACBD\uD5D8\uCE58\uB098 \uAC15\uD0C8\uD55C \uD2B9\uC0B0\uD488\uC744 \uD310\uB9E4\uD558\uC5EC \uC5BB\uC740 \uACBD\uD5D8\uCE58\uB85C \uB3C4\uC801 \uB4F1\uAE09\uC744 \uC131\uC7A5\uC2DC\uD0AC \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n</sml2>"
+ },
+ "SRO_GGW_TR2_HUNTER": {
+  "english": "<sml2>\n<strong><font color=\"255,255,0,0\">[The thief job is a system available only on adult servers.]</font></strong><br><br>\n<strong>Hunter</strong><br>\nA job that protects players from criminals who disturb the order of the game and upholds justice. Hunters escort traders' trade runs and catch thieves, helping to build a peaceful world.<br><br>\n<strong>Requirements to become a hunter</strong><br>\n- Your character must be level 20 or higher.<br>\n- You must join the Hunter Guild.<br>\n- You must create an alias after joining the guild.<br>\n- Equipping the hunter-only job item activates hunter status.<br>\n* Hunter items can be bought at the Hunter Guild.<br><br>\n<strong>Role of the hunter</strong><br>\n1) Protecting goods<br>\n- Hunters protect the traders in their party from thieves. When a hunter picks up goods that fell from a trader's transport, they are returned to the party trader's transport, protecting the trader's goods. In return for this protection, the hunter receives a share of the profit when the trader sells the goods.<br><br>\n2) Removing thieves<br>\n- You receive no PK penalty for killing players in thief status, and you earn job experience.<br><br>\n<strong>Hunter growth</strong><br>\n- On the Silk Road, hunters raise their hunter grade with the experience earned from killing thieves or when an escorted trader sells goods.<br>\n</sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2>\n<strong><font color=\"255,255,0,0\">[\uB3C4\uC801 \uC9C1\uC5C5\uC740 \uC131\uC778\uC11C\uBC84\uC5D0\uB9CC \uC801\uC6A9\uB418\uB294 \uC2DC\uC2A4\uD15C\uC785\uB2C8\uB2E4.]</font></strong><br><br>\n<strong>\uD5CC\uD130</strong><br>\n\uAC8C\uC784\uC758 \uC9C8\uC11C\uB97C \uC5B4\uC9C0\uB7FD\uD788\uB294 \uBC94\uC8C4\uC790\uB4E4\uB85C\uBD80\uD130 \uC720\uC800\uB97C \uBCF4\uD638\uD558\uACE0 \uC815\uC758\uB97C \uC218\uD638\uD558\uB294 \uC9C1\uC5C5\uC73C\uB85C, \uC0C1\uC778\uC758 \uBB34\uC5ED\uC744 \uD638\uC704\uD558\uACE0 \uB3C4\uC801\uB4E4\uC744 \uAC80\uAC70\uD558\uC5EC \uD3C9\uD654\uB85C\uC6B4 \uC138\uC0C1\uC744 \uB9CC\uB4E4\uC5B4 \uB098\uAC00\uB294\uB370 \uC774\uBC14\uC9C0 \uD569\uB2C8\uB2E4.<br><br>\n<strong>\uD5CC\uD130\uAC00 \uB418\uAE30\uC704\uD55C \uC870\uAC74</strong><br>\n- \uCE90\uB9AD\uD130 \uB808\uBCA8\uC774 20\uC774\uC0C1\uC774\uC5B4\uC57C \uD569\uB2C8\uB2E4.<br>\n- \uD5CC\uD130 \uC870\uD569\uC5D0 \uAC00\uC785\uD574\uC57C \uD569\uB2C8\uB2E4.<br>\n- \uC870\uD569 \uAC00\uC785 \uD6C4 \uAC00\uBA85\uC744 \uC0DD\uC131\uD574\uC57C \uD569\uB2C8\uB2E4.<br>\n- \uD5CC\uD130 \uC804\uC6A9 \uC9C1\uC5C5 \uC544\uC774\uD15C\uC744 \uC7A5\uCC29\uD558\uBA70 \uD5CC\uD130 \uC0C1\uD0DC\uAC00 \uD65C\uC131\uD654\uB429\uB2C8\uB2E4.<br>\n* \uD5CC\uD130 \uC544\uC774\uD15C\uC740 \uD5CC\uD130 \uC870\uD569\uC5D0\uC11C \uAD6C\uC785\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br><br>\n<strong>\uD5CC\uD130\uC758 \uC5ED\uD560</strong><br>\n1) \uD2B9\uC0B0\uD488\uC758 \uBCF4\uD638<br>\n- \uC790\uC2E0\uC758 \uD30C\uD2F0\uC5D0 \uC18D\uD574\uC788\uB294 \uC0C1\uC778\uC744 \uB3C4\uC801\uC73C\uB85C\uBD80\uD130 \uBCF4\uD638\uD558\uBA70, \uC0C1\uC778\uC758 \uC6B4\uC1A1\uC218\uB2E8\uC5D0\uC11C \uB5A8\uC5B4\uC9C4 \uD2B9\uC0B0\uD488\uC744 \uC2B5\uB4DD\uD560 \uACBD\uC6B0, \uD30C\uD2F0 \uC0C1\uC778\uC758 \uC6B4\uC1A1\uC218\uB2E8\uC73C\uB85C \uB3CC\uB824\uBCF4\uB0B4\uC8FC\uC5B4 \uC0C1\uC778\uC758 \uD2B9\uC0B0\uD488\uC744 \uBCF4\uD638\uD569\uB2C8\uB2E4. \uBCF4\uD638\uC5D0 \uB300\uD55C \uB300\uAC00\uB85C \uC0C1\uC778\uC758 \uD2B9\uC0B0\uD488 \uD310\uB9E4 \uC2DC \uC77C\uC815\uB7C9\uC758 \uC774\uC775\uC744 \uC5BB\uAC8C \uB429\uB2C8\uB2E4.<br><br>\n2) \uB3C4\uC801 \uC81C\uAC70<br>\n- \uB3C4\uC801\uC0C1\uD0DC\uC758 \uC720\uC800\uB97C PK\uD574\uB3C4 PK\uD398\uB110\uD2F0\uB97C \uBC1B\uC9C0 \uC54A\uC73C\uBA70 \uC9C1\uC5C5 \uACBD\uD5D8\uCE58\uB97C \uC5BB\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br><br>\n<strong>\uD5CC\uD130\uC758 \uC131\uC7A5</strong><br>\n- \uC2E4\uD06C\uB85C\uB4DC\uC5D0\uC11C \uD5CC\uD130\uB294 \uB3C4\uC801\uC744 \uC8FD\uC5EC\uC11C \uC5BB\uB294 \uACBD\uD5D8\uCE58\uB098 \uD638\uC704\uD55C \uC0C1\uC778\uC774 \uD2B9\uC0B0\uD488\uC744 \uD310\uB9E4 \uC2DC \uC5BB\uB294 \uACBD\uD5D8\uCE58\uB85C \uD5CC\uD130 \uB4F1\uAE09\uC744 \uC131\uC7A5\uC2DC\uD0B5\uB2C8\uB2E4.<br>\n</sml2>"
+ },
+ "SRO_GGW_TR2_JOBGUILD": {
+  "english": "<sml2>\n<strong><font color=\"255,255,0,0\">[The thief job is a system available only on adult servers.]</font></strong><br><br>\n<strong>Job Guilds</strong><br>\nTo take part in job activities on the Silk Road, you must join the guild for that job. Every city has job guilds except for thieves; the Thief Guild is in Thief Town.<br><br>\n<strong>Joining a Job Guild</strong><br>\n- Joining costs (level-20)*5000 gold.<br>\n- Only players of level 20 or higher can join.<br><br>\n<strong>Leaving a Job Guild</strong><br>\n- All information related to the job is reset.<br>\n- After leaving, you cannot join a job guild for 7 days.<br><br>\n<strong>What you can do at a job guild</strong><br>\n- Buy items for the job.<br>\n- Create an alias.<br>\n- Check the job rankings.<br>\n- Hunters and thieves receive a weekly reward from the guild NPC based on their job activity.<br>\n</sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2>\n<strong><font color=\"255,255,0,0\">[\uB3C4\uC801 \uC9C1\uC5C5\uC740 \uC131\uC778\uC11C\uBC84\uC5D0\uB9CC \uC801\uC6A9\uB418\uB294 \uC2DC\uC2A4\uD15C\uC785\uB2C8\uB2E4.]</font></strong><br><br>\n<strong>\uC9C1\uC5C5\uC870\uD569</strong><br>\n\uC2E4\uD06C\uB85C\uB4DC\uC5D0\uC11C \uC9C1\uC5C5\uD65C\uB3D9\uC744 \uD558\uAE30 \uC704\uD574\uC11C\uB294 \uBC18\uB4DC\uC2DC \uAC01 \uC9C1\uC5C5\uC870\uD569\uC5D0 \uAC00\uC785\uD574\uC57C \uD569\uB2C8\uB2E4. \uC9C1\uC5C5\uC870\uD569\uC740 \uB3C4\uC801\uC744 \uC81C\uC678\uD558\uACE0\uB294 \uAC01 \uB3C4\uC2DC\uB9C8\uB2E4 \uC874\uC7AC\uD558\uBA70, \uB3C4\uC801\uC870\uD569\uC740 \uB3C4\uC801\uB9C8\uC744\uC5D0 \uC874\uC7AC\uD569\uB2C8\uB2E4.<br><br>\n<strong>\uC9C1\uC5C5\uC870\uD569 \uAC00\uC785</strong><br>\n- \uC870\uD569 \uAC00\uC785 \uC2DC \uAC00\uC785\uBE44\uB85C (\uB808\uBCA8-20)*5000\uACE8\uB4DC\uAC00 \uD544\uC694\uD569\uB2C8\uB2E4.<br>\n- \uB808\uBCA8 20 \uC774\uC0C1\uC758 \uC720\uC800\uB9CC \uAC00\uC785\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br><br>\n<strong>\uC9C1\uC5C5\uC870\uD569 \uD0C8\uD1F4</strong><br>\n- \uD574\uB2F9 \uC9C1\uC5C5\uACFC \uAD00\uB828\uB41C \uBAA8\uB4E0 \uC815\uBCF4\uAC00 \uCD08\uAE30\uD654\uB429\uB2C8\uB2E4.<br>\n- \uD0C8\uD1F4 \uC2DC \uC9C1\uC5C5 \uC870\uD569\uC5D0 7\uC77C \uC774\uB0B4\uC5D0 \uAC00\uC785\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.<br><br>\n<strong>\uC9C1\uC5C5\uC870\uD569\uC5D0\uC11C \uD560 \uC218 \uC788\uB294 \uC77C</strong><br>\n- \uD574\uB2F9 \uC9C1\uC5C5 \uC544\uC774\uD15C\uC744 \uAD6C\uC785\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n- \uAC00\uBA85\uC744 \uC0DD\uC131\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n- \uC9C1\uC5C5 \uB7AD\uD0B9\uC744 \uD655\uC778\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n- \uD5CC\uD130/\uB3C4\uC801\uC758 \uACBD\uC6B0 \uC9C1\uC5C5 \uD65C\uB3D9\uC5D0 \uB530\uB77C \uB9E4\uC8FC \uC870\uD569 NPC\uB97C \uD1B5\uD574 \uC131\uACFC\uAE08\uC744 \uBC1B\uC2B5\uB2C8\uB2E4.<br>\n</sml2>"
+ },
+ "SRO_GGW_TR2_RANKING": {
+  "english": "<sml2>\n<strong><font color=\"255,255,0,0\">[The thief job is a system available only on adult servers.]</font></strong><br><br>\n<strong>Ranking System</strong><br>\nYou can check various rankings based on job activity at the guild NPCs. Rankings are updated once a week, and rewards are paid based on them.<br><br>\n<strong>Job Ranking</strong><br>\n- Applies to traders, hunters and thieves alike, ranked by job level and experience.<br><br>\n<strong>Donation Ranking</strong><br>\n- Traders only, ranked by the amount of donations a trader has made to the Hunter Guild.<br><br>\n<strong>Contribution Ranking</strong><br>\n- Hunters and thieves only, ranked by the job experience earned through job activity.<br>\n</sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2>\n<strong><font color=\"255,255,0,0\">[\uB3C4\uC801 \uC9C1\uC5C5\uC740 \uC131\uC778\uC11C\uBC84\uC5D0\uB9CC \uC801\uC6A9\uB418\uB294 \uC2DC\uC2A4\uD15C\uC785\uB2C8\uB2E4.]</font></strong><br><br>\n<strong>\uB7AD\uD0B9 \uC2DC\uC2A4\uD15C</strong><br>\n\uC9C1\uC5C5 \uD65C\uB3D9\uC5D0 \uB530\uB978 \uC5EC\uB7EC \uAC00\uC9C0 \uC21C\uC704\uB97C \uC870\uD569 NPC\uC5D0\uAC8C\uC11C \uD655\uC778\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uB7AD\uD0B9\uC740 \uB9E4\uC8FC 1\uD68C \uAC31\uC2E0\uB418\uBA70, \uC774 \uB7AD\uD0B9\uC744 \uADFC\uAC70\uB85C \uC131\uACFC\uAE08\uC744 \uBC1B\uAC8C \uB429\uB2C8\uB2E4.<br><br>\n<strong>\uC9C1\uC5C5 \uB7AD\uD0B9</strong><br>\n- \uC0C1\uC778, \uD5CC\uD130, \uB3C4\uC801 \uBAA8\uB450\uC5D0\uAC8C \uC801\uC6A9\uB418\uBA70, \uC9C1\uC5C5\uB808\uBCA8\uACFC \uACBD\uD5D8\uCE58\uB85C \uC21C\uC704\uB97C \uB9E4\uAE41\uB2C8\uB2E4.<br><br>\n<strong>\uAE30\uBD80\uAE08 \uB7AD\uD0B9</strong><br>\n- \uC0C1\uC778\uB9CC \uD574\uB2F9\uB418\uBA70 \uC0C1\uC778\uC774 \uD5CC\uD130\uC870\uD569\uC5D0 \uB0B8 \uAE30\uBD80\uAE08\uC758 \uC561\uC218\uB85C \uC21C\uC704\uB97C \uB9E4\uAE41\uB2C8\uB2E4.<br><br>\n<strong>\uAE30\uC5EC\uB3C4 \uB7AD\uD0B9</strong><br>\n- \uD5CC\uD130\uC640 \uB3C4\uC801\uB9CC \uD574\uB2F9\uB418\uBA70 \uC9C1\uC5C5 \uD65C\uB3D9\uC5D0 \uB530\uB780 \uC9C1\uC5C5 \uACBD\uD5D8\uCE58\uB97C \uC774\uC6A9\uD574 \uC21C\uC704\uB97C \uB9E4\uAE41\uB2C8\uB2E4.<br>\n</sml2>"
+ },
+ "SRO_GGW_TR2_STRUCTURE": {
+  "english": "<sml2><img src=\"interface\\guide\\gd_trade_structure.ddj\"><br><strong>Caravan Trade Structure</strong><br>Caravan trade on the Silk Road has a very simple structure. You buy goods in region A, carry them by transport to region B and sell them there, earning a profit from the price difference between the regions. It is simple and intuitive. Silkroad trade has market prices: a real-time market system lowers the price when a region has plenty of goods in stock and raises it when stock runs low.<br><br><strong>Ordinary Trading Posts</strong><br>Found in every city. Anyone who joins the Trader Guild can trade goods there, with no level limit.<br><br><strong>Special Trading Posts</strong><br>Unlike ordinary trading posts, these are hidden throughout the field, and you must complete a trade quest before you can deal with each one. The goods sold at special trading posts are rarer than those at ordinary ones, so you can earn a larger profit. Special trading posts also do not always sell goods; they open at regular intervals.<br></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><img src=\"interface\\guide\\gd_trade_structure.ddj\"><br><strong>\uB300\uC0C1\uBB34\uC5ED\uAD6C\uC870</strong><br>\uC2E4\uD06C\uB85C\uB4DC\uC758 \uB300\uC0C1\uBB34\uC5ED\uC740 \uAD49\uC7A5\uD788 \uB2E8\uC21C\uD55C \uAD6C\uC870\uB85C \uB418\uC5B4\uC788\uC2B5\uB2C8\uB2E4. \uC9C0\uC5ED a\uC5D0\uC11C \uD2B9\uC0B0\uD488\uC744 \uAD6C\uC785\uD558\uACE0 \uAD6C\uC785\uD55C \uD2B9\uC0B0\uD488\uC744 \uC6B4\uC1A1\uC218\uB2E8\uC744 \uD1B5\uD574 \uC9C0\uC5EDb\uB85C \uC774\uB3D9\uC2DC\uCF1C\uC11C \uD314\uC558\uC744 \uB54C \uC9C0\uC5ED\uAC04 \uBB3C\uD488\uC758 \uAC00\uACA9\uCC28\uC774\uC5D0 \uC758\uD574 \uC774\uC775\uC744 \uC5BB\uAC8C \uB418\uB294 \uB2E8\uC21C\uD558\uACE0 \uC9C1\uAD00\uC801\uC778 \uD615\uD0DC\uC785\uB2C8\uB2E4. \uC2E4\uD06C\uB85C\uB4DC\uC758 \uBB34\uC5ED\uC5D0\uB294 \uC2DC\uC138\uC758 \uAC1C\uB150\uC774 \uC874\uC7AC\uD558\uC5EC, \uC9C0\uC5ED\uC758 \uD2B9\uC0B0\uD488 \uC7AC\uACE0\uAC00 \uB9CE\uC774 \uC788\uC744 \uACBD\uC6B0\uC5D0\uB294 \uC2DC\uC138\uAC00 \uB0B4\uB824\uAC00\uACE0 \uC7AC\uACE0\uAC00 \uC801\uC5B4\uC9C0\uBA74 \uC2DC\uC138\uAC00 \uC62C\uB77C\uAC00\uB294 \uC2E4\uC2DC\uAC04 \uC2DC\uC138 \uC2DC\uC2A4\uD15C\uC744 \uC0AC\uC6A9\uD558\uACE0 \uC788\uC2B5\uB2C8\uB2E4.<br><br><strong>\uC77C\uBC18 \uBB34\uC5ED\uC18C</strong><br>\uAC01 \uB3C4\uC2DC\uC5D0 \uC874\uC7AC\uD558\uBA70 \uB808\uBCA8\uC81C\uD55C \uC5C6\uC774 \uC0C1\uC778\uC870\uD569\uC5D0 \uAC00\uC785\uB9CC \uD558\uBA74 \uB204\uAD6C\uB098 \uD2B9\uC0B0\uD488\uC744 \uAC70\uB798\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br><br><strong>\uD2B9\uAC00 \uBB34\uC5ED\uC18C</strong><br>\uC77C\uBC18 \uBB34\uC5ED\uC18C\uC640 \uB2EC\uB9AC \uD544\uB4DC \uACF3\uACF3\uC5D0 \uC228\uACA8\uC838 \uC788\uC73C\uBA70 \uAC01 \uBB34\uC5ED\uC18C\uC640 \uAC70\uB798\uD558\uAE30 \uC704\uD574\uC11C\uB294 \uBB34\uC5ED \uD018\uC2A4\uD2B8\uB97C \uC644\uB8CC\uD574\uC57C\uB9CC \uD569\uB2C8\uB2E4. \uD2B9\uAC00 \uBB34\uC5ED\uC18C\uC5D0\uC11C \uD310\uB9E4\uB418\uB294 \uD2B9\uC0B0\uD488\uC740 \uC77C\uBC18 \uBB34\uC5ED\uC18C\uC758 \uD2B9\uC0B0\uD488\uBCF4\uB2E4 \uADC0\uD558\uAE30 \uB54C\uBB38\uC5D0 \uB354 \uB9CE\uC740 \uC774\uC775\uC744 \uC5BB\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uB610\uD55C \uD2B9\uAC00 \uBB34\uC5ED\uC18C\uB294 \uD56D\uC0C1 \uD2B9\uC0B0\uD488\uC744 \uD310\uB9E4\uD558\uC9C0 \uC54A\uC73C\uBA70 \uC77C\uC815\uD55C \uC2DC\uAC04\uC744 \uC8FC\uAE30\uB85C \uC5F4\uB9BD\uB2C8\uB2E4.<br></sml2>"
+ },
+ "SRO_GGW_TR2_TRADER": {
+  "english": "<sml2>\n<strong>Trader</strong><br>\nOn the Silk Road, the trader is the job at the very center of trade, a leading figure who drives the economy by hiring hunters and trading goods. It is a job that always needs good information, strong willpower and, more than anyone, the protection of the gods.<br><br>\n<strong>Requirements to become a trader</strong><br>\n- Your character must be level 20 or higher.<br>\n- You must join the Trader Guild.<br>\n- You must create an alias after joining the guild.<br>\n- Equipping the trader-only job item activates trader status.<br><br>\n<strong>Role of the trader</strong><br>\n1) Buying goods<br>\n- You can buy goods at trading posts in towns and in the field.<br>\n2) Selling goods<br>\n- Selling the goods you bought at a different trading post earns a profit and completes the trade.<br><br>\n<strong>Trader growth</strong><br>\n- On the Silk Road, traders raise their trader grade with the experience earned from successful trades.<br>\n</sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2>\n<strong>\uC0C1\uC778</strong><br>\n\uC2E4\uD06C\uB85C\uB4DC\uC5D0\uC11C\uC758 \uC0C1\uC778\uC740 \uBB34\uC5ED\uC758 \uAC00\uC7A5 \uC911\uC2EC\uC801\uC778 \uC5ED\uD560\uC744 \uD558\uB294 \uC9C1\uC5C5\uC73C\uB85C, \uD5CC\uD130\uB97C \uACE0\uC6A9\uD558\uACE0 \uBB3C\uD488\uC744 \uAD50\uC5ED\uD568\uC73C\uB85C\uC368 \uACBD\uC81C\uB97C \uC774\uB04C\uC5B4\uAC00\uB294 \uC911\uC2EC\uC790\uC801\uC778 \uC5ED\uD560\uC744 \uD558\uB294 \uC874\uC7AC\uC785\uB2C8\uB2E4. \uD56D\uC0C1 \uC815\uBCF4\uC5D0 \uB2A5\uD558\uACE0, \uAC15\uC778\uD55C \uC815\uC2E0\uB825\uACFC \uC2E0\uC758 \uBCF4\uC0B4\uD54C\uC774 \uB204\uAD6C\uBCF4\uB2E4 \uD544\uC694\uD55C \uC9C1\uC5C5\uC785\uB2C8\uB2E4.<br><br>\n<strong>\uC0C1\uC778\uC774 \uB418\uAE30 \uC704\uD55C \uC870\uAC74</strong><br>\n- \uCE90\uB9AD\uD130 \uB808\uBCA8\uC774 20\uC774\uC0C1\uC774\uC5B4\uC57C \uD569\uB2C8\uB2E4.<br>\n- \uC0C1\uC778 \uC870\uD569\uC5D0 \uAC00\uC785\uD574\uC57C \uD569\uB2C8\uB2E4.<br>\n- \uC870\uD569 \uAC00\uC785 \uD6C4 \uAC00\uBA85\uC744 \uC0DD\uC131\uD574\uC57C \uD569\uB2C8\uB2E4.<br>\n- \uC0C1\uC778 \uC804\uC6A9 \uC9C1\uC5C5 \uC544\uC774\uD15C\uC744 \uC7A5\uCC29\uD558\uBA74 \uC0C1\uC778 \uC0C1\uD0DC\uAC00 \uD65C\uC131\uD654\uB429\uB2C8\uB2E4.<br><br>\n<strong>\uC0C1\uC778\uC758 \uC5ED\uD560</strong><br>\n1) \uD2B9\uC0B0\uD488\uC758 \uAD6C\uC785<br>\n- \uB9C8\uC744\uC774\uB098 \uD544\uB4DC\uC758 \uBB34\uC5ED\uC18C\uC5D0\uC11C \uD2B9\uC0B0\uD488\uC744 \uAD6C\uC785\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n2) \uD2B9\uC0B0\uD488\uC758 \uD310\uB9E4<br>\n- \uAD6C\uC785\uD588\uB358 \uD2B9\uC0B0\uD488\uC744 \uB2E4\uB978 \uBB34\uC5ED\uC18C\uC5D0 \uD314\uAC8C \uB418\uBA74 \uC774\uC775\uC774 \uC0DD\uAE30\uBA70 \uBB34\uC5ED\uC774 \uB05D\uB098\uAC8C \uB429\uB2C8\uB2E4.<br><br>\n<strong>\uC0C1\uC778\uC758 \uC131\uC7A5</strong><br>\n- \uC2E4\uD06C\uB85C\uB4DC\uC5D0\uC11C \uC0C1\uC778\uC740 \uBB34\uC5ED\uC744 \uC131\uACF5\uC2DC\uCF1C\uC11C \uC5BB\uB294 \uACBD\uD5D8\uCE58\uB85C \uC0C1\uC778\uB4F1\uAE09\uC744 \uC131\uC7A5\uC2DC\uD0AC \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br>\n</sml2>"
+ },
+ "SRO_GGW_TR2_TRIANGLE": {
+  "english": "<sml2><strong><font color=\"255,255,0,0\">[The thief job is a system available only on adult servers.]</font></strong><br><br><strong>Three-Way Rivalry</strong><br>Each job on the Silk Road has its own appeal and strengths. Instead of a single fixed job, Silkroad uses a partially restricted free job system in which you choose your job freely by joining a guild. Players can experience each job by joining its guild and wearing the job items.<br><br><br><img src=\"interface\\guide\\gd_trade_job.ddj\"></sml2>",
+  "basis": "translated-retail-korean",
+  "source": "<sml2><strong><font color=\"255,255,0,0\">[\uB3C4\uC801 \uC9C1\uC5C5\uC740 \uC131\uC778\uC11C\uBC84\uC5D0\uB9CC \uC801\uC6A9\uB418\uB294 \uC2DC\uC2A4\uD15C\uC785\uB2C8\uB2E4.]</font></strong><br><br><strong>\uC0BC\uAC01\uB300\uB9BD\uAD6C\uC870</strong><br>\uC2E4\uD06C\uB85C\uB4DC\uC758 \uAC01 \uC9C1\uC5C5\uB9CC\uC774 \uAC00\uC9C8 \uC218 \uC788\uB294 \uB9E4\uB825\uACFC \uC7A5\uC810\uC744 \uAC00\uC9C0\uACE0 \uC788\uC73C\uBA70, \uD558\uB098\uB85C \uACE0\uC815\uB418\uC5B4 \uC788\uB294 \uACE0\uC815 \uC9C1\uC5C5\uD615\uD0DC\uAC00 \uC544\uB2CC \uC870\uD569 \uAC00\uC785\uC73C\uB85C \uC9C1\uC5C5\uC744 \uC790\uC720\uB7FD\uAC8C \uC120\uD0DD\uD560 \uC218 \uC788\uB294 \uBD80\uBD84 \uC81C\uD55C \uC790\uC720 \uC9C1\uC5C5 \uC2DC\uC2A4\uD15C\uC744 \uC0AC\uC6A9\uD558\uACE0 \uC788\uC2B5\uB2C8\uB2E4. \uC2E4\uD06C\uB85C\uB4DC\uB97C \uD50C\uB808\uC774\uD558\uB294 \uC720\uC800\uB4E4\uC740 \uC870\uD569 \uAC00\uC785 \uD6C4 \uC9C1\uC5C5 \uC544\uC774\uD15C\uC744 \uCC29\uC6A9\uD568\uC73C\uB85C\uC368 \uAC01 \uC9C1\uC5C5\uB4E4\uC740 \uCCB4\uD5D8\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br><br><br><img src=\"interface\\guide\\gd_trade_job.ddj\"></sml2>"
+ },
+ "SRO_MSGTIP_100": {
+  "english": "[Guide] For a party quest that requires dimensional travel, you cannot do the quest unless the party master is doing it.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uCC28\uC6D0\uC774\uB3D9\uC744 \uD574\uC57C \uD558\uB294 \uD30C\uD2F0\uD018\uC2A4\uD2B8\uC77C \uACBD\uC6B0 \uD30C\uD2F0\uC7A5\uC774 \uD574\uB2F9 \uD018\uC2A4\uD2B8\uB97C \uC218\uD589 \uC911\uC774 \uC544\uB2C8\uBA74 \uD018\uC2A4\uD2B8\uB97C \uC218\uD589\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_101": {
+  "english": "[Guide] For a party quest that requires dimensional travel, the party master holds the authority to move on behalf of the party.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uCC28\uC6D0\uC774\uB3D9\uC744 \uD574\uC57C \uD558\uB294 \uD30C\uD2F0\uD018\uC2A4\uD2B8\uC77C \uACBD\uC6B0 \uD30C\uD2F0\uC7A5\uC774 \uB300\uD45C\uB85C \uC774\uB3D9\uAD8C\uD55C\uC744 \uAC00\uC9D1\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_102": {
+  "english": "[Guide] For a party quest that requires dimensional travel, party members who meet the conditions travel together.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uCC28\uC6D0\uC774\uB3D9\uC744 \uD574\uC57C \uD558\uB294 \uD30C\uD2F0\uD018\uC2A4\uD2B8\uC778 \uACBD\uC6B0 \uC870\uAC74\uC5D0 \uB9DE\uB294 \uD30C\uD2F0\uC6D0\uB4E4\uC740 \uD568\uAED8 \uCC28\uC6D0\uC774\uB3D9\uC744 \uD558\uAC8C \uB429\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_103": {
+  "english": "[Guide] You can capture monsters through quests. A captured monster loses its will and follows the player.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD018\uC2A4\uD2B8\uB97C \uD1B5\uD574 \uBAAC\uC2A4\uD130\uB97C \uD3EC\uD68D\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uD3EC\uD68D\uD55C \uBAAC\uC2A4\uD130\uB294 \uC790\uC544\uB97C \uC0C1\uC2E4\uD558\uACE0 \uD50C\uB808\uC774\uC5B4\uB97C \uB530\uB77C\uB2E4\uB2C8\uAC8C \uB429\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_104": {
+  "english": "[Guide] Killing a monster captured by another player puts you into murderer status.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uB2E4\uB978 \uD50C\uB808\uC774\uC5B4\uAC00 \uD3EC\uD68D\uD55C \uBAAC\uC2A4\uD130\uB97C \uC8FD\uC774\uBA74 \uCE74\uC624 \uC0C1\uD0DC\uAC00 \uB429\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_105": {
+  "english": "[Guide] COS is the collective name for the mounts, transports and pets that exist in Silkroad.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] COS\uB294 \uC2E4\uD06C\uB85C\uB4DC \uB0B4\uC5D0\uC11C \uC874\uC7AC\uD558\uB294 \uC774\uB3D9\uC218\uB2E8/\uC6B4\uC1A1\uC218\uB2E8/\uD3AB\uC744 \uD1B5\uD2C0\uC5B4\uC11C \uC9C0\uCE6D\uD558\uB294 \uBA85\uCE6D\uC785\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_106": {
+  "english": "[Guide] The European race has a style suited to party play.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC720\uB7FD \uC885\uC871\uC740 \uD30C\uD2F0 \uD50C\uB808\uC774\uC5D0 \uC801\uD569\uD55C \uC2A4\uD0C0\uC77C\uC744 \uAC00\uC9C0\uACE0 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_107": {
+  "english": "[Guide] The European race's potion cooldown is 15 seconds, and its pill cooldown is the same as the Chinese race's.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC720\uB7FD \uC885\uC871\uC758 \uD3EC\uC158 \uC7AC \uC0AC\uC6A9\uC2DC\uAC04\uC740 15\uCD08\uC774\uBA70, \uD658\uC57D \uC7AC \uC0AC\uC6A9\uC2DC\uAC04\uC740 \uC911\uAD6D \uC885\uC871\uACFC \uB3D9\uC77C\uD569\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_108": {
+  "english": "[Guide] The European race can gain mastery levels up to character level X 2.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC720\uB7FD \uC885\uC871\uC740 \uCE90\uB9AD\uD130 \uB808\uBCA8 X 2 \uB9CC\uD07C \uB9C8\uC2A4\uD130\uB9AC \uB808\uBCA8\uC744 \uC5BB\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_109": {
+  "english": "[Guide] Some European buff skills lose their effect when you change weapons.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC720\uB7FD \uC885\uC871\uC758 \uBC84\uD504 \uC2A4\uD0AC\uC740 \uBB34\uAE30\uB97C \uBC14\uAFB8\uAC8C \uB418\uBA74 \uD6A8\uACFC\uAC00 \uC0AC\uB77C\uC9C0\uB294 \uC2A4\uD0AC\uB3C4 \uC874\uC7AC\uD569\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_110": {
+  "english": "[Guide] The European Warrior mastery takes the tanker (defensive fighter) role in a party.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC720\uB7FD \uC885\uC871\uC758 \uC6CC\uB9AC\uC5B4 \uB9C8\uC2A4\uD130\uB9AC\uB294 \uD30C\uD2F0\uC5D0\uC11C \uD0F1\uCEE4(\uBC29\uC5B4\uD615 \uC804\uC0AC)\uC758 \uC5ED\uD560\uC744 \uB2F4\uB2F9\uD569\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_111": {
+  "english": "[Guide] The European Rogue mastery takes the puller (luring monsters) role and the physical damage dealer role in a party.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC720\uB7FD \uC885\uC871\uC758 \uB85C\uADF8 \uB9C8\uC2A4\uD130\uB9AC\uB294 \uD30C\uD2F0\uC5D0\uC11C \uD480\uB7EC(\uBAB9\uC744 \uB04C\uC5B4\uC624\uB294)\uC758 \uC5ED\uD560\uACFC \uBB3C\uB9AC\uD615 \uB370\uBBF8\uC9C0 \uB51C\uB7EC \uC5ED\uD560\uC744 \uB2F4\uB2F9\uD569\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_112": {
+  "english": "[Guide] The European Wizard mastery takes the magical damage dealer role in a party.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC720\uB7FD \uC885\uC871\uC758 \uC704\uC800\uB4DC \uB9C8\uC2A4\uD130\uB9AC\uB294 \uD30C\uD2F0\uC5D0\uC11C \uB9C8\uBC95\uD615 \uB300\uBBF8\uC9C0 \uB51C\uB7EC \uC5ED\uD560\uC744 \uB2F4\uB2F9\uD569\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_113": {
+  "english": "[Guide] The European Warlock mastery takes the debuffer (curse) role in a party, weakening enemies to make allies relatively stronger.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC720\uB7FD \uC885\uC871\uC758 \uC6CC\uB77D \uB9C8\uC2A4\uD130\uB9AC\uB294 \uD30C\uD2F0\uC5D0\uC11C \uC801\uC744 \uC57D\uD654 \uC2DC\uCF1C\uC11C \uC0C1\uB300\uC801\uC73C\uB85C \uC544\uAD70\uC744 \uAC15\uD558\uAC8C \uD558\uB294 \uB514\uBC84\uD37C(\uC800\uC8FC)\uC758 \uC5ED\uD560\uC744 \uB2F4\uB2F9\uD569\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_114": {
+  "english": "[Guide] The European Bard mastery takes the buffer role in a party, strengthening allies with buffs.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC720\uB7FD \uC885\uC871\uC758 \uBC14\uB4DC \uB9C8\uC2A4\uD130\uB9AC\uB294 \uD30C\uD2F0\uC5D0\uC11C \uC544\uAD70\uC5D0\uAC8C \uBC84\uD504\uB97C \uC8FC\uC5B4 \uAC15\uD558\uAC8C \uB9CC\uB4DC\uB294 \uBC84\uD37C\uC758 \uC5ED\uD560\uC744 \uB2F4\uB2F9\uD569\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_115": {
+  "english": "[Guide] The European Cleric mastery takes the healer role in a party, blessing party members to cure abnormal status and restore HP, as well as the buffer role.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC720\uB7FD \uC885\uC871\uC758 \uD074\uB808\uB9AD \uB9C8\uC2A4\uD130\uB9AC\uB294 \uD30C\uD2F0\uC5D0\uC11C \uD30C\uD2F0\uC6D0\uC744 \uCD95\uBCF5\uD558\uC5EC \uC0C1\uD0DC\uC774\uC0C1\uC5D0\uC11C \uD68C\uBCF5\uC2DC\uD0A4\uBA70 HP\uB97C \uBCF4\uCDA9\uD574\uC8FC\uB294 \uD790\uB7EC\uC758 \uC5ED\uD560\uACFC \uBC84\uD504\uB97C \uC8FC\uB294 \uBC84\uD37C\uC758 \uC5ED\uD560\uC744 \uB2F4\uB2F9\uD569\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_116": {
+  "english": "[Guide] In a shared-distribution party, each additional party member gives 20% extra experience.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uACF5\uB3D9\uBD84\uBC30 \uD30C\uD2F0\uC5D0\uC11C \uD30C\uD2F0\uC6D0\uC774 1\uC778 \uCD94\uAC00\uB418\uBA74 20%\uC758 \uCD94\uAC00 \uACBD\uD5D8\uCE58\uB97C \uC5BB\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_117": {
+  "english": "[Guide] In a shared-distribution party, hunting monsters 5 or more levels higher gives 30% extra experience.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uACF5\uB3D9\uBD84\uBC30 \uD30C\uD2F0\uC5D0\uC11C 5\uB819\uC774\uC0C1 \uACE0 \uB808\uBCA8\uC758 \uBAAC\uC2A4\uD130\uB97C \uC0AC\uB0E5\uD558\uBA74 30% \uACBD\uD5D8\uCE58\uB97C \uCD94\uAC00\uB85C \uD68D\uB4DD\uD569\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_118": {
+  "english": "[Guide] In a shared-distribution party, hunting monsters 7 or more levels higher gives 60% extra experience.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uACF5\uB3D9\uBD84\uBC30 \uD30C\uD2F0\uC5D0\uC11C 7\uB819\uC774\uC0C1 \uACE0 \uB808\uBCA8\uC758 \uBAAC\uC2A4\uD130\uB97C \uC0AC\uB0E5\uD558\uBA74 60% \uACBD\uD5D8\uCE58\uB97C \uCD94\uAC00\uB85C \uD68D\uB4DD\uD569\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_119": {
+  "english": "[Guide] In a shared-distribution party, hunting monsters 9 or more levels higher gives 90% extra experience.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uACF5\uB3D9\uBD84\uBC30 \uD30C\uD2F0\uC5D0\uC11C 9\uB819\uC774\uC0C1 \uACE0 \uB808\uBCA8\uC758 \uBAAC\uC2A4\uD130\uB97C \uC0AC\uB0E5\uD558\uBA74 90% \uACBD\uD5D8\uCE58\uB97C \uCD94\uAC00\uB85C \uD68D\uB4DD\uD569\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_120": {
+  "english": "[Guide] While hunting in one area with a shared-distribution party, party-type monsters may spawn.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uACF5\uB3D9\uBD84\uBC30 \uD30C\uD2F0\uB85C \uD55C \uC9C0\uC5ED\uC5D0\uC11C \uC0AC\uB0E5\uC744 \uD558\uB2E4 \uBCF4\uBA74 \uD655\uB960\uC801\uC73C\uB85C \uD30C\uD2F0\uD615 \uBAAC\uC2A4\uD130\uAC00 \uB9AC\uC820\uB429\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_121": {
+  "english": "[Guide] Party-type monsters are stronger and have more HP than normal monsters, but their high experience and item drop rates help shared-distribution parties hunt efficiently.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD30C\uD2F0\uD615 \uBAAC\uC2A4\uD130\uB294 \uC77C\uBC18 \uBAAC\uC2A4\uD130\uC5D0 \uBE44\uD574 \uAC15\uB825\uD558\uACE0 \uB192\uC740 \uCCB4\uB825\uC744 \uAC00\uC9C0\uACE0 \uC788\uC9C0\uB9CC, \uACBD\uD5D8\uCE58\uC640 \uC544\uC774\uD15C \uB4DC\uB86D\uB960\uC774 \uB192\uC544\uC11C \uACF5\uB3D9\uBD84\uBC30 \uD30C\uD2F0\uC758 \uD6A8\uC728\uC801\uC778 \uC0AC\uB0E5\uC744 \uB3C4\uC640\uC90D\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_122": {
+  "english": "[Guide] Hunting party-type monsters lower in level than you carries a heavy penalty to experience and item drop rates.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC790\uC2E0\uBCF4\uB2E4 \uB808\uBCA8\uC774 \uB0AE\uC740 \uD30C\uD2F0\uD615 \uBAAC\uC2A4\uD130\uB97C \uC0AC\uB0E5\uD558\uBA74 \uACBD\uD5D8\uCE58 \uBC0F \uC544\uC774\uD15C \uB4DC\uB86D \uD655\uB960\uC5D0 \uB192\uC740 \uD398\uB110\uD2F0\uB97C \uBC1B\uAC8C \uB429\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_123": {
+  "english": "[Guide] Using an invisibility detection potion lets you detect enemies in Stealth or Invisible status.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD22C\uBA85\uAC10\uC9C0\uD3EC\uC158\uC744 \uC0AC\uC6A9\uD558\uBA74 \uC2A4\uD154\uC2A4, \uC778\uBE44\uC800\uBE14 \uC0C1\uD0DC\uC758 \uC801\uC744 \uAC10\uC9C0\uD560 \uC218 \uC788\uAC8C \uB429\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_124": {
+  "english": "[Guide] A Purification Pill randomly cures one abnormal status. However, a low-grade Purification Pill will not remove high-grade abnormal status.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC815\uD654\uC758 \uD658\uC57D\uC744 \uC0AC\uC6A9\uD558\uBA74 \uC0C1\uD0DC\uC774\uC0C1 \uD55C\uAC00\uC9C0\uB97C \uB79C\uB364\uD558\uAC8C \uCE58\uC720\uD569\uB2C8\uB2E4. \uB2E8! \uC0AC\uC6A9\uD558\uB294 \uC815\uD654\uC758 \uD658\uC57D \uB4F1\uAE09\uC774 \uB0AE\uC73C\uBA74 \uB192\uC740 \uB4F1\uAE09\uC758 \uC0C1\uD0DC\uC774\uC0C1\uC740 \uC81C\uAC70\uB418\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_125": {
+  "english": "[Guide] Anyone who meets the level requirement can use an Essence of the Dead to transform into a monster.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uB9DD\uC790\uC758 \uC815\uC218\uB294 \uB808\uBCA8\uC5D0 \uB300\uD55C \uC870\uAC74\uB9CC \uB9DE\uC73C\uBA74 \uB204\uAD6C\uB098 \uC0AC\uC6A9\uD558\uC5EC \uBAAC\uC2A4\uD130\uB85C \uBCC0\uC2E0 \uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_126": {
+  "english": "[Guide] Equipping a harp increases your total MP by 50%.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD558\uD504\uB97C \uC7A5\uCC29\uD558\uAC8C \uB418\uBA74 \uCD1D \uB9C8\uB098\uB7C9\uC774 50% \uC99D\uAC00\uD558\uAC8C \uB429\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_127": {
+  "english": "[Guide] Using a low-level skill on a high-level player or monster lowers the chance of the skill taking effect, and any abnormal status it causes lasts a shorter time.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC800 \uB808\uBCA8\uC758 \uC2A4\uD0AC\uC744 \uACE0 \uB808\uBCA8\uC758 \uC720\uC800\uB098 \uBAAC\uC2A4\uD130\uC5D0\uAC8C \uC0AC\uC6A9\uD558\uAC8C \uB418\uBA74 \uC2A4\uD0AC\uC774 \uAC78\uB9B4 \uD655\uB960\uC774 \uAC10\uC18C\uD558\uBA70, \uC0C1\uD0DC\uC774\uC0C1\uC5D0 \uAC78\uB9AC\uAC8C \uB418\uC5B4\uB3C4 \uC720\uC9C0 \uC2DC\uAC04\uC774 \uC9E7\uC544\uC9D1\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_128": {
+  "english": "[Guide] While you hold down the V key, all players, monsters, mounts and transports are hidden.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] V \uD0A4\uB97C \uB204\uB974\uACE0 \uC788\uB294 \uB3D9\uC548\uC740 \uC720\uC800, \uBAAC\uC2A4\uD130, \uC774\uB3D9/\uC6B4\uC1A1\uC218\uB2E8\uC744 \uBAA8\uB450 \uC548 \uBCF4\uC774\uAC8C \uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_129": {
+  "english": "[Guide] Use SPACE + number keys  to quickly use the extra quickslots.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] SPACE + \uC22B\uC790\uD0A4  \uB85C \uCD94\uAC00 \uD035\uC2AC\uB86F\uC744 \uBE60\uB974\uAC8C \uC0AC\uC6A9\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_130": {
+  "english": "[Guide] You can set a view-target key in Options -> Input Settings. Pressing it turns the camera toward your selected target.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC635\uC158 -> \uC785\uB825\uC124\uC815 \uBD80\uBD84\uC5D0\uC11C \uD0C0\uAC9F\uBCF4\uAE30 \uD0A4\uB97C \uC9C0\uC815\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uD0C0\uAC9F\uBCF4\uAE30 \uD0A4\uB97C \uB204\uB974\uBA74 \uC9C0\uC815\uB41C \uD0C0\uAC9F\uC744 \uD5A5\uD574 \uCE74\uBA54\uB77C\uC758 \uC2DC\uC810\uC774 \uBCC0\uACBD\uB429\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_131": {
+  "english": "[Guide] You can set a recent-target key in Options -> Input Settings. It targets whatever you attacked most recently.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC635\uC158 -> \uC785\uB825\uC124\uC815 \uBD80\uBD84\uC5D0\uC11C \uCD5C\uADFC \uD0C0\uAC9F \uC120\uD0DD\uD0A4\uB97C \uC124\uC815\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uCD5C\uADFC \uD0C0\uAC9F \uC120\uD0DD\uD0A4\uB97C \uC0AC\uC6A9\uD558\uBA74 \uB0B4\uAC00 \uAC00\uC7A5 \uCD5C\uADFC\uC5D0 \uACF5\uACA9\uD588\uB358 \uB300\uC0C1\uC744 \uD0C0\uAC9F\uC73C\uB85C \uC7A1\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_132": {
+  "english": "[Guide] You can set a target-support key in Options -> Input Settings. After selecting a target, it switches your target to whatever that target is currently targeting.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC635\uC158 -> \uC785\uB825\uC124\uC815 \uBD80\uBD84\uC5D0\uC11C \uB300\uC0C1 \uD0C0\uAC9F \uC11C\uD3EC\uD2B8\uD0A4\uB97C \uC124\uC815\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uD0C0\uAC9F\uC744 \uC7A1\uC740 \uD6C4\uC5D0 \uB300\uC0C1 \uD0C0\uAC9F \uC11C\uD3EC\uD2B8\uD0A4\uB97C \uC0AC\uC6A9\uD558\uBA74 \uB0B4\uAC00 \uC120\uD0DD\uD55C \uB300\uC0C1\uC774 \uD604\uC7AC \uC7A1\uACE0 \uC788\uB294 \uD0C0\uAC9F\uC73C\uB85C \uD0C0\uAC9F\uC744 \uC804\uD658\uC2DC\uCF1C\uC90D\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_133": {
+  "english": "[Guide] You can set an auto-target (enemy player) key in Options -> Input Settings. It targets the nearest enemy player. Monsters are not included.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC635\uC158 -> \uC785\uB825\uC124\uC815 \uBD80\uBD84\uC5D0\uC11C \uC790\uB3D9\uD0C0\uAC9F(\uC801 \uC720\uC800)\uD0A4\uB97C \uC124\uC815\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uC790\uB3D9\uD0C0\uAC9F(\uC801 \uC720\uC800)\uD0A4\uB97C \uC0AC\uC6A9\uD558\uAC8C \uB418\uBA74 \uAC00\uC7A5 \uAC00\uAE4C\uC6B4 \uC801 \uC720\uC800\uB97C \uD0C0\uAC9F\uC73C\uB85C \uC7A1\uC2B5\uB2C8\uB2E4. \uBAAC\uC2A4\uD130\uB294 \uD574\uB2F9\uB418\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_134": {
+  "english": "[Guide] Only European equipment items drop in Eastern Europe, Asia Minor and Central Asia.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uB3D9\uC720\uB7FD, \uC18C\uC544\uC2DC\uC544, \uC911\uC559\uC544\uC2DC\uC544 \uC9C0\uC5ED\uC5D0\uC11C\uB294 \uC720\uB7FD\uC758 \uC7A5\uBE44\uC544\uC774\uD15C\uB9CC \uB4DC\uB86D\uB429\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_135": {
+  "english": "[Guide] Only Chinese equipment items drop in China, the West Region and the Tarim Basin.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC911\uAD6D, \uC11C\uC5ED, \uD0C0\uB9BC\uBD84\uC9C0 \uC9C0\uC5ED\uC5D0\uC11C\uB294 \uC911\uAD6D\uC758 \uC7A5\uBE44 \uC544\uC774\uD15C\uB9CC \uB4DC\uB86D\uB429\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_136": {
+  "english": "[Guide] Monsters of level 40 or higher around Hotan can drop both Chinese and European equipment items.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD638\uD0C4\uC744 \uC911\uC2EC\uC73C\uB85C 40\uB808\uBCA8 \uC774\uC0C1\uC758 \uBAAC\uC2A4\uD130\uC5D0\uAC8C\uC11C\uB294 \uC911\uAD6D\uACFC \uC720\uB7FD\uC758 \uC7A5\uBE44 \uC544\uC774\uD15C\uC774 \uBAA8\uB450 \uB4DC\uB86D \uB420 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_137": {
+  "english": "[Guide] In party play, be a little more considerate of others and do your best in your own role.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD30C\uD2F0 \uD50C\uB808\uC774\uC2DC\uC5D0\uB294 \uC870\uAE08 \uB354 \uC0C1\uB300\uBC29\uC744 \uBC30\uB824\uD558\uACE0 \uC790\uC2E0\uC758 \uC5ED\uD560\uC744 \uCDA9\uC2E4\uD788 \uD558\uB3C4\uB85D \uB178\uB825\uD574\uC57C \uD569\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_138": {
+  "english": "[Guide] Quests that require hunting a set number of monsters can be done faster in a shared-distribution party.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC77C\uC815 \uC22B\uC790\uC758 \uBAAC\uC2A4\uD130\uB97C \uC0AC\uB0E5\uD558\uB294 \uD018\uC2A4\uD2B8\uB294 \uACF5\uB3D9\uBD84\uBC30 \uD30C\uD2F0\uB97C \uD1B5\uD574\uC11C \uC880 \uB354 \uBE68\uB9AC \uC218\uD589\uD560 \uC218 \uC788\uAC8C \uB429\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_139": {
+  "english": "[Guide] The European race must hold a weapon that matches a mastery to use that mastery's skills.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC720\uB7FD \uC885\uC871\uC740 \uB9C8\uC2A4\uD130\uB9AC\uC5D0 \uB9DE\uB294 \uBB34\uAE30\uB97C \uB4E4\uC5B4\uC57C \uD574\uB2F9 \uB9C8\uC2A4\uD130\uB9AC\uC758 \uC2A4\uD0AC\uC744 \uC4F8 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_140": {
+  "english": "[Guide] The European race must raise the matching mastery to wear the armor for that mastery.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC720\uB7FD \uC885\uC871\uC740 \uC9C1\uC5C5\uBCC4 \uB9C8\uC2A4\uD130\uB9AC\uB97C \uC62C\uB824\uC57C \uB9C8\uC2A4\uD130\uB9AC\uC5D0 \uB9DE\uB294 \uBC29\uC5B4\uAD6C\uB97C \uC785\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_141": {
+  "english": "[Guide] As mastery level increases, some European skills gain a second skill, and the cooldown applies to both when used.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC720\uB7FD \uC885\uC871\uC758 \uC2A4\uD0AC \uC911 \uC77C\uBD80\uB294 \uB9C8\uC2A4\uD130\uB9AC \uB808\uBCA8\uC774 \uC99D\uAC00\uD568\uC5D0 \uB530\uB77C 2\uCC28 \uC2A4\uD0AC\uC774 \uCD94\uAC00 \uB418\uC5B4 \uC2A4\uD0AC \uC0AC\uC6A9\uC2DC \uC7AC\uC0AC\uC6A9 \uC2DC\uAC04\uC774 \uD568\uAED8 \uC801\uC6A9\uB429\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_142": {
+  "english": "[Guide] Once a skill's link or connection count is full, you cannot cast the same skill again. However, you can cast it again once a previously cast one wears off.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC2A4\uD0AC\uC758 \uB9C1\uD06C \uAC1C\uC218 \uD639\uC740 \uC5F0\uACB0 \uAC1C\uC218\uB97C \uCC44\uC6B0\uBA74 \uB354 \uC774\uC0C1 \uAC19\uC740 \uC2A4\uD0AC\uC744 \uAC78 \uC218 \uC5C6\uB294 \uC0C1\uD0DC\uAC00 \uB429\uB2C8\uB2E4. \uB2E8! \uC774\uC804\uC5D0 \uAC78\uC5C8\uB358 \uC2A4\uD0AC\uC774 \uC0AC\uB77C\uC9C0\uBA74 \uC7AC \uC0AC\uC6A9\uC774 \uAC00\uB2A5\uD574\uC9D1\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_143": {
+  "english": "[Guide] Debuff skills or abnormal status that a Universal Pill cannot remove can be cured with a Purification Pill.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uB9CC\uB2A5 \uD658\uC57D\uC73C\uB85C \uC81C\uAC70 \uD560 \uC218 \uC5C6\uB294 \uB514\uBC84\uD504 \uC2A4\uD0AC\uC774\uB098, \uC0C1\uD0DC\uC774\uC0C1\uC740 \uC815\uD654\uC758 \uD658\uC57D\uC744 \uD1B5\uD574 \uCE58\uB8CC\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_144": {
+  "english": "[Guide] Press Ctrl + number keys to select a member of your party.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uCEE8\uD2B8\uB864+\uC22B\uC790 \uD0A4\uB97C \uB204\uB974\uBA74, \uC790\uC2E0\uC774 \uC18D\uD55C \uD30C\uD2F0 \uC6D0\uC744 \uC120\uD0DD\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_145": {
+  "english": "[Guide] Clicking a quest in the quest list shows the related NPC on the minimap and the world map.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD018\uC2A4\uD2B8 \uBAA9\uB85D\uC5D0\uC11C \uD574\uB2F9 \uD018\uC2A4\uD2B8\uB97C \uD074\uB9AD\uD558\uBA74 \uBBF8\uB2C8\uB9F5\uACFC \uC804\uCCB4\uC9C0\uB3C4\uC5D0 \uAD00\uB828 npc\uAC00 \uD45C\uC2DC\uB429\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_146": {
+  "english": "[Guide] Through party matching, the party master can check the masteries of applicants and build the party they want.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD30C\uD2F0\uC758 \uD30C\uD2F0\uC7A5\uC740 \uD30C\uD2F0 \uB9E4\uCE6D\uC744 \uD1B5\uD574 \uAC00\uC785\uD558\uB824\uB294 \uB300\uC0C1\uC758 \uB9C8\uC2A4\uD130\uB9AC\uB97C \uD655\uC778\uD558\uC5EC \uC6D0\uD558\uB294 \uD615\uD0DC\uC758 \uD30C\uD2F0 \uAD6C\uC131\uC744 \uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_147": {
+  "english": "[Guide] At character level 41 you can no longer do safe trades with ordinary goods. Bargain-priced special goods can never be traded safely, regardless of character level.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uCE90\uB9AD\uD130 \uB808\uBCA8\uC774 41\uC774 \uB418\uBA74 \uC77C\uBC18 \uD2B9\uC0B0\uD488\uC73C\uB85C \uC548\uC804\uBB34\uC5ED\uC744 \uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4. \uB610\uD55C \uD2B9\uAC00 \uD2B9\uC0B0\uD488\uC740 \uCE90\uB9AD\uD130 \uB808\uBCA8\uACFC \uAD00\uACC4\uC5C6\uC774 \uC548\uC804\uBB34\uC5ED\uC774 \uBD88\uAC00\uB2A5\uD569\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_148": {
+  "english": "[Guide] Wearing a full Light Armor set increases movement speed by 10% and reduces MP consumption by 10%.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uACBD\uAC11\uC637 \uC138\uD2B8\uB97C \uC7A5\uCC29\uD558\uBA74 \uC774\uB3D9\uC18D\uB3C4 10% \uC99D\uAC00, MP\uC18C\uBAA8\uB7C9 10% \uAC10\uC18C \uD6A8\uACFC\uAC00 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_149": {
+  "english": "[Guide] Wearing a full Robe set increases movement speed by 20% and reduces MP consumption by 20%.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uB85C\uBE0C \uC138\uD2B8\uB97C \uC7A5\uCC29\uD558\uBA74 \uC774\uB3D9\uC18D\uB3C4 20%\uC99D\uAC00, MP\uC18C\uBAA8\uB7C9 20% \uAC10\uC18C \uD6A8\uACFC\uAC00 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_77": {
+  "english": "[Guide] Press the [F12] key to hide the whole interface; press it again to show it.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] [F12]\uD0A4\uB97C \uB204\uB974\uBA74 \uBAA8\uB4E0 \uC778\uD130\uD398\uC774\uC2A4\uAC00 \uC0AC\uB77C\uC9C0\uBA70, \uD55C\uBC88 \uB354 \uB204\uB974\uBA74 \uB2E4\uC2DC \uB098\uD0C0\uB0A9\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_78": {
+  "english": "[Guide] Press the [E] key to open the party matching window.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD30C\uD2F0\uB9E4\uCE6D \uCC3D\uC740 [E]\uD0A4\uB97C \uB20C\uB7EC \uC5F4 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_79": {
+  "english": "[Guide] A sparkling question mark above a character's head means they want to help someone. You can turn it on in the action window [A].",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uCE90\uB9AD\uD130 \uBA38\uB9AC \uC704\uC5D0 \uBC18\uC9DD\uC774\uB294 \uBB3C\uC74C\uD45C\uB294 \uB204\uAD70\uAC00\uC5D0\uAC8C \uB3C4\uC6C0\uC744 \uC8FC\uACE0 \uC2F6\uB2E4\uB294 \uD45C\uC2DC\uC785\uB2C8\uB2E4. \uC561\uC158 \uCC3D[A]\uC5D0\uC11C \uD65C\uC131\uD654 \uC2DC\uD0AC \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_80": {
+  "english": "[Guide] The sprout mark next to a character's name is only shown at level 19 or below. You can change this in the options.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uCE90\uB9AD\uD130 \uC774\uB984 \uC606 \uC0C8\uC2F9 \uB9C8\uD06C\uB294 19\uB808\uBCA8 \uC774\uD558\uC77C \uB54C\uB9CC \uBD99\uC2B5\uB2C8\uB2E4. \uC635\uC158\uC5D0\uC11C \uC124\uC815\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_81": {
+  "english": "[Guide] Pets can be bought from the stable NPC of each town.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD3AB\uC740 \uAC01 \uB9C8\uC744 \uB9C8\uAD6C\uAC04 NPC\uB85C\uBD80\uD130 \uAD6C\uC785\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_82": {
+  "english": "[Guide] Elixir items can reinforce equipment items. Use them through alchemy in the action window [A].",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC5D8\uB9AD\uC2DC\uB974 \uC544\uC774\uD15C\uC740 \uC7A5\uBE44 \uC544\uC774\uD15C\uC744 \uAC15\uD654\uC2DC\uD0AC \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uC561\uC158 \uCC3D[A]\uC5D0\uC11C \uC5F0\uAE08\uC220\uC744 \uD1B5\uD574 \uC0AC\uC6A9\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_83": {
+  "english": "[Guide] Press the [T] key to open the auto potion window. Set the recovery values and the potions to use, and your character will recover automatically.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uBB3C\uC57D\uC790\uB3D9\uD68C\uBCF5 \uCC3D\uC740 [T]\uD0A4\uB97C \uB20C\uB7EC \uC5F4\uC218 \uC788\uC2B5\uB2C8\uB2E4. \uD68C\uBCF5\uC218\uCE58\uC640 \uC0AC\uC6A9\uD560 \uBB3C\uC57D\uC744 \uC124\uC815\uD558\uBA74 \uC790\uB3D9\uC73C\uB85C \uCE90\uB9AD\uD130\uB97C \uD68C\uBCF5 \uC2DC\uD0B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_84": {
+  "english": "[Guide] Press the [F10] key to open the item mall.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC544\uC774\uD15C\uBAB0\uC740 [F10]\uD0A4\uB97C \uB20C\uB7EC \uC5F4 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_85": {
+  "english": "[Guide] If you log out while wearing a trader suit and carrying trade goods, a 1-minute logout countdown starts.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC0C1\uC778 \uC9C1\uC5C5\uBCF5\uC744 \uCC29\uC6A9 \uD6C4, \uBB34\uC5ED \uC544\uC774\uD15C\uC744 \uC2E3\uACE0 \uB85C\uADF8\uC544\uC6C3 \uD558\uBA74 1\uBD84 \uB3D9\uC548 \uC885\uB8CC \uCE74\uC6B4\uD2B8\uAC00 \uC2DC\uC791\uB429\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_86": {
+  "english": "[Guide] Hunting monsters can sometimes drop rare items with a Seal of Star, Moon or Sun option.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uBAAC\uC2A4\uD130 \uC0AC\uB0E5 \uC2DC \uB54C\uB54C\uB85C \uBCC4, \uB2EC, \uD574\uC758 \uC778\uC7A5 \uC635\uC158\uC774 \uBD99\uC740 \uB808\uC5B4\uC544\uC774\uD15C\uC774 \uB4DC\uB86D\uB420 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_87": {
+  "english": "[Guide] The capes sold at the General shop are for free matches; characters wearing capes lose no experience when they kill each other.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC7A1\uD654\uC810\uC5D0\uC11C \uD30C\uB294 \uB9DD\uD1A0\uB294 \uC790\uC720\uB300\uB828\uC744 \uC704\uD55C \uAC83\uC774\uBA70, \uB9DD\uD1A0\uB97C \uCC29\uC6A9\uD55C \uCE90\uB9AD\uD130\uB07C\uB9AC\uB294 \uC11C\uB85C \uC8FD\uC5EC\uB3C4 \uACBD\uD5D8\uCE58\uB97C \uC783\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_88": {
+  "english": "[Guide] The higher a weapon's reinforcement grade, the more its surface sparkles.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uBB34\uAE30\uC544\uC774\uD15C \uAC15\uD654\uB4F1\uAE09\uC774 \uB192\uC744\uC218\uB85D \uBB34\uAE30 \uD45C\uBA74\uC774 \uBC18\uC9DD\uAC70\uB9BD\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_89": {
+  "english": "[Guide] Press the [Y] key to open the alchemy window.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uC5F0\uAE08\uC220 \uCC3D\uC740 [Y]\uD0A4\uB97C \uB20C\uB7EC \uC5F4 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_90": {
+  "english": "[Guide] If guild or union crests do not display properly, check your computer's firewall settings. The firewall may be preventing crests from displaying.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uAE38\uB4DC\uB098 \uB3D9\uB9F9 \uBB38\uC7A5\uC774 \uC81C\uB300\uB85C \uBCF4\uC774\uC9C0 \uC54A\uC744 \uACBD\uC6B0 \uCEF4\uD4E8\uD130\uC758 \uBC29\uD654\uBCBD \uC124\uC815\uC744 \uD655\uC778\uD574\uBCF4\uC2DC\uAE30 \uBC14\uB78D\uB2C8\uB2E4. \uBC29\uD654\uBCBD \uB54C\uBB38\uC5D0 \uBB38\uC7A5\uC774 \uC81C\uB300\uB85C \uBCF4\uC774\uC9C0 \uC54A\uC744 \uC218\uB3C4 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_91": {
+  "english": "[Guide] Look in the quest dictionary to see the quests you can do.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD018\uC2A4\uD2B8 \uC0AC\uC804\uC744 \uCC3E\uC544\uBCF4\uBA74 \uC790\uC2E0\uC774 \uC218\uD589\uD560 \uC218 \uC788\uB294 \uD018\uC2A4\uD2B8\uB97C \uD655\uC778\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_92": {
+  "english": "[Guide] You can check the quest dictionary in the help window by pressing the [H] key.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD018\uC2A4\uD2B8 \uC0AC\uC804\uC740 \uB3C4\uC6C0\uB9D0 \uCC3D [H]\uD0A4\uB97C \uB20C\uB7EC \uD655\uC778\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_93": {
+  "english": "[Guide] In an experience-sharing / even-item-distribution party, you can do quests together with your party members.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uACBD\uD5D8\uCE58 \uBD84\uBC30/\uC544\uC774\uD15C \uADE0\uB4F1\uBD84\uBC30 \uD30C\uD2F0\uC5D0\uC11C\uB294 \uD30C\uD2F0\uC6D0\uB4E4\uACFC \uD568\uAED8 \uD018\uC2A4\uD2B8\uB97C \uC218\uD589\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_94": {
+  "english": "[Guide] When players doing the same quest form an experience-sharing / even-item-distribution party, they take turns receiving hunt counts or items.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uB3D9\uC77C\uD55C \uD018\uC2A4\uD2B8\uB97C \uC218\uD589\uD558\uACE0 \uC788\uB294 \uD50C\uB808\uC774\uC5B4\uB07C\uB9AC \uACBD\uD5D8\uCE58 \uBD84\uBC30/\uC544\uC774\uD15C \uADE0\uB4F1\uBD84\uBC30 \uD30C\uD2F0\uB97C \uD558\uACE0 \uD018\uC2A4\uD2B8\uB97C \uC218\uD589\uD558\uBA74 \uC0AC\uB0E5 \uB610\uB294 \uC544\uC774\uD15C\uC744 \uB3CC\uC544\uAC00\uBA74\uC11C \uD68D\uB4DD\uD569\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_95": {
+  "english": "[Guide] In an experience-sharing / even-item-distribution party, quest items can drop and hunt counts can be earned even when a player who is not doing the quest does the hunting.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uACBD\uD5D8\uCE58 \uBD84\uBC30/\uC544\uC774\uD15C \uADE0\uB4F1\uBD84\uBC30 \uD30C\uD2F0\uC5D0\uC11C \uD018\uC2A4\uD2B8\uB97C \uC218\uD589\uD558\uACE0 \uC788\uC9C0 \uC54A\uC740 \uD50C\uB808\uC774\uC5B4\uAC00 \uC0AC\uB0E5\uC744 \uD558\uB354\uB77C\uB3C4 \uD018\uC2A4\uD2B8 \uC544\uC774\uD15C\uC774 \uB4DC\uB78D\uB418\uAC70\uB098 \uC0AC\uB0E5 \uCE74\uC6B4\uD2B8\uB97C \uD68D\uB4DD\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_96": {
+  "english": "[Guide] Monsters with a mark above their heads are quest monsters.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uBA38\uB9AC \uC704\uC5D0 \uD45C\uC2DC\uAC00 \uC788\uB294 \uBAAC\uC2A4\uD130\uB294 \uD018\uC2A4\uD2B8 \uBAAC\uC2A4\uD130 \uC785\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_97": {
+  "english": "[Guide] Quest monsters exist only for quests; they only do quest-related things and give less experience than normal monsters.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD018\uC2A4\uD2B8 \uBAAC\uC2A4\uD130\uB294 \uD018\uC2A4\uD2B8\uB97C \uC704\uD574 \uC874\uC7AC\uD558\uB294 \uBAAC\uC2A4\uD130\uB85C \uD018\uC2A4\uD2B8\uC5D0 \uAD00\uB828\uB41C \uD589\uC704\uB9CC\uC744 \uD558\uACE0 \uC77C\uBC18 \uBAAC\uC2A4\uD130\uBCF4\uB2E4 \uC801\uC740 \uACBD\uD5D8\uCE58\uB97C \uC90D\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_98": {
+  "english": "[Guide] In a party quest, all party members can earn hunt counts or drop items.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD30C\uD2F0\uD018\uC2A4\uD2B8\uB294 \uD30C\uD2F0\uC6D0 \uBAA8\uB450\uAC00 \uC0AC\uB0E5\uCE74\uC6B4\uD2B8 \uB610\uB294 \uB4DC\uB78D\uC544\uC774\uD15C\uC744 \uD68D\uB4DD\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+ },
+ "SRO_MSGTIP_99": {
+  "english": "[Guide] Press the [Q] key to check party quests. Party quests are shown in green.",
+  "basis": "translated-retail-korean",
+  "source": "[\uAE38\uC7A1\uC774] \uD30C\uD2F0 \uD018\uC2A4\uD2B8\uB294 [Q]\uD0A4\uB97C \uB20C\uB7EC\uC11C \uD655\uC778\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uD30C\uD2F0\uD018\uC2A4\uD2B8\uB294 \uB179\uC0C9\uC73C\uB85C \uD45C\uC2DC\uB429\uB2C8\uB2E4."
+ }
+}

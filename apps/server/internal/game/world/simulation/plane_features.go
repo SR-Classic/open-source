@@ -1,0 +1,105 @@
+/*
+===========================================================================
+
+plane_features.go - which world features each plane has (#1646)
+
+Some features exist only in the open world. Rather than test the dungeon
+region bit at each feature's door, every feature's availability per plane
+is one row here, read by name (FeaturesAt(region).CaravanBandits), so the
+table is the single place the outdoor/cave difference lives and a feature
+a cave later gains is a one-field change. The cave column is today's
+behaviour; where the reason is the port's reading rather than native
+evidence, the field says so (the AGENTS.md scope rule).
+
+While every cave field is false and every outdoor one true, a door that
+read the wrong field would still behave the same, so the table test is
+the whole pin today. The change that first turns a cave field on also
+adds that door's own cave-and-outdoor behaviour test.
+
+===========================================================================
+*/
+package simulation
+
+/*
+================
+PlaneFeatures
+================
+*/
+type PlaneFeatures struct {
+	// QuestMonsterSpawns: a quest's summoned guardian or lure. Inference:
+	// the three quest guardians appear at field positions, and the port
+	// places them with the outdoor nest placement (radius sample, then
+	// the sector-grid region clamp), which has no cave-floor form.
+	QuestMonsterSpawns bool
+	// CaravanBandits: the ambush around a trade vehicle. Inference: the
+	// trade routes run over open terrain and a caravan never enters a cave,
+	// and the bandits are placed around the vehicle by the same outdoor
+	// nest placement.
+	CaravanBandits bool
+	// UniqueReturnAnchors: a unique's field nest as a reverse return
+	// scroll destination (port-only, action/reversemap.go). Field nests
+	// only: a return point must be one the scroll can land on in the open
+	// world.
+	UniqueReturnAnchors bool
+	// Dormancy: an empty region's settled population sleeps (port-only,
+	// monster_dormancy.go). Inference: a cave floor is one region id for
+	// the whole floor, so region emptiness says nothing about the part of
+	// the floor a player stands in; caves stay awake.
+	Dormancy bool
+	// SpawnTerrainLift: the enter-world repair that raises a spawn onto
+	// the terrain heightfield (enterworld.LiftSpawnAboveTerrain). The
+	// heightfield describes outdoor terrain only; a cave spawn stands
+	// on its dungeon surface, so there is nothing to lift against.
+	SpawnTerrainLift bool
+	// SpawnStrandedRescue: the enter-world unstuck that relocates a
+	// spawn stranded on the outdoor walkability plane
+	// (enterworld.RescueStrandedSpawn). A cave has no such plane - its
+	// floors are the dungeon nav data - so the rescue is outdoor-only.
+	SpawnStrandedRescue bool
+	// QuestGatherAreas: proximity to a gather quest's area
+	// (quest.withinQuestArea). The gather areas are field positions and
+	// the check is the outdoor planar distance; a position inside a
+	// cave never satisfies one.
+	QuestGatherAreas bool
+	// HelpCallSight: a monster answering another's call for help also
+	// needs a clear movement query to the target (bit 0 clear;
+	// monsterhelp.go). Today's behaviour, from before the cave clip
+	// existed: a cave receiver accepts within its home trace alone. The
+	// native receiver tests bit 0 on every plane, so the cave column is a
+	// port gap kept as it is here; turning it on is a behaviour change for
+	// its own PR (#1764).
+	HelpCallSight bool
+	// EmpireCaravans: the Empire's trader caravans (port-only,
+	// game/empire). Their routes are authored over open terrain and
+	// walked on the outdoor plane, and a caravan gets its body when a
+	// player in the open world is near: no waypoint lies in a cave, and a
+	// player inside one never raises a body.
+	EmpireCaravans bool
+}
+
+/*
+================
+featuresFor
+
+The features of a plane of this kind: every one outdoors, none of these
+in a cave.
+================
+*/
+func featuresFor(kind PlaneKind) PlaneFeatures {
+	if kind == PlaneCave {
+		return PlaneFeatures{}
+	}
+	return PlaneFeatures{QuestMonsterSpawns: true, CaravanBandits: true, UniqueReturnAnchors: true, Dormancy: true,
+		SpawnTerrainLift: true, SpawnStrandedRescue: true, QuestGatherAreas: true, HelpCallSight: true, EmpireCaravans: true}
+}
+
+/*
+================
+FeaturesAt
+
+The features of the plane regionID belongs to.
+================
+*/
+func FeaturesAt(regionID uint16) PlaneFeatures {
+	return featuresFor(PlaneKindOf(regionID))
+}

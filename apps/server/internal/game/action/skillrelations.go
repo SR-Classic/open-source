@@ -1,0 +1,438 @@
+/*
+===========================================================================
+
+skillrelations.go - player relations used by targeted skill admission
+
+Reference target bytes select object kinds; they do not grant permission to
+attack a player. The ordinary-world permission and relation predicates share
+equipment, party and criminal-state authorities with the other action owners.
+
+===========================================================================
+*/
+package action
+
+import (
+	"opensro.online/server/internal/domain"
+	"opensro.online/server/internal/game/combat"
+	"opensro.online/server/internal/game/enterworld"
+	worldgeom "opensro.online/server/internal/game/world"
+	"opensro.online/server/internal/game/world/instance"
+	"opensro.online/server/internal/game/world/monster"
+	"opensro.online/server/internal/game/world/simulation"
+)
+
+const (
+	playerCombatMinimumLevel = 20
+	playerCombatMaxPenalty   = 200000
+	playerCombatMaxDailyPK   = 15
+	freeBattleAllOpponents   = 5
+	// The native companion refusal for an attack on the owner's free-battle team.
+	companionTeamRefused uint16 = 0x3020
+	freeBattleGroupField        = "itemParam2_2a0"
+)
+
+/*
+================
+playerRelationEquipment
+
+Slot eight holds either a job suit or a free-battle cape. Resolve the item
+reference rather than trusting the inventory row's serialized type flags.
+================
+*/
+func (rt *Runtime) playerRelationEquipment(c *enterworld.Character) (job, cape uint8) {
+	ref, _, ok := (combat.ReqiEquipment{C: c, Items: rt.deps.ItemReferences()}).Item(domain.JobSuitSlot)
+	if !ok || ref.TypeIDs[0] != 3 || ref.TypeIDs[1] != 1 || ref.TypeIDs[2] != 7 {
+		return 0, 0
+	}
+	if ref.TypeIDs[3] >= 1 && ref.TypeIDs[3] <= 3 {
+		return uint8(ref.TypeIDs[3]), 0
+	}
+	if ref.TypeIDs[3] == 5 {
+		group := ref.NativeFields.Get(freeBattleGroupField)
+		if group >= 1 && group <= freeBattleAllOpponents {
+			return 0, uint8(group)
+		}
+	}
+	return 0, 0
+}
+
+/*
+================
+hostilePlayerEquipment
+
+Either equipment relation: opposing capes or opposing jobs.
+================
+*/
+func (rt *Runtime) hostilePlayerEquipment(caster, target *enterworld.Character) bool {
+	return rt.hostilePlayerCapes(caster, target) || rt.hostilePlayerJobs(caster, target)
+}
+
+/*
+================
+hostilePlayerCapes
+
+Natively different capes fight, while cape
+five also fights itself.
+================
+*/
+func (rt *Runtime) hostilePlayerCapes(caster, target *enterworld.Character) bool {
+	_, aCape := rt.playerRelationEquipment(caster)
+	_, bCape := rt.playerRelationEquipment(target)
+	return aCape != 0 && bCape != 0 && (aCape != bCape || aCape == freeBattleAllOpponents)
+}
+
+/*
+================
+inFreeBattle
+
+Natively the player is in free battle when it wears a free-battle cape, group
+1..5 (+0x21EC).
+================
+*/
+func (rt *Runtime) inFreeBattle(c *enterworld.Character) bool {
+	_, cape := rt.playerRelationEquipment(c)
+	return cape >= 1 && cape <= freeBattleAllOpponents
+}
+
+/*
+================
+companionTeamRefusal
+
+Natively a companion never
+strikes a player on its owner's free-battle team. With the owner in free
+battle (groups 1..5) and its group not the
+everyone-opposes group 5, a target in the same group is refused 0x3020
+before the owner's own target check (vtable +0x628) is consulted, so guild
+war, jobs or aggression cannot open a team-mate to the owner's pet.
+================
+*/
+func (rt *Runtime) companionTeamRefusal(owner, target *enterworld.Character) uint16 {
+	_, ownerCape := rt.playerRelationEquipment(owner)
+	_, targetCape := rt.playerRelationEquipment(target)
+	if ownerCape >= 1 && ownerCape < freeBattleAllOpponents && ownerCape == targetCape {
+		return companionTeamRefused
+	}
+	return 0
+}
+
+/*
+================
+hostilePlayerJobs
+
+Natively thieves oppose traders and hunters;
+traders and hunters are allies. Capes take precedence when both wear one.
+================
+*/
+func (rt *Runtime) hostilePlayerJobs(caster, target *enterworld.Character) bool {
+	aJob, aCape := rt.playerRelationEquipment(caster)
+	bJob, bCape := rt.playerRelationEquipment(target)
+	if aCape != 0 && bCape != 0 {
+		return false
+	}
+	return aJob != 0 && bJob != 0 && aJob != bJob && (aJob == 2 || bJob == 2)
+}
+
+/*
+================
+hostilePlayerRelation
+
+The area enemy selector does not acquire neutral bystanders merely because
+a deliberate primary attack could enter the PK branch. The native relation predicate checks criminal
+state only after both players meet the normal-world level floor.
+================
+*/
+func (rt *Runtime) hostilePlayerRelation(division string, caster, target *enterworld.Character) bool {
+	if caster == nil || target == nil || caster.ID == target.ID || rt.sharePartyObject(division, caster, target) {
+		return false
+	}
+	// Port-only (teammatch.go): a deathmatch player inside his revive
+	// grace is nobody's enemy yet.
+	if rt.teamMatchShields(division, target) {
+		return false
+	}
+	// The flag war's event-world hostility precedes the normal-world
+	// relation contexts (flagwar_match.go): inside the arena, opposite
+	// teams are enemies regardless of capes, jobs or PK state. Party
+	// protection above still precedes it (port default: the native
+	// party-inside-arena case is unpinned).
+	if rt.flagWarHostile(division, caster, target) {
+		return true
+	}
+	// Port-only, not native (pvpzone.go): two players in one of the shard's
+	// zones are enemies. Party protection above precedes it.
+	if _, hostile := rt.pvpZoneOpponents(division, caster, target, rt.Now().UnixMilli()); hostile {
+		return true
+	}
+	aJob, aCape := rt.playerRelationEquipment(caster)
+	bJob, bCape := rt.playerRelationEquipment(target)
+	if aCape != 0 && bCape != 0 || aJob != 0 && bJob != 0 {
+		return rt.hostilePlayerEquipment(caster, target)
+	}
+	if rt.guildsAtWar(division, caster, target) {
+		return true
+	}
+	if caster.Level == nil || target.Level == nil || *caster.Level < playerCombatMinimumLevel || *target.Level < playerCombatMinimumLevel {
+		return false
+	}
+	return caster.PVPState() != 0 || target.PVPState() != 0
+}
+
+/*
+================
+playerSkillRelationAllowed
+
+Natively the common relation and each actor's highest relation are compared.
+Friendly skills cannot cross incompatible job/cape contexts; hostile skills
+cannot attack allies inside the same non-PK context.
+================
+*/
+func (rt *Runtime) playerSkillRelationAllowed(division string, caster, target *enterworld.Character, hostile bool) bool {
+	if rt.hostilePlayerRelation(division, caster, target) {
+		return hostile
+	}
+	aJob, aCape := rt.playerRelationEquipment(caster)
+	bJob, bCape := rt.playerRelationEquipment(target)
+	if aCape != 0 && bCape != 0 || aJob != 0 && bJob != 0 {
+		return !hostile
+	}
+	if (aCape != 0) != (bCape != 0) || (aJob != 0) != (bJob != 0) {
+		return hostile
+	}
+	return true
+}
+
+// The native attack validation's control flags (arg3). A direct attack passes none; an
+// area selection passes them through the native hostile-target check:
+// 3 for a player caster, 1 for any other (a pet).
+const (
+	// playerAttackIndirect refuses a neutral target the caster is not
+	// already fighting (not in its aggression map).
+	playerAttackIndirect uint8 = 1
+	// playerAttackSparesAggressor refuses an aggressor target (state 1)
+	// to a white caster (state 0).
+	playerAttackSparesAggressor uint8 = 2
+	// playerAttackArea and petAttackArea are the native hostile-target check's two modes.
+	playerAttackArea = playerAttackIndirect | playerAttackSparesAggressor
+	petAttackArea    = playerAttackIndirect
+	// playerAttackFlagRefused stands for the native attack validation's flag returns, which
+	// refuse without writing a code.
+	playerAttackFlagRefused uint16 = 0x3006
+)
+
+/*
+================
+monsterTargetRefusal
+
+The attack-target validation's monster branch. A siege object answers
+with its own check, war or peace (siege_object_attack.go), before the
+job bandit test: a job bandit refuses its own side. A thief bandit may be struck only by a trader or
+a hunter, a hunter bandit only by a thief, and a player outside job
+mode (no suit answers state 4) by neither. The refusal is the generic
+0x3006 the validation answers with.
+================
+*/
+func (rt *Runtime) monsterTargetRefusal(division string, attacker *enterworld.Character, target monster.Instance, now int64) uint16 {
+	if code := rt.siegeObjectRefusal(division, attacker, target, now); code != 0 {
+		return code
+	}
+	job, _ := rt.playerRelationEquipment(attacker)
+	if job == 0 {
+		job = enterworld.NoJobClass
+	}
+	if target.JobAttackerRefused(job) {
+		return 0x3006
+	}
+	// Port-only, not native (empire.go): a caravan's body is a thief's prey
+	// and nobody else's, never its owner's.
+	if rt.empireTargetRefused(target, job, attacker) {
+		return 0x3006
+	}
+	return 0
+}
+
+/*
+================
+playerAttackTargetRefusal
+
+The native attack validation, with the zero control flags of a direct attack. Both region records
+must permit battle. Party protection precedes cape/job and ordinary PK rules.
+================
+*/
+func (rt *Runtime) playerAttackTargetRefusal(division string, caster, target *enterworld.Character, now int64) uint16 {
+	return rt.playerAttackRefusal(division, caster, target, now, 0)
+}
+
+/*
+================
+playerAttackRefusal
+
+The native attack validation with its control flags. An area strike passes playerAttackArea (a pet
+petAttackArea): a white caster's area spares an aggressor, and a
+neutral target the caster is not fighting is refused before the PK limits
+natively. Without them, every area aimed at a monster struck the white
+players standing in it, made the caster a PK and, because each strike renews
+the client's twenty-second no-Alt window on that player, kept that player
+open to attack indefinitely.
+================
+*/
+func (rt *Runtime) playerAttackRefusal(division string, caster, target *enterworld.Character, now int64, flags uint8) uint16 {
+	if caster.ID == target.ID {
+		return 0x3006
+	}
+	// Port-only (teammatch.go): a deathmatch player inside his revive
+	// grace cannot be attacked; the answer is the plain "not a target".
+	if rt.teamMatchShields(division, target) {
+		return 0x3009
+	}
+	// Port-only, not native (pvpzone.go, SRO_PVP_ZONES): inside one of the
+	// shard's zones the zone decides alone, ahead of the region table, the
+	// level floors and the PK limits. Party members stay protected.
+	if together, hostile := rt.pvpZoneOpponents(division, caster, target, now); together {
+		if !hostile {
+			return 0x3022
+		}
+		return 0
+	}
+	for _, actor := range []*enterworld.Character{caster, target} {
+		at := rt.liveSpawn(simulation.WorldKey(division, actor.Name), actor, now)
+		allowed, known := worldgeom.RegionPlayerCombat(at.RegionID)
+		if !known {
+			return 0x3009
+		}
+		if !allowed {
+			return 0x3018
+		}
+	}
+	if rt.sharePartyObject(division, caster, target) {
+		return 0x3022
+	}
+	// The fortress war's ally refusal (siege_object_attack.go) precedes
+	// every admitting relation; an area spares an ally silently instead,
+	// through the neutral answers below.
+	if flags&playerAttackIndirect == 0 {
+		if code := rt.fortressAllyRefusal(division, caster, target); code != 0 {
+			return code
+		}
+	}
+	var aggressionWeight uint32
+	for _, weight := range target.Aggressions {
+		aggressionWeight += weight
+	}
+	if aggressionWeight == 1 {
+		return 0x3009
+	}
+	if rt.hostilePlayerCapes(caster, target) {
+		return 0
+	}
+	if code := rt.protectedCaravanRefusal(caster, target); code != 0 {
+		return code
+	}
+	if rt.guildsAtWar(division, caster, target) {
+		return 0
+	}
+	// Flag war opponents are legal targets (flagwar_match.go).
+	if rt.flagWarHostile(division, caster, target) {
+		return 0
+	}
+	// Natively opposing jobs are admitted at once: the suit's job byte is written when
+	// it is worn (the job state channel), before its +0x2178
+	// activation runs out. The native 0x3019 refusal sits behind a second
+	// hostile-job test that sees the same answer, so it is never
+	// sent; the activation only holds the suit on (jobStripRefusal, 0x47).
+	if rt.hostilePlayerJobs(caster, target) {
+		return 0
+	}
+	if flags&playerAttackSparesAggressor != 0 && caster.PVPState() == 0 && target.PVPState() == 1 {
+		return playerAttackFlagRefused
+	}
+	// The native enemy test of the attacker's world comes next and admits
+	// at once, before the aggression map, the level floors and the PK limits.
+	if rt.attackWorldEnemy(division, caster, target) {
+		return 0
+	}
+	if caster.Aggressions[enterworld.ObjectIDForCharacter(target)] != 0 {
+		return 0
+	}
+	// Anything that is not an enemy is neutral, which an area refuses.
+	if flags&playerAttackIndirect != 0 {
+		return playerAttackFlagRefused
+	}
+	if caster.Level == nil || *caster.Level < playerCombatMinimumLevel {
+		return 0x3016
+	}
+	if target.Level == nil || *target.Level < playerCombatMinimumLevel {
+		return 0x3017
+	}
+	if caster.PK != nil {
+		if caster.PK.Penalty >= playerCombatMaxPenalty {
+			return 0x3015
+		}
+		if caster.PK.DailyCount >= playerCombatMaxDailyPK {
+			return 0x3014
+		}
+	}
+	return 0
+}
+
+/*
+================
+attackWorldEnemy
+
+The native attack validation asks the attacker's world controller whether
+the target is an enemy. A fortress (siege) world answers with the fortress
+rule (worldPlayerEnemy): an aggressor or murderer, else any player outside
+the attacker's guild and union while the fortress war runs, with no level
+floor. Every other world answers with the normal combat enemy test: both
+players at level 20 and the target an aggressor or murderer.
+================
+*/
+func (rt *Runtime) attackWorldEnemy(division string, caster, target *enterworld.Character) bool {
+	if world, found := instance.Lookup(instance.ID(domain.CharacterWorldInstance(caster)).Definition()); found && world.Siege() {
+		return rt.worldPlayerEnemy(division, caster, target)
+	}
+	return caster.Level != nil && *caster.Level >= playerCombatMinimumLevel &&
+		target.Level != nil && *target.Level >= playerCombatMinimumLevel && target.PVPState() != 0
+}
+
+/*
+================
+protectedCaravanRefusal
+
+The reference server's protected trade attack check, between the cape and the
+guild-war relations of the native attack validation: a dressed thief may not attack a dressed
+trader whose transport carries a level-1 caravan (0x3024
+CANT_ATTACK_CARAVAN_LEVEL1), and that trader may not attack a thief
+(0x3006).
+
+INFERENCE: v1.188 also requires the trader's opt-in trade-safety state
+(its trade-safety state, published on 0x34D5 from
+TRADE_SAFETY_NUM). The v1.150 client has no 0x34D5 handler, so that
+mode did not exist; it keeps the 0x3024 text, so the level-1 caravan
+protection itself is read as always on.
+================
+*/
+func (rt *Runtime) protectedCaravanRefusal(caster, target *enterworld.Character) uint16 {
+	casterJob, _ := rt.playerRelationEquipment(caster)
+	targetJob, _ := rt.playerRelationEquipment(target)
+	switch {
+	case casterJob == domain.JobThief && targetJob == domain.JobTrader && rt.levelOneCaravan(target):
+		return 0x3024
+	case casterJob == domain.JobTrader && targetJob == domain.JobThief && rt.levelOneCaravan(caster):
+		return 0x3006
+	}
+	return 0
+}
+
+/*
+================
+levelOneCaravan
+
+A summoned transport carrying trade goods (vtable +0x2E8)
+whose cargo is difficulty tier 1 or below
+(the native trade difficulty tier).
+================
+*/
+func (rt *Runtime) levelOneCaravan(c *enterworld.Character) bool {
+	tier, _ := rt.caravanTier(c)
+	return vehicleCarriesGoods(rt, c) && tier <= 1
+}

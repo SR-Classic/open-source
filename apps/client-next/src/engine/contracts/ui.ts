@@ -1,0 +1,369 @@
+/*
+===========================================================================
+
+ui.ts - semantic controls, input events and rendered interface contracts
+
+The DOM bridge reports gestures without executing gameplay. The HUD owns
+control metadata and resolves those gestures against the current view.
+===========================================================================
+*/
+import type { BugReportControl } from "./bug-report";
+import type { ExperimentalOptions } from "../foundation/ui/experimental-options";
+import type { WindowPositions } from "../foundation/ui/window-positions";
+import type { SessionState } from "./session";
+import type { GameplayState } from "./gameplay";
+import type { EntityState } from "./world";
+/*
+================
+UiRect
+================
+*/
+export type UiRect = readonly [number, number, number, number];
+// Shared text-layout sidecar; consumed before scene publication, never by GPU code.
+/*
+================
+UiTextLayout
+================
+*/
+export interface UiTextLayout {
+	readonly box: UiRect;
+	// The shortened (ellipsis) run that replaces this one when its ink would
+	// enter a neighbouring text box; null when no glyph of it fits, absent
+	// when the text fits its box.
+	readonly fitted?: UiQuad | null;
+	// Port-only (the Experimental "Fit window labels"): the text on two
+	// lines inside its box's columns, tried before the shortened run;
+	// absent when the text has no space or a line would not fit.
+	readonly wrapped?: UiQuad;
+	// Port-only (the same row): the line in the UI's narrow face, when the
+	// text is in face 0 and that line fits its box ("Experience" on the
+	// job ranking's 56-pixel head); tried after a label's slide.
+	readonly narrow?: UiQuad;
+	// A label (an authored static's text key, not a value in its field)
+	// may be slid or kept whole past its box under "Fit window labels".
+	readonly label?: boolean;
+}
+/*
+================
+UiTextGlyph
+
+One glyph of a text run: its rectangle relative to the run quad's rect
+origin, and its atlas window.
+================
+*/
+export interface UiTextGlyph {
+	readonly x: number;
+	readonly y: number;
+	readonly width: number;
+	readonly height: number;
+	readonly uv: UiRect;
+}
+/*
+================
+UiTextRun
+
+A laid-out string carried as one quad. The quad's rect is the glyphs'
+bounding box, so moving the rect moves every glyph; its color, clip,
+texture and anchors apply to each glyph. Layouts are frozen and cached, so
+a string costs one quad however many glyphs it has. Every text the UI
+draws is a run; the GPU packer writes one record per glyph, and
+expandTextRuns (text-run.ts) defines the glyph quads a run stands for.
+================
+*/
+export interface UiTextRun {
+	readonly glyphs: readonly UiTextGlyph[];
+}
+/*
+================
+UiQuad
+================
+*/
+export interface UiQuad {
+	readonly textLayout?: UiTextLayout;
+	readonly run?: UiTextRun;
+	readonly sampling?: "linear" | "nearest";
+	readonly depth?: number;
+	readonly occlusion?: "scene" | "none";
+	readonly doll?: {
+		readonly gid: number;
+		readonly yaw: number;
+		// Port-only: the 3D viewer's framing camera (viewer-camera.ts). Absent,
+		// the doll keeps the inventory's fixed camera.
+		readonly camera?: import("./scene").WorldCamera;
+		// Port-only: draw the actor's linked ride with it (the viewer's
+		// riding uniques). The inventory and party portraits never show one.
+		readonly mount?: boolean;
+		// Port-only: frame the actor from its bind bounds (viewer-camera.ts)
+		// instead of the inventory's fixed camera (the pet window's wolf).
+		readonly fit?: boolean;
+	};
+	readonly worldAnchor?: Omit<import("./gameplay").Pose, "angle">;
+	readonly portraitGid?: number;
+	readonly rotation?: number;
+	readonly uvTurn?: 0 | 1 | 2 | 3;
+	// The texture repeats across the quad: uv runs from 0 past 1, one unit
+	// per texture (CIFNormalTile, normal-tile.ts). One quad, so no seams.
+	readonly tiled?: boolean;
+	readonly alphaCutoff?: number;
+	// Drawn with additive blending (source added to what is behind it). Effect sheets such as
+	// ga_effect_*, alcm_effect_prepare and alcm_effect_success carry no alpha: black is "nothing",
+	// so the quad adds light.
+	readonly additive?: boolean;
+	readonly characterAnchor?: number;
+	// Port-only, not native (the target marker): with characterAnchor, the
+	// quad stands on the ground under that character instead of at its name,
+	// at this [x, z] offset counted in the character's footprint radius
+	// (character-labels.ts). The renderer follows the character every frame.
+	readonly footprintAnchor?: readonly [number, number];
+	readonly mask?: { readonly texture: string; readonly rect: UiRect; };
+	readonly layer?: "background";
+	readonly rect: UiRect;
+	readonly uv: UiRect;
+	readonly color: readonly [number, number, number, number];
+	readonly rightColor?: readonly [number, number, number, number];
+	readonly texture: string;
+	readonly clip: UiRect;
+}
+/*
+================
+UiScene
+
+damageText: the world's annotations show, so the renderer draws the
+current damage text after them every frame. Damage text rises and fades
+with time, so it is not part of the retained product: a rebuild per frame
+for it was most of a fight's interface cost.
+================
+*/
+export interface UiScene {
+	readonly revision: number;
+	readonly width: number;
+	readonly height: number;
+	readonly quads: readonly UiQuad[];
+	readonly damageText?: boolean;
+}
+// viewer: a CIFBuffViewer cell (6DE6F0). Its entry never carries a remaining
+// time, and an owner without a character (party) formats abnormal bits unlevelled.
+/*
+================
+UiHelpSource
+================
+*/
+export type UiHelpSource = {
+	readonly kind: "effect";
+	readonly gid: number;
+	readonly token: number;
+	readonly skill: number;
+	readonly viewer?: boolean;
+	// Local board slot state, captured with the displayed icon at its refresh.
+	readonly suppressed?: boolean;
+} | {
+	readonly kind: "abnormal";
+	readonly gid: number;
+	readonly bit: number;
+	readonly viewer?: boolean;
+	readonly unlevelled?: boolean;
+};
+/*
+================
+UiControl
+================
+*/
+export interface UiControl {
+	// Optional convex hit outline in the same absolute UI coordinates as rect.
+	readonly hitPolygon?: readonly (readonly [number, number])[];
+	readonly multiline?: boolean;
+	// A multi-line editor whose Enter sends instead of breaking the line: the
+	// platform answers the key with the "submit" activation an input sends.
+	readonly submitOnEnter?: boolean;
+	// A multi-line editor's line height in UI pixels when it is not the
+	// boards' 16: the platform's editor wraps and places clicks by it.
+	readonly lineHeight?: number;
+	readonly valueText?: string;
+	readonly whisperTarget?: string;
+	readonly textAlign?: "left" | "center" | "right";
+	readonly textInsets?: UiRect;
+	readonly rightActivate?: boolean;
+	readonly helpSource?: UiHelpSource;
+	readonly helpText?: string;
+	readonly captureKeys?: boolean;
+	readonly draggable?: boolean;
+	// A click lifts the control's item onto the cursor and the next press
+	// places it, as the retail inventory does; a drag still works too.
+	readonly carry?: boolean;
+	// Port-only (#1243): an item or skill slot whose tooltip a touch tap keeps
+	// up after the tap's own action, until the next touch elsewhere or a
+	// scroll. Set only while the Experimental touchInspect option is on.
+	readonly inspect?: boolean;
+	// Port-only (SRO_CHAT_ITEM_LINKS): a text editor that keeps its focus
+	// through an Alt press on another control, so an Alt+click on an item
+	// links it into the line being typed (chat-link-hud.ts).
+	readonly keepFocusOnAltPress?: boolean;
+	// Port-only (SRO_SR_CLASSIC_MENU): an https address a click on this
+	// button opens in a new browser tab (classic-menu-hud.ts). The page
+	// bridge opens it inside the click itself, where a browser allows it.
+	readonly href?: string;
+	readonly min?: number;
+	readonly max?: number;
+	readonly maxLength?: number;
+	readonly id: string;
+	readonly label: string;
+	readonly rect: UiRect;
+	readonly kind: "button" | "text" | "password" | "range" | "region";
+	readonly value?: string;
+	readonly disabled?: boolean;
+	readonly selected?: boolean;
+}
+/*
+================
+UiSemantics
+================
+*/
+export interface UiSemantics {
+	readonly loadingVisible?: boolean;
+	/** The login screen is up: the page shell shows its project credit in the lower letterbox band. */
+	readonly titleCredit?: boolean;
+	readonly hudCorner?: UiRect;
+	/** Top of the port-only tool row, clear of native player, target and companion chrome. */
+	readonly hudToolsTop?: number;
+	readonly focusRequest?: {
+		readonly id: string | null;
+		readonly revision: number;
+		readonly caret: number;
+		readonly anchor?: number;
+	};
+	readonly loadingStatus?: string;
+	readonly loadingProgress?: number;
+	readonly loading?: boolean;
+	readonly loadingError?: string;
+	readonly title: string;
+	readonly message: string;
+	readonly controls: readonly UiControl[];
+}
+/*
+================
+UiEvent
+================
+*/
+export type UiEvent =
+	| { kind: "whisper-target"; gid: number; }
+	| { kind: "world-select"; gid: number; }
+	| {
+		kind: "quickslot-preferences";
+		value: import("@/engine/foundation/ui/extended-quickslot").ExtendedQuickslotOptions;
+	}
+	| { kind: "chat-blocks"; value: readonly string[]; }
+	| { kind: "window-positions"; value: import("@/engine/foundation/ui/window-positions").WindowPositions | null; }
+	| { kind: "video-preferences"; value: import("@/engine/foundation/rendering/video-options").VideoOptions; }
+	| { kind: "input-preferences"; value: import("@/engine/foundation/ui/input-options").InputOptions; }
+	| { kind: "camera-preferences"; value: import("@/engine/foundation/rendering/camera-options").SightMode; }
+	| { kind: "audio-preferences"; value: import("@/engine/foundation/audio/options").AudioOptions; }
+	| {
+		kind: "experimental-preferences";
+		value: import("@/engine/foundation/ui/experimental-options").ExperimentalOptions;
+	}
+	| { kind: "preferences"; value: import("@/engine/foundation/gameplay/game-options").GameOptions; }
+	| { kind: "drag-end"; id: string; x: number; y: number; }
+	// The bridge abandoned the drag or click-carry that `id` started.
+	| { kind: "drag-cancel"; id: string; }
+	| { kind: "region-double"; id: string; x: number; y: number; }
+	| { kind: "drag"; id: string; dx: number; dy: number; }
+	| { kind: "scroll"; x: number; y: number; delta: number; }
+	| {
+		kind: "activate" | "double-activate" | "right-activate";
+		id: string;
+		shift?: boolean;
+		ctrl?: boolean;
+		alt?: boolean;
+	}
+	| { kind: "hover" | "press"; id: string | null; }
+	| {
+		kind: "edit";
+		id: string;
+		value: string;
+		start: number;
+		end: number;
+		direction?: "forward" | "backward" | "none";
+		composing: boolean;
+	}
+	| { kind: "focus"; id: string | null; }
+	| { kind: "key"; code: string; shift?: boolean; ctrl?: boolean; space?: boolean; };
+/*
+================
+UiBridge
+================
+*/
+export interface UiBridge {
+	present( state: UiSemantics ): void;
+	/** /cwsave's browser form: download the waypoint store's text as cw.txt (#1716). */
+	saveCameraWaypoints( text: string ): void;
+	/** The crest register's image pick (#2282): the chosen file's bytes, or null on cancel. */
+	pickCrestImage(): Promise<Uint8Array | null>;
+	dispose(): void;
+}
+/*
+================
+UiView
+================
+*/
+export interface UiView {
+	readonly worldError?: string | null;
+	readonly worldRetrying?: boolean;
+	readonly resourceError?: string | null;
+	readonly dropNamesHeld?: boolean;
+	readonly blindHeld?: boolean;
+	readonly simulationTimeMs?: number;
+	readonly hoveredEntity?: number | null;
+	readonly travel?: import("./world").WorldTravel | null;
+	readonly worldTransitionRegion?: number;
+	readonly loadingProgress?: number;
+	readonly berserkGauge?: import("./orb").BerserkGauge;
+	readonly frontend?: import("./frontend").FrontendSnapshot;
+	readonly session: SessionState | null;
+	readonly gameplay: GameplayState | null;
+	readonly entities: readonly EntityState[];
+	readonly width: number;
+	readonly height: number;
+	readonly worldReady: boolean;
+}
+
+/*
+================
+UiExtensions
+
+Browser-only integrations are grouped separately from native preferences.
+Sinks added after the positional list (window positions) live here too,
+rather than as another createUi parameter.
+================
+*/
+export interface UiExtensions {
+	bugReport?: BugReportControl | null;
+	setRenderMode?: ( mode: number, enabled: boolean ) => void;
+	setWorldFieldOfView?: ( degrees: number ) => void;
+	setCameraZoomRail?: ( capped: boolean ) => void;
+	setFreeCamera?: ( free: boolean ) => void;
+	setFreeCameraSpeed?: ( speed: number ) => void;
+	setCameraCollision?: ( collision: boolean ) => void;
+	setCameraWaypoints?: (
+		keyframes: readonly import("@/engine/foundation/ui/camera-waypoints").CameraWaypoint[]
+	) => void;
+	setCameraPlaying?: ( playing: boolean ) => void;
+	setCursorVisible?: ( visible: boolean ) => void;
+	// Port-only: the cursor turns red for a moment (a refused quick sell).
+	flashCursorRefused?: () => void;
+	// The /id byte for the character owner's hit damage numbers (8D5856).
+	setDamageNumbers?: ( shown: boolean ) => void;
+	saveCameraWaypoints?: ( text: string ) => void;
+	// The crest register's image picker (owner's 2026-11-07 contract,
+	// #2282): resolves the picked file's bytes, or null on cancel. The
+	// page leaves it out where no picker exists; the register then
+	// prints its fail line, as a native read failure does.
+	pickCrestImage?: () => Promise<Uint8Array | null>;
+	playSoundByName?: ( name: string ) => void;
+	saveExperimental?: ( value: ExperimentalOptions ) => void;
+	saveWindowPositions?: ( value: WindowPositions ) => void;
+	// Where the Item Mall notice's closes are remembered (mall-notice-memory.ts)
+	// and the release they belong to. The page leaves both out: localStorage
+	// and the build's stamped revision are used.
+	mallNoticeStorage?: Pick<Storage, "getItem" | "setItem"> | null;
+	clientRevision?: string;
+}
